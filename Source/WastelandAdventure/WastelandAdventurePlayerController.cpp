@@ -3,6 +3,7 @@
 
 #include "WastelandAdventurePlayerController.h"
 #include "WastelandAdventureCharacter.h"
+#include "Components/WACombatComponent.h"
 #include "Camera/PlayerCameraManager.h"
 #include "EnhancedInputSubsystems.h"
 #include "Engine/LocalPlayer.h"
@@ -50,6 +51,7 @@ void AWastelandAdventurePlayerController::FlushPressedKeys()
 	{
 		SprintCharacter->StopSprint();
 		SprintCharacter->CancelDodge();
+		SprintCharacter->GetCombatComponent()->CancelAttack();
 	}
 }
 

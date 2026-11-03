@@ -1,6 +1,6 @@
 # Wasteland Adventure
 
-第三人称 3D 单机角色冒险 RPG 正式工程。已完成第二阶段角色控制及第三阶段 3.1 独立生命值组件、3.2 体力系统，按各报告范围与限制验收通过。普通攻击、战斗动画、AI 与其他后续系统尚未开发。
+第三人称 3D 单机角色冒险 RPG 正式工程。已完成第二阶段角色控制及第三阶段 3.1 独立生命值组件、3.2 体力系统，按各报告范围与限制验收通过。3.3 普通近战攻击已实施，当前按用户要求暂不测试，尚未验收；战斗动画、AI 与其他后续系统尚未开发。
 
 ## 技术栈与环境
 
@@ -55,17 +55,17 @@ Set-Location 'F:\levn\game\Projects\WastelandAdventure'
 & 'F:\levn\game\Epic\UE_5.8\Engine\Build\BatchFiles\Build.bat' WastelandAdventureEditor Win64 Development '-Project=F:\levn\game\Projects\WastelandAdventure\WastelandAdventure.uproject' -WaitMutex -NoEngineChanges -NoHotReloadFromIDE
 ```
 
-打开第三人称地图后点击 Play 并聚焦视口；WASD 移动，Left Shift 按住奔跑、松开恢复，Left Ctrl 触发闪避，鼠标控制视角，空格跳跃，Esc 或 Stop 停止。第一次加载可能需要编译着色器。
+打开第三人称地图后点击 Play 并聚焦视口；WASD 移动，Left Shift 按住奔跑、松开恢复，Left Ctrl 触发闪避，鼠标控制视角，空格跳跃，Esc 或 Stop 停止。3.3 新增鼠标左键普通攻击，功能与回归待本轮后续验收。第一次加载可能需要编译着色器。
 
 正常速度保留模板实测值 500 cm/s，奔跑初值为 750 cm/s。可在 `BP_ThirdPersonCharacter` 的 Class Defaults → Movement → Sprint 调整 Walk Speed / Sprint Speed。更改 C++ 默认值后应关闭编辑器、正常构建并重启；不依靠 Live Coding 验收反射字段。
 
-原有 Input Action、IMC 和动画蓝图状态图保持原样；人物蓝图配置闪避动画引用，C++ 创建仅供当前 Pawn 使用的临时 Enhanced Input 奔跑与闪避映射。停止、取消输入、输入清空、失去控制权或结束游戏时清除相应移动状态和闪避动画。不新增游戏 Tick 或体力功能。
+原有 Input Action、IMC 和动画蓝图状态图保持原样；人物蓝图配置闪避动画引用，C++ 创建仅供当前 Pawn 使用的临时 Enhanced Input 奔跑、闪避与攻击映射。停止、取消输入、输入清空、失去控制权或结束游戏时清除相应移动状态和闪避动画。体力和攻击规则分别见下方 3.2 与 3.3 说明。
 
 闪避配置在 Class Defaults → Movement → Dodge：Dodge Distance 初值 450 cm、Dodge Duration 0.25 s、Dodge Speed 1800 cm/s、Dodge Cooldown 1 s。实际速度取 `min(DodgeSpeed, DodgeDistance / DodgeDuration)`，距离和速度都是上限；碰撞会缩短实际距离。冷却从成功触发时计算，至少覆盖持续时间。Dodge Key 可在 Input 分类调整，默认 Left Ctrl（EKeys::LeftControl）。
 
 有 WASD 输入时沿相机朝向转换后的输入方向闪避；无输入时沿人物前方。空中禁止闪避，闪避期间不接受新的移动方向或跳跃，视角仍可控制。原 Shift 持有意图在结束后继续生效；松开 Shift 恢复正常速度。输入清空/取消只中断位移，保留冷却；失去控制权和结束游戏清理定时器。
 
-闪避动作复用官方 MM_Dash，经 UE 复制生成 `Content/ThirdPerson/Animations/AS_Dodge_InPlace.uasset`，关闭资源根运动并强制锁根，原 MM_Dash 保留原样。动作通过现有 DefaultSlot 播放，完整片段按 Dodge Duration 配速，起止与中断淡出；位移继续由原有碰撞安全 RootMotionSource 负责。闪避开始时人物朝向所接受的移动方向。动画引用和淡入淡出时间在人物蓝图 Class Defaults → Animation → Dodge 配置。未加入无敌帧、伤害或体力消耗。
+闪避动作复用官方 MM_Dash，经 UE 复制生成 `Content/ThirdPerson/Animations/AS_Dodge_InPlace.uasset`，关闭资源根运动并强制锁根，原 MM_Dash 保留原样。动作通过现有 DefaultSlot 播放，完整片段按 Dodge Duration 配速，起止与中断淡出；位移继续由原有碰撞安全 RootMotionSource 负责。闪避开始时人物朝向所接受的移动方向。动画引用和淡入淡出时间在人物蓝图 Class Defaults → Animation → Dodge 配置。第二阶段未加入无敌帧、伤害或体力消耗；3.2 接入的闪避体力费用见下文。
 
 关闭编辑器后运行 `Tests/RunSprintPIE.ps1`，可在真实编辑器 PIE 世界中执行 `WastelandAdventure.Character.SprintPIE` 输入与物理回归测试。原始结果保存在 `Saved/Verification/Phase2_1/`；图形检查和自动测试的实际结论见 `Docs/Phase2_1Sprint.md`。
 
@@ -91,12 +91,20 @@ Set-Location 'F:\levn\game\Projects\WastelandAdventure'
 
 在 BP_ThirdPersonCharacter 中选择继承的 HealthComponent 配置 Max Health，不要重复添加；运行 PIE 后选择实际玩家组件查看只读 Current Health / Is Dead。完整 API、事件契约、Blueprint 步骤、失败记录与验收结果见 [3.1 生命值报告](Docs/Phase3_1Health.md)。关闭编辑器后运行 `Tests/RunHealthAcceptance.ps1`，执行两项生命值测试及原有六项图形 PIE 回归；可加 `-ManualStart`，在保持前台并停止 PIE 后从 UE 命令栏启动相同八项测试。
 
-## 验收状态
+## 体力系统（3.2）
 
 任务 3.2 的 `UWAStaminaComponent` 已接入原 Shift 奔跑和 Left Ctrl 闪避：默认 100 体力，奔跑 20/秒，成功闪避 25；停止消耗动作后等待 1 秒，再以 15/秒恢复。奔跑按原 Shift 持有状态计费，闪避期间暂停持续扣费与恢复。耗尽立即回到 500 速度上限，必须松开 Shift 后重新按下；失败闪避不扣费、不新增冷却。组件只在扣费/恢复时开启 Tick，等待使用定时器，满值关闭 Tick。
 
 在 BP_ThirdPersonCharacter 选择继承的 StaminaComponent 配置六项默认参数，不要重复添加。正式 HUD 尚未开发，可通过 BlueprintAssignable 事件接入后续 UI。关闭编辑器后运行 `Tests/RunStaminaAcceptance.ps1`（可加 `-ManualStart`），执行体力三项、生命值两项和角色控制六项测试。2026-11-03 完整 11 项全部 Success，实际编译链接退出码 0；API、边界、Blueprint 步骤与实测见 [3.2 体力报告](Docs/Phase3_2Stamina.md)。
 
-第一阶段已有真实完整 Editor 构建（400.34 秒）和显式增量构建（245.42 秒，退出码 0），历史分项限制保留在 `Docs/Phase1Acceptance.md`。第二阶段与 3.1 历史报告原样保留。3.1 曾实际编译链接（150.72 秒，退出码 0）并通过八项测试；3.2 再次通过生命值两项和角色控制六项回归。历史相机失败、启动条件错误、3.1 首轮动画失败均继续保留；本轮通过不能表述为已修复它们。3.1 当时按要求未提交，本次 3.2 验收后按既有授权整合通过验证的源码、测试及报告到仓库。
+## 普通近战攻击（3.3，待验收）
+
+正式玩家新增原生 `UWACombatComponent`，在现有临时 Enhanced Input Context 中加入左键 `IA_Attack`，每次按下请求一次攻击，按住不自动连发。默认成功受理消耗 10 体力、冷却 0.6 秒、伤害 20、总前向距离 220 cm、扫掠半径 50 cm。瞬时单目标 Sphere Sweep 使用 Pawn 阻挡响应，并追加目标碰撞包围盒中心遮挡线；墙体或无效首阻挡会停止命中。伤害只经一次引擎 ApplyDamage 转交现有生命值组件。空挥照常扣费并进入冷却；体力不足、冷却中、死亡或闪避中拒绝请求。
+
+本阶段没有攻击动画或动画通知，伤害在成功请求内即时结算；攻击状态仅覆盖同步结算，0.6 秒冷却不锁定移动。已受理后中断保留扣费和冷却。参数在继承的 CombatComponent 默认值中配置，不重复添加组件或手动补扣体力/血量。当前范围、代码入口、实际构建记录、待执行的功能/图形 PIE/回归清单见 [3.3 实施与待验收报告](Docs/Phase3_3Melee.md)。按用户“先不用测试”，本轮不运行自动化或 PIE，不将 3.3 标为验收完成，也不提交推送这些待验收修改。
+
+## 历史验收与仓库
+
+第一阶段已有真实完整 Editor 构建（400.34 秒）和显式增量构建（245.42 秒，退出码 0），历史分项限制保留在 `Docs/Phase1Acceptance.md`。第二阶段与 3.1 历史报告原样保留。3.1 曾实际编译链接（150.72 秒，退出码 0）并通过八项测试；3.2 再次通过生命值两项和角色控制六项回归。历史相机失败、启动条件错误、3.1 首轮动画失败均继续保留；后续通过不能表述为已修复它们。3.1 当时按要求未提交，3.2 验收后已按既有授权整合通过验证的源码、测试及报告到仓库。
 
 项目仓库为 [wxl31689/Wasteland-Adventure](https://github.com/wxl31689/Wasteland-Adventure)。首次上传包括已完成的第一、二阶段及当前已保存的地图编辑；地图在 2.5 验收后有新增资源与 Actor 修改，上轮测试不覆盖这些后续地形编辑。快照范围、Git LFS 获取方式及本机凭据排除说明见 [仓库快照说明](Docs/RepositorySnapshot.md)。各阶段报告中的“未提交/未推送”描述保留为当时的历史状态。

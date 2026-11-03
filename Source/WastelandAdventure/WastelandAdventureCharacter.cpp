@@ -3,6 +3,7 @@
 #include "WastelandAdventureCharacter.h"
 #include "Components/WAHealthComponent.h"
 #include "Components/WAStaminaComponent.h"
+#include "Components/WACombatComponent.h"
 #include "Engine/World.h"
 #include "Templates/UnrealTemplate.h"
 #include "Engine/LocalPlayer.h"
@@ -31,6 +32,7 @@ AWastelandAdventureCharacter::AWastelandAdventureCharacter()
 {
 	HealthComponent = CreateDefaultSubobject<UWAHealthComponent>(TEXT("HealthComponent"));
 	StaminaComponent = CreateDefaultSubobject<UWAStaminaComponent>(TEXT("StaminaComponent"));
+	CombatComponent = CreateDefaultSubobject<UWACombatComponent>(TEXT("CombatComponent"));
 	GetCharacterMovement()->AddTickPrerequisiteComponent(StaminaComponent);
 	DodgeKey = EKeys::LeftControl;
 	// Set size for collision capsule
@@ -117,7 +119,7 @@ void AWastelandAdventureCharacter::SetupPlayerInputComponent(UInputComponent* Pl
 		// Looking
 		EnhancedInputComponent->BindAction(LookAction, ETriggerEvent::Triggered, this, &AWastelandAdventureCharacter::Look);
 
-		// Keep template IMCs intact. The local context adds only sprint and dodge keys.
+		// Keep template IMCs intact. The same local context adds sprint, dodge and attack keys.
 		if (APlayerController* PlayerController = Cast<APlayerController>(GetController()))
 		{
 			if (UEnhancedInputLocalPlayerSubsystem* Subsystem = ULocalPlayer::GetSubsystem<UEnhancedInputLocalPlayerSubsystem>(PlayerController->GetLocalPlayer()))
@@ -131,12 +133,16 @@ void AWastelandAdventureCharacter::SetupPlayerInputComponent(UInputComponent* Pl
 					DodgeAction = NewObject<UInputAction>(this, TEXT("IA_Dodge"), RF_Transient);
 					DodgeAction->ValueType = EInputActionValueType::Boolean;
 					SprintMappingContext->MapKey(DodgeAction, DodgeKey);
+					AttackAction = NewObject<UInputAction>(this, TEXT("IA_Attack"), RF_Transient);
+					AttackAction->ValueType = EInputActionValueType::Boolean;
+					SprintMappingContext->MapKey(AttackAction, EKeys::LeftMouseButton);
 				}
 
 				EnhancedInputComponent->BindAction(SprintAction, ETriggerEvent::Started, this, &AWastelandAdventureCharacter::StartSprint);
 				EnhancedInputComponent->BindAction(SprintAction, ETriggerEvent::Completed, this, &AWastelandAdventureCharacter::StopSprint);
 				EnhancedInputComponent->BindAction(SprintAction, ETriggerEvent::Canceled, this, &AWastelandAdventureCharacter::StopSprint);
 				EnhancedInputComponent->BindAction(DodgeAction, ETriggerEvent::Started, this, &AWastelandAdventureCharacter::OnDodgeInput);
+				EnhancedInputComponent->BindAction(AttackAction, ETriggerEvent::Started, this, &AWastelandAdventureCharacter::OnAttackInput);
 				Subsystem->AddMappingContext(SprintMappingContext, 1);
 				SprintInputSubsystem = Subsystem;
 			}
@@ -150,6 +156,7 @@ void AWastelandAdventureCharacter::SetupPlayerInputComponent(UInputComponent* Pl
 
 void AWastelandAdventureCharacter::StartSprint()
 {
+	if (CombatComponent->IsAttacking()) { return; }
 	if (GetController() && !GetController()->IsMoveInputIgnored())
 	{
 		bSprintHeld = true;
@@ -186,6 +193,7 @@ void AWastelandAdventureCharacter::UpdateMovementSpeed()
 
 void AWastelandAdventureCharacter::RemoveSprintMapping()
 {
+	CombatComponent->CancelAttack();
 	CancelDodge();
 	StopSprint();
 	if (UEnhancedInputLocalPlayerSubsystem* Subsystem = SprintInputSubsystem.Get())
@@ -214,10 +222,20 @@ void AWastelandAdventureCharacter::OnDodgeInput()
 	TryDodge();
 }
 
+void AWastelandAdventureCharacter::OnAttackInput()
+{
+	TryAttack();
+}
+
+bool AWastelandAdventureCharacter::TryAttack()
+{
+	return CombatComponent->TryAttack();
+}
+
 bool AWastelandAdventureCharacter::TryDodge()
 {
 	UCharacterMovementComponent* Movement = GetCharacterMovement();
-	if (bStartingDodge || bIsDodging || bDodgeOnCooldown || !GetController() || GetController()->IsMoveInputIgnored()
+	if (CombatComponent->IsAttacking() || bStartingDodge || bIsDodging || bDodgeOnCooldown || !GetController() || GetController()->IsMoveInputIgnored()
 		|| !Movement->IsActive() || !Movement->IsMovingOnGround() || bPressedJump
 		|| !FMath::IsFinite(DodgeDistance) || DodgeDistance <= 0.0f
 		|| !FMath::IsFinite(DodgeDuration) || DodgeDuration <= 0.0f

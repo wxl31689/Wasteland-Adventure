@@ -1,6 +1,6 @@
 # 十阶段开发计划
 
-每阶段都按检查、最小实施、真实编译、运行、记录和验收执行。阶段 1 的最终状态见 Phase1Acceptance.md。阶段 2 与 3.1 的历史报告保持原样：[Phase2_5Acceptance.md](Phase2_5Acceptance.md)、[Phase3_1Health.md](Phase3_1Health.md)。任务 3.2 体力系统已完成真实编译、运行及 11 项回归，详见 [Phase3_2Stamina.md](Phase3_2Stamina.md)。第三阶段仅完成 3.1 / 3.2，3.3 攻击与其余后续阶段仍为计划，未自动开发。
+每阶段都按检查、最小实施、真实编译、运行、记录和验收执行。阶段 1 的最终状态见 Phase1Acceptance.md。阶段 2 与 3.1 的历史报告保持原样：[Phase2_5Acceptance.md](Phase2_5Acceptance.md)、[Phase3_1Health.md](Phase3_1Health.md)。任务 3.2 体力系统已完成真实编译、运行及 11 项回归，详见 [Phase3_2Stamina.md](Phase3_2Stamina.md)。3.3 普通近战攻击本轮已实施，用户要求“先不用测试”，因此功能、图形 PIE 和回归仍待验收，详见 [Phase3_3Melee.md](Phase3_3Melee.md)；不得据此将 3.3 标为完成。3.4 战斗动画及其他后续任务尚未开始。
 
 | 阶段 | 范围 | 必须满足的验收标准 |
 | --- | --- | --- |

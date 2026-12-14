@@ -20,6 +20,29 @@ class AWARainMode : public AGameModeBase
     GENERATED_BODY()
 public:
     AWARainMode();
+    virtual void BeginPlay() override;
+    virtual void EndPlay(const EEndPlayReason::Type Reason) override;
+};
+
+// Free exploration uses the project's existing character and input mappings.
+UCLASS()
+class AWACampusMode : public AWARainMode
+{
+    GENERATED_BODY()
+public:
+    AWACampusMode();
+    virtual void BeginPlay() override;
+    virtual void RestartPlayer(AController* NewPlayer) override;
+
+private:
+    void ToggleView();
+    void ApplyView();
+    void ResetPractice();
+    TWeakObjectPtr<AActor> Practice;
+    bool bFirstPerson = true;
+    float OriginalArmLength = 400.f;
+    FVector OriginalOffset = FVector::ZeroVector;
+    bool bCameraLag = true;
 };
 
 // This pawn and the story are scoped to the night map. No permanent inventory or save state.

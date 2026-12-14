@@ -8,6 +8,10 @@
 #include "Engine/GameViewportClient.h"
 #include "Engine/World.h"
 #include "EngineUtils.h"
+#include "HAL/IConsoleManager.h"
+#include "GameFramework/SpringArmComponent.h"
+#include "Components/SkeletalMeshComponent.h"
+#include "UObject/ConstructorHelpers.h"
 #include "GameFramework/CharacterMovementComponent.h"
 #include "GameFramework/PlayerController.h"
 #include "InputCoreTypes.h"
@@ -96,6 +100,118 @@ AWARainMode::AWARainMode()
 {
     DefaultPawnClass = AWARainWitness::StaticClass();
     PlayerControllerClass = APlayerController::StaticClass();
+}
+
+namespace RainNight
+{
+// Scope to these offline maps. A tagged override can be removed at PIE shutdown.
+static void SetClarity(bool bEnable)
+{
+    const FName Tag(TEXT("RainNight.Clarity"));
+    const auto Set = [bEnable, Tag](const TCHAR* Name, const TCHAR* Value)
+    {
+        if (IConsoleVariable* Setting = IConsoleManager::Get().FindConsoleVariable(Name))
+        {
+            if (bEnable) Setting->Set(Value, ECVF_SetByCode, Tag);
+            else Setting->Unset(ECVF_SetByCode, Tag);
+        }
+    };
+#if WITH_EDITOR
+    Set(TEXT("r.Editor.Viewport.OverridePIEScreenPercentage"), TEXT("0"));
+#endif
+    Set(TEXT("r.ScreenPercentage"), TEXT("100"));
+    Set(TEXT("r.AntiAliasingMethod"), TEXT("2"));
+    Set(TEXT("r.TemporalAA.Quality"), TEXT("2"));
+    Set(TEXT("r.Tonemapper.Sharpen"), TEXT("0.4"));
+    Set(TEXT("r.MaxAnisotropy"), TEXT("8"));
+    Set(TEXT("r.Streaming.MipBias"), TEXT("0"));
+}
+}
+
+void AWARainMode::BeginPlay()
+{
+    Super::BeginPlay();
+    RainNight::SetClarity(true);
+}
+
+void AWARainMode::EndPlay(const EEndPlayReason::Type Reason)
+{
+    RainNight::SetClarity(false);
+    Super::EndPlay(Reason);
+}
+
+AWACampusMode::AWACampusMode()
+{
+    static ConstructorHelpers::FClassFinder<APawn> CharacterBP(TEXT("/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter"));
+    static ConstructorHelpers::FClassFinder<APlayerController> ControllerBP(TEXT("/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController"));
+    DefaultPawnClass = CharacterBP.Class;
+    PlayerControllerClass = ControllerBP.Class;
+}
+
+void AWACampusMode::BeginPlay()
+{
+    Super::BeginPlay();
+    if (APlayerController* PC = GetWorld()->GetFirstPlayerController())
+    {
+        EnableInput(PC);
+        InputComponent->BindKey(EKeys::V, IE_Pressed, this, &AWACampusMode::ToggleView);
+        InputComponent->BindKey(EKeys::T, IE_Pressed, this, &AWACampusMode::ResetPractice);
+        ApplyView();
+    }
+    // The training class is optional on migration copies without the combat module.
+    if (UClass* Target = FindObject<UClass>(nullptr, TEXT("/Script/WastelandAdventure.WATrainingTarget")))
+    {
+        Practice = GetWorld()->SpawnActor<AActor>(Target, FVector(0, 4630, 80), FRotator(0,90,0));
+    }
+}
+
+void AWACampusMode::ResetPractice()
+{
+    if (Practice.IsValid())
+    {
+        if (UFunction* Reset = Practice->FindFunction(TEXT("ResetTarget")))
+        {
+            Practice->ProcessEvent(Reset, nullptr);
+        }
+    }
+}
+
+void AWACampusMode::RestartPlayer(AController* NewPlayer)
+{
+    Super::RestartPlayer(NewPlayer);
+    if (ACharacter* Character = NewPlayer ? NewPlayer->GetCharacter() : nullptr)
+    {
+        if (USpringArmComponent* Arm = Character->FindComponentByClass<USpringArmComponent>())
+        {
+            OriginalArmLength = Arm->TargetArmLength;
+            OriginalOffset = Arm->TargetOffset;
+            bCameraLag = Arm->bEnableCameraLag;
+            ApplyView();
+        }
+    }
+}
+
+void AWACampusMode::ToggleView()
+{
+    bFirstPerson = !bFirstPerson;
+    ApplyView();
+}
+
+void AWACampusMode::ApplyView()
+{
+    APlayerController* PC = GetWorld()->GetFirstPlayerController();
+    ACharacter* Character = PC ? PC->GetCharacter() : nullptr;
+    if (!Character) return;
+    if (USpringArmComponent* Arm = Character->FindComponentByClass<USpringArmComponent>())
+    {
+        Arm->TargetArmLength = bFirstPerson ? 0.f : OriginalArmLength;
+        Arm->TargetOffset = bFirstPerson ? FVector(0,0,66) : OriginalOffset;
+        Arm->bEnableCameraLag = !bFirstPerson && bCameraLag;
+        Character->bUseControllerRotationYaw = bFirstPerson;
+        Character->GetCharacterMovement()->bOrientRotationToMovement = !bFirstPerson;
+        Character->GetMesh()->SetOwnerNoSee(bFirstPerson);
+        Character->GetMesh()->VisibilityBasedAnimTickOption = EVisibilityBasedAnimTickOption::AlwaysTickPoseAndRefreshBones;
+    }
 }
 
 AWARainWitness::AWARainWitness()

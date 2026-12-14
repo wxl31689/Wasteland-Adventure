@@ -109,7 +109,7 @@ private:
 			Test->TestEqual(TEXT("Dead damage/heal/initialize do not notify"), Observer->ChangeCount, 4);
 			Test->TestEqual(TEXT("Dead actor never repeats death"), Observer->DeathCount, 1);
 			Test->TestTrue(TEXT("Health death does not enable ragdoll"), !Pawn->GetMesh()->IsSimulatingPhysics());
-			Test->TestTrue(TEXT("Health death does not disable accepted movement mode"), Pawn->GetCharacterMovement()->MovementMode != MOVE_None);
+			Test->TestTrue(TEXT("Player death now disables movement until explicit reset or respawn"), Pawn->GetCharacterMovement()->MovementMode == MOVE_None);
 			Health->ResetHealth(); CheckHP(100.0f); Test->TestFalse(TEXT("Runtime reset explicitly revives"), Health->IsDead()); Capture(TEXT("Reset100"));
 		});
 		Add(TEXT("New life accepts exactly one subsequent hit"), 0.4, [this, World]

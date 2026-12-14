@@ -3,7 +3,7 @@
 ## 项目边界
 
 - 显示名称 Wasteland Adventure；工程和 C++ 模块名 WastelandAdventure。
-- 固定使用 UE 5.8.4、Windows x64、C++ + Blueprint、纯单机离线架构。
+- 主线使用 UE 5.9.0 Preview 2、Windows x64、C++ + Blueprint、纯单机离线架构。
 - 修改前检查相关文件、Git 状态与本文档。保留用户变更和已有历史，禁止无关修改、大规模重构、自动升级引擎。
 - 不修改引擎源码或安装配置，不伪造 `.uproject`、`.uasset`、`.umap` 或测试证据。资源必须由 UE 编辑器、官方模板或真实导入流程产生。
 - 保留官方 Third Person C++ 模板附带的变体文件；它们不是本项目已实现的 RPG 系统。本阶段不扩展这些变体。

@@ -1,20 +1,19 @@
-# 单机架构规划
+# Wasteland Adventure 单机架构
 
-本文是后续设计，不表示对应系统已实现。当前代码基线仅为官方 Third Person C++ 模板，含用户批准保留的变体。
+主线使用 UE 5.9.0 Preview 2、Windows x64 和单机架构，沿用官方 Third Person C++ 基础。Health/Stamina/Combat/Feedback/Life均为同一正式Character的原生默认子组件，Blueprint只绑定资源和参数；禁止重复增加Health/Stamina/Combat。
 
-| 领域 | 规划职责与边界 |
+| 模块 | 当前职责 |
 | --- | --- |
-| 核心框架 | GameMode 管理当前游戏规则；GameInstance Subsystem 管理跨地图本地会话；LocalPlayer Subsystem 管理本地玩家服务。按阶段引入，避免全局单例与循环依赖。 |
-| 角色控制 | PlayerController 处理本地输入与 UI 焦点；Character/MovementComponent 负责移动、跳跃、相机；Enhanced Input 管理映射。 |
-| 战斗 | 独立组件管理动作状态、命中和伤害规则；动画只发送明确事件；本阶段不实现。 |
-| 属性与技能 | 数据资产定义配置，运行时组件保存可变状态；是否使用 GAS 留待需求和成本评估，不提前引入。 |
-| 怪物 AI | 后续评估 AIController、感知与 StateTree；不让关卡蓝图承载核心 AI。官方模板变体不是本项目 AI 交付。 |
-| 地图与场景 | 地图按区域组织；先验证小型关卡，再根据预算决定 World Partition/流送；所有 `.umap` 使用 LFS。 |
-| 背包和装备 | 稳定物品 ID、只读定义和运行时实例分离；装备效果通过明确接口应用到角色，不直接耦合 UI。 |
-| 任务 | 数据驱动定义、可序列化本地任务状态、明确事件接口；不以场景 Actor 指针作为持久存档键。 |
-| 本地 SaveGame | 带版本号、稳定 ID、校验与迁移策略；采用本地槽位和可恢复写入；不使用在线数据库。 |
-| UMG UI | UI 展示状态并发出意图，核心规则留在 C++；避免逐帧轮询和跨 Widget 强依赖。 |
+| Character / PlayerController | 原Enhanced Input、行走/奔跑/跳跃/闪避、相机；死亡和受击只增加动作门槛，正常运动参数不变。 |
+| WAHealthComponent | HP边界、唯一实际伤害入口、死亡一次通知、死亡后普通治疗拒绝、显式ResetHealth；不Tick。Actor AnyDamage转交一次。 |
+| WAStaminaComponent | 20/秒奔跑、25闪避、10攻击、1秒后15/秒恢复；活跃时才Tick，死亡暂停恢复。 |
+| WACombatComponent | 受理/资源/0.6冷却，当前Montage实例的AttackHitCheck触发原球扫/遮挡20伤害；一次性与重入保护，无Tick。 |
+| WAHitFeedbackComponent | 观察真实负HP变化，静态目标闪色或玩家受击Montage，0.2秒状态窗口与一次定时清理；不修改HP、不Tick。 |
+| WAPlayerLifeComponent | 死亡锁定/动画/暂停体力，单一3秒计时器、碰撞安全传送、显式属性重置、恢复控制与输入锁配对；不Tick。 |
+| WATrainingTarget / Arena / HUD | 当前地图内的原生训练目标、可见训练区与状态展示，R复位、K死亡测试；无AI，退出World即清理。 |
 
-依赖方向：资源定义 → 运行时领域组件 → 玩家/游戏框架 → UI 与表现。保存层序列化领域状态，而非整个 UObject 图。日志与测试通过稳定接口观测状态。
+依赖方向：正式Character组合领域组件；Combat只提交一次Actor伤害，Health提交状态后通知表现与生命周期。动画只提供命中事件，不能额外扣体力或自行扣血。死亡优先于受击、攻击和闪避；原DefaultSlot共用，不引入冲突Slot或新状态机框架。
 
-本项目只提供离线单玩家体验；不引入 RPC、复制、服务器、EOS 或网络账户。后续模块拆分必须有真实调用边界和构建证据，不预建空模块。
+控制契约：地面行走可攻击，受理停止奔跑，攻击/闪避互斥，空中禁攻；攻击中跳跃取消待命中事件。合法受击中断攻击/闪避/奔跑，短反应期阻止新动作；死亡禁止移动、视角、跳跃、闪避和攻击。已受理攻击中断保留费用/冷却，仅新生命显式清理冷却。
+
+后续AI、背包、技能、存档/完整UI、探索和打包属于规划，未实现。继续使用离线单玩家，不引入RPC、复制、Dedicated Server、EOS、数据库或GAS。官方变体保留，不能当成本项目已验收功能。完整结果及限制见[第三阶段最终验收](Phase3_6Acceptance.md)。

@@ -36,6 +36,8 @@ public:
 	void ResetStamina();
 	/** Character sets this only for an accepted dodge and clears it on finish/cancellation. */
 	void SetDodging(bool bActive);
+	/** Death pauses recovery without altering stamina tuning or ordinary action rules. */
+	void SetRecoverySuspended(bool bSuspended);
 
 	UFUNCTION(BlueprintPure, Category="Stamina")
 	float GetCurrentStamina() const { return CurrentStamina; }
@@ -85,6 +87,7 @@ private:
 	float CurrentStamina = 100.0f;
 
 	bool bInitialized = false, bNotifying = false;
+	bool bRecoverySuspended = false;
 	bool bSprinting = false, bDodging = false, bRecovering = false;
 	FTimerHandle RecoveryTimer;
 	void NormalizeConfiguration();

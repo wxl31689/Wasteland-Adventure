@@ -21,12 +21,12 @@ public class WastelandAdventure : ModuleRules
 			"Slate"
 		});
 
+		PrivateDependencyModuleNames.AddRange(new string[] { "AnimGraphRuntime" }); // Built-in montage notify at runtime.
 		PrivateDependencyModuleNames.Add("SlateCore");
 
 		if (Target.bBuildEditor)
 		{
 			PrivateDependencyModuleNames.Add("UnrealEd"); // Actual PIE input/physics regression test only.
-			PrivateDependencyModuleNames.Add("AnimGraphRuntime"); // Inspect real running animation nodes in editor tests.
 		}
 
 		PublicIncludePaths.AddRange(new string[] {

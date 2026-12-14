@@ -1,6 +1,6 @@
 # 《本人在場》雨夜 · UE 5.9 第一人称原型
 
-使用现有 UE 5.9 Preview 2 迁移副本。关卡为 `/Game/BenRenZaiChang/GateStudy/Lvl_RainNight`，仅此地图通过 World Settings 使用 `AWARainMode`。保留原来的 `Lvl_RongpuRain` 与工程默认地图。本分支依赖上一次的疗养院场景，远程基础工程仍关联 5.8，请在 5.9 迁移副本中使用。5.8 不应加载或重存这些二进制资源。
+使用 UE 5.9 Preview 2 主线。关卡为 `/Game/BenRenZaiChang/GateStudy/Lvl_RainNight`，仅此地图通过 World Settings 使用 `AWARainMode`。保留原来的 `Lvl_RongpuRain` 与工程默认地图。主线已包含依赖的疗养院资源。5.8 不应加载或重存这些二进制资源。
 
 ## 试玩
 

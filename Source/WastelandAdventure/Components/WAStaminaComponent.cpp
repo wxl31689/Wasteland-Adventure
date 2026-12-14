@@ -53,7 +53,7 @@ bool UWAStaminaComponent::CanAffordStamina(float Amount) const
 
 bool UWAStaminaComponent::TryConsumeStamina(float Amount)
 {
-	if (bNotifying || !FMath::IsFinite(Amount) || Amount < 0.0f) { return false; }
+	if (bRecoverySuspended || bNotifying || !FMath::IsFinite(Amount) || Amount < 0.0f) { return false; }
 	InitializeStamina();
 	if (!CanAffordStamina(Amount)) { return false; }
 	if (Amount == 0.0f) { return true; }
@@ -64,7 +64,7 @@ bool UWAStaminaComponent::TryConsumeStamina(float Amount)
 
 bool UWAStaminaComponent::StartSprinting()
 {
-	if (bNotifying) { return false; }
+	if (bRecoverySuspended || bNotifying) { return false; }
 	InitializeStamina();
 	if (IsStaminaDepleted()) { return false; }
 	ClearRecovery(); bSprinting = true;
@@ -123,7 +123,7 @@ void UWAStaminaComponent::ClearRecovery()
 void UWAStaminaComponent::QueueRecovery()
 {
 	ClearRecovery();
-	if (!bSprinting && !bDodging && CurrentStamina < MaxStamina && StaminaRegenRate > 0.0f && GetWorld())
+	if (!bRecoverySuspended && !bSprinting && !bDodging && CurrentStamina < MaxStamina && StaminaRegenRate > 0.0f && GetWorld())
 	{
 		if (StaminaRegenDelay <= 0.0f) { BeginRecovery(); }
 		else { GetWorld()->GetTimerManager().SetTimer(RecoveryTimer, this, &UWAStaminaComponent::BeginRecovery, StaminaRegenDelay, false); }
@@ -133,13 +133,13 @@ void UWAStaminaComponent::QueueRecovery()
 
 void UWAStaminaComponent::BeginRecovery()
 {
-	bRecovering = !bSprinting && !bDodging && CurrentStamina < MaxStamina && StaminaRegenRate > 0.0f;
+	bRecovering = !bRecoverySuspended && !bSprinting && !bDodging && CurrentStamina < MaxStamina && StaminaRegenRate > 0.0f;
 	UpdateTickState();
 }
 
 void UWAStaminaComponent::UpdateTickState()
 {
-	SetComponentTickEnabled((bSprinting && !bDodging && SprintDrainRate > 0.0f) || bRecovering);
+	SetComponentTickEnabled(!bRecoverySuspended && ((bSprinting && !bDodging && SprintDrainRate > 0.0f) || bRecovering));
 }
 
 void UWAStaminaComponent::SetStaminaAndNotify(float Value)
@@ -172,4 +172,12 @@ void UWAStaminaComponent::TickComponent(float DeltaTime, ELevelTick TickType, FA
 		SetStaminaAndNotify(CurrentStamina + Gain);
 		if (CurrentStamina >= MaxStamina) { ClearRecovery(); UpdateTickState(); }
 	}
+}
+
+void UWAStaminaComponent::SetRecoverySuspended(bool bSuspended)
+{
+	if (bRecoverySuspended==bSuspended) { return; }
+	bRecoverySuspended=bSuspended;
+	if (bSuspended) { bSprinting=false; bDodging=false; ClearRecovery(); UpdateTickState(); }
+	else { QueueRecovery(); }
 }

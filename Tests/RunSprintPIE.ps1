@@ -1,5 +1,5 @@
 [CmdletBinding()]
-param([string]$EngineRoot = 'F:\levn\game\Epic\UE_5.8')
+param([string]$EngineRoot = 'F:\levn\game\Epic\UE_5.9')
 
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path -Parent $PSScriptRoot

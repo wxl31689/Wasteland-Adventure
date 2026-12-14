@@ -3,6 +3,12 @@
 
 #include "WastelandAdventurePlayerController.h"
 #include "WastelandAdventureCharacter.h"
+#include "Components/WACombatComponent.h"
+#include "Components/WAHealthComponent.h"
+#include "Gameplay/WATrainingArena.h"
+#include "EngineUtils.h"
+#include "Engine/World.h"
+#include "InputCoreTypes.h"
 #include "Camera/PlayerCameraManager.h"
 #include "EnhancedInputSubsystems.h"
 #include "Engine/LocalPlayer.h"
@@ -50,12 +56,18 @@ void AWastelandAdventurePlayerController::FlushPressedKeys()
 	{
 		SprintCharacter->StopSprint();
 		SprintCharacter->CancelDodge();
+		SprintCharacter->GetCombatComponent()->CancelAttack();
 	}
 }
 
 void AWastelandAdventurePlayerController::SetupInputComponent()
 {
 	Super::SetupInputComponent();
+#if !UE_BUILD_SHIPPING
+	InputComponent->BindKey(EKeys::F5,IE_Pressed,this,&AWastelandAdventurePlayerController::CombatTraining);
+	InputComponent->BindKey(EKeys::R,IE_Pressed,this,&AWastelandAdventurePlayerController::ResetTrainingTargets);
+	InputComponent->BindKey(EKeys::K,IE_Pressed,this,&AWastelandAdventurePlayerController::TestPlayerDeath);
+#endif
 
 	// only add IMCs for local player controllers
 	if (IsLocalPlayerController())
@@ -84,4 +96,27 @@ bool AWastelandAdventurePlayerController::ShouldUseTouchControls() const
 {
 	// are we on a mobile platform? Should we force touch?
 	return SVirtualJoystick::ShouldDisplayTouchInterface() || bForceTouchControls;
+}
+
+void AWastelandAdventurePlayerController::CombatTraining()
+{
+#if !UE_BUILD_SHIPPING
+ AWastelandAdventureCharacter* P=Cast<AWastelandAdventureCharacter>(GetPawn());if(!P||P->GetHealthComponent()->IsDead()){return;}
+ AWATrainingArena* Arena=nullptr;for(TActorIterator<AWATrainingArena> It(GetWorld());It;++It){Arena=*It;break;}
+ if(!Arena){Arena=GetWorld()->SpawnActor<AWATrainingArena>(AWATrainingArena::StaticClass(),FVector(65000,0,1000),FRotator::ZeroRotator);}
+ if(Arena){Arena->EnterTraining(P);}
+#endif
+}
+void AWastelandAdventurePlayerController::ResetTrainingTargets()
+{
+#if !UE_BUILD_SHIPPING
+ for(TActorIterator<AWATrainingArena> It(GetWorld());It;++It){It->ResetTargets();}
+#endif
+}
+void AWastelandAdventurePlayerController::TestPlayerDeath()
+{
+#if !UE_BUILD_SHIPPING
+ bool Training=false;for(TActorIterator<AWATrainingArena> It(GetWorld());It;++It){Training=true;break;}
+ if(Training){if(AWastelandAdventureCharacter* P=Cast<AWastelandAdventureCharacter>(GetPawn())){P->GetHealthComponent()->ApplyDamage(1000);}}
+#endif
 }

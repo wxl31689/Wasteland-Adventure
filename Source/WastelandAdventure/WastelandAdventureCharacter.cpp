@@ -3,6 +3,9 @@
 #include "WastelandAdventureCharacter.h"
 #include "Components/WAHealthComponent.h"
 #include "Components/WAStaminaComponent.h"
+#include "Components/WACombatComponent.h"
+#include "Components/WAHitFeedbackComponent.h"
+#include "Components/WAPlayerLifeComponent.h"
 #include "Engine/World.h"
 #include "Templates/UnrealTemplate.h"
 #include "Engine/LocalPlayer.h"
@@ -31,6 +34,9 @@ AWastelandAdventureCharacter::AWastelandAdventureCharacter()
 {
 	HealthComponent = CreateDefaultSubobject<UWAHealthComponent>(TEXT("HealthComponent"));
 	StaminaComponent = CreateDefaultSubobject<UWAStaminaComponent>(TEXT("StaminaComponent"));
+	CombatComponent = CreateDefaultSubobject<UWACombatComponent>(TEXT("CombatComponent"));
+	HitFeedbackComponent = CreateDefaultSubobject<UWAHitFeedbackComponent>(TEXT("HitFeedbackComponent"));
+	LifeComponent = CreateDefaultSubobject<UWAPlayerLifeComponent>(TEXT("LifeComponent"));
 	GetCharacterMovement()->AddTickPrerequisiteComponent(StaminaComponent);
 	DodgeKey = EKeys::LeftControl;
 	// Set size for collision capsule
@@ -117,7 +123,7 @@ void AWastelandAdventureCharacter::SetupPlayerInputComponent(UInputComponent* Pl
 		// Looking
 		EnhancedInputComponent->BindAction(LookAction, ETriggerEvent::Triggered, this, &AWastelandAdventureCharacter::Look);
 
-		// Keep template IMCs intact. The local context adds only sprint and dodge keys.
+		// Keep template IMCs intact. The same local context adds sprint, dodge and attack keys.
 		if (APlayerController* PlayerController = Cast<APlayerController>(GetController()))
 		{
 			if (UEnhancedInputLocalPlayerSubsystem* Subsystem = ULocalPlayer::GetSubsystem<UEnhancedInputLocalPlayerSubsystem>(PlayerController->GetLocalPlayer()))
@@ -131,12 +137,16 @@ void AWastelandAdventureCharacter::SetupPlayerInputComponent(UInputComponent* Pl
 					DodgeAction = NewObject<UInputAction>(this, TEXT("IA_Dodge"), RF_Transient);
 					DodgeAction->ValueType = EInputActionValueType::Boolean;
 					SprintMappingContext->MapKey(DodgeAction, DodgeKey);
+					AttackAction = NewObject<UInputAction>(this, TEXT("IA_Attack"), RF_Transient);
+					AttackAction->ValueType = EInputActionValueType::Boolean;
+					SprintMappingContext->MapKey(AttackAction, EKeys::LeftMouseButton);
 				}
 
 				EnhancedInputComponent->BindAction(SprintAction, ETriggerEvent::Started, this, &AWastelandAdventureCharacter::StartSprint);
 				EnhancedInputComponent->BindAction(SprintAction, ETriggerEvent::Completed, this, &AWastelandAdventureCharacter::StopSprint);
 				EnhancedInputComponent->BindAction(SprintAction, ETriggerEvent::Canceled, this, &AWastelandAdventureCharacter::StopSprint);
 				EnhancedInputComponent->BindAction(DodgeAction, ETriggerEvent::Started, this, &AWastelandAdventureCharacter::OnDodgeInput);
+				EnhancedInputComponent->BindAction(AttackAction, ETriggerEvent::Started, this, &AWastelandAdventureCharacter::OnAttackInput);
 				Subsystem->AddMappingContext(SprintMappingContext, 1);
 				SprintInputSubsystem = Subsystem;
 			}
@@ -150,6 +160,7 @@ void AWastelandAdventureCharacter::SetupPlayerInputComponent(UInputComponent* Pl
 
 void AWastelandAdventureCharacter::StartSprint()
 {
+	if (HealthComponent->IsDead() || HitFeedbackComponent->IsReacting() || CombatComponent->IsAttacking()) { return; }
 	if (GetController() && !GetController()->IsMoveInputIgnored())
 	{
 		bSprintHeld = true;
@@ -186,6 +197,7 @@ void AWastelandAdventureCharacter::UpdateMovementSpeed()
 
 void AWastelandAdventureCharacter::RemoveSprintMapping()
 {
+	CombatComponent->CancelAttack();
 	CancelDodge();
 	StopSprint();
 	if (UEnhancedInputLocalPlayerSubsystem* Subsystem = SprintInputSubsystem.Get())
@@ -197,7 +209,7 @@ void AWastelandAdventureCharacter::RemoveSprintMapping()
 
 bool AWastelandAdventureCharacter::CanJumpInternal_Implementation() const
 {
-	return !bIsDodging && Super::CanJumpInternal_Implementation();
+	return !HealthComponent->IsDead() && !HitFeedbackComponent->IsReacting() && !bIsDodging && Super::CanJumpInternal_Implementation();
 }
 
 void AWastelandAdventureCharacter::OnMovementModeChanged(EMovementMode PreviousMovementMode, uint8 PreviousCustomMode)
@@ -214,10 +226,20 @@ void AWastelandAdventureCharacter::OnDodgeInput()
 	TryDodge();
 }
 
+void AWastelandAdventureCharacter::OnAttackInput()
+{
+	TryAttack();
+}
+
+bool AWastelandAdventureCharacter::TryAttack()
+{
+	return CombatComponent->TryAttack();
+}
+
 bool AWastelandAdventureCharacter::TryDodge()
 {
 	UCharacterMovementComponent* Movement = GetCharacterMovement();
-	if (bStartingDodge || bIsDodging || bDodgeOnCooldown || !GetController() || GetController()->IsMoveInputIgnored()
+	if (HealthComponent->IsDead() || HitFeedbackComponent->IsReacting() || CombatComponent->IsAttacking() || bStartingDodge || bIsDodging || bDodgeOnCooldown || !GetController() || GetController()->IsMoveInputIgnored()
 		|| !Movement->IsActive() || !Movement->IsMovingOnGround() || bPressedJump
 		|| !FMath::IsFinite(DodgeDistance) || DodgeDistance <= 0.0f
 		|| !FMath::IsFinite(DodgeDuration) || DodgeDuration <= 0.0f
@@ -381,7 +403,7 @@ void AWastelandAdventureCharacter::Look(const FInputActionValue& Value)
 
 void AWastelandAdventureCharacter::DoMove(float Right, float Forward)
 {
-	if (bIsDodging) { return; }
+	if (HealthComponent->IsDead() || bIsDodging) { return; }
 	if (GetController() != nullptr)
 	{
 		// find out which way is forward
@@ -402,6 +424,7 @@ void AWastelandAdventureCharacter::DoMove(float Right, float Forward)
 
 void AWastelandAdventureCharacter::DoLook(float Yaw, float Pitch)
 {
+	if (HealthComponent->IsDead()) { return; }
 	if (GetController() != nullptr)
 	{
 		// add yaw and pitch input to controller
@@ -420,4 +443,13 @@ void AWastelandAdventureCharacter::DoJumpEnd()
 {
 	// signal the character to stop jumping
 	StopJumping();
+}
+
+void AWastelandAdventureCharacter::ResetTransientActions()
+{
+	CombatComponent->CancelAttack();
+	ClearDodgeState();
+	StopSprint();
+	StopJumping();
+	ConsumeMovementInputVector();
 }

@@ -22,6 +22,9 @@ public:
 
 	/** Keep the public engine input-flush interface available to UI and regression tests. */
 	virtual void FlushPressedKeys() override;
+	UFUNCTION(Exec) void CombatTraining();
+	UFUNCTION(Exec) void ResetTrainingTargets();
+	UFUNCTION(Exec) void TestPlayerDeath();
 	
 protected:
 

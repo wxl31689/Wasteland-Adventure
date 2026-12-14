@@ -18,6 +18,9 @@ class UAnimMontage;
 class UEnhancedInputLocalPlayerSubsystem;
 class UWAHealthComponent;
 class UWAStaminaComponent;
+class UWACombatComponent;
+class UWAHitFeedbackComponent;
+class UWAPlayerLifeComponent;
 struct FInputActionValue;
 
 DECLARE_LOG_CATEGORY_EXTERN(LogTemplateCharacter, Log, All);
@@ -45,7 +48,15 @@ class AWastelandAdventureCharacter : public ACharacter
 
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
 	TObjectPtr<UWAStaminaComponent> StaminaComponent;
+
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
+	TObjectPtr<UWACombatComponent> CombatComponent;
 	
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
+	TObjectPtr<UWAHitFeedbackComponent> HitFeedbackComponent;
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
+	TObjectPtr<UWAPlayerLifeComponent> LifeComponent;
+
 protected:
 
 	/** Jump Input Action */
@@ -142,6 +153,9 @@ private:
 	TObjectPtr<UInputAction> DodgeAction;
 
 	UPROPERTY(Transient)
+	TObjectPtr<UInputAction> AttackAction;
+
+	UPROPERTY(Transient)
 	TObjectPtr<UInputMappingContext> SprintMappingContext;
 
 	TWeakObjectPtr<UEnhancedInputLocalPlayerSubsystem> SprintInputSubsystem;
@@ -154,6 +168,7 @@ private:
 	bool bSprintNeedsRelease = false;
 	bool bStartingDodge = false;
 	void OnDodgeInput();
+	void OnAttackInput();
 	bool StartDodge(const FVector& Direction);
 	void FinishDodge();
 	void ResetDodgeCooldown();
@@ -181,6 +196,9 @@ public:
 	/** Returns true only when a grounded dodge was accepted; suitable for future stamina costs. */
 	UFUNCTION(BlueprintCallable, Category="Movement|Dodge")
 	bool TryDodge();
+
+	UFUNCTION(BlueprintCallable, Category="Combat|Attack")
+	bool TryAttack();
 
 	/** Interrupt movement, retaining the cooldown so input cancellation cannot bypass it. */
 	UFUNCTION(BlueprintCallable, Category="Movement|Dodge")
@@ -210,6 +228,13 @@ public:
 
 public:
 
+	/** Death/respawn clears only transient actions and their timers, preserving normal movement settings. */
+	void ResetTransientActions();
+	UFUNCTION(BlueprintPure, Category="Combat")
+	UWAHitFeedbackComponent* GetHitFeedbackComponent() const { return HitFeedbackComponent; }
+	UFUNCTION(BlueprintPure, Category="Life")
+	UWAPlayerLifeComponent* GetLifeComponent() const { return LifeComponent; }
+
 	/** Returns CameraBoom subobject **/
 	FORCEINLINE class USpringArmComponent* GetCameraBoom() const { return CameraBoom; }
 
@@ -222,7 +247,9 @@ public:
 	UFUNCTION(BlueprintPure, Category="Stamina")
 	UWAStaminaComponent* GetStaminaComponent() const { return StaminaComponent; }
 
+	UFUNCTION(BlueprintPure, Category="Combat")
+	UWACombatComponent* GetCombatComponent() const { return CombatComponent; }
+
 	UFUNCTION(BlueprintPure, Category="Stamina")
 	bool IsSprintReleaseRequired() const { return bSprintNeedsRelease; }
 };
-

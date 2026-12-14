@@ -1,6 +1,6 @@
 # 《本人在場》榕埔療養院 · 连续院区验收
 
-在 UE 5.9 Preview 2 的迁移副本里打开 `/Game/Maps/Asylum/L_Asylum_Blockout_01`，选择默认出生点播放。WASD 移动、鼠标观察、空格跳跃、V 切换第一和第三人称。进入北楼最里面的病区，靠近训练目标后面朝它点击鼠标左键，T 重置。测试采用现有角色输入。姿态、体力和攻击逻辑来自本机已有角色模块。
+在 UE 5.9 Preview 2 主线打开 `/Game/Maps/Asylum/L_Asylum_Blockout_01`，选择默认出生点播放。WASD 移动、鼠标观察、空格跳跃、V 切换第一和第三人称。进入北楼最里面的病区，靠近训练目标后面朝它点击鼠标左键，T 重置。测试采用现有角色输入。姿态、体力和攻击逻辑来自工程内的角色模块。
 
 ## 建筑与动线
 
@@ -24,7 +24,7 @@
 
 在工程根运行 `Tests/BuildEditor.ps1`。已有地图直接打开。首次生成只适用于缺少目标地图、已具备原院区资源的迁移工程。用 UnrealEditor-Cmd 和 `-run=pythonscript -script=<Tests/Asylum/Build.py绝对路径> -nullrhi -unattended`。脚本复用 GateStudy 的生成函数、材质、标牌和榕树。用 UnrealEditor 加载地图，传入 `-ExecutePythonScript=<Tests/Asylum/Walk.py绝对路径> -RenderOffscreen -d3d12 -nosound -unattended -multiprocess`。记录位于 `Saved/Verification/Asylum`。
 
-开发环境使用本机 UE 5.9 副本及已经存在的角色和训练模块。远程基础分支仍关联 UE 5.8，独立分支仅承载对应增量。缺少 WATrainingTarget 的工程会跳过生成训练目标，命中测试依赖本机已有组件。工作区原有第三人称角色、蒙太奇等改动由原开发分支维护。
+主线包含训练目标、角色组件和动画资产。运行前先用 Git LFS 拉取二进制资源，按[主线迁移验收](UE59Migration.md)构建编辑器目标。
 
 ## 本轮记录
 
@@ -39,4 +39,4 @@
 - 通过。第一人称相机高 158.15 cm，跳跃时胶囊中心最高 219.65 cm。V 切到第三人称后相机与角色中心相距约 335 cm，切回后 66 cm。使用增强输入模拟左键，训练目标从 100 降到 80，T 重置至 100。院内测试采用原有近战组件，目标为静态方块。
 - 通过。运行时读回渲染比例 100、抗锯齿方法 2、纹理 Mip 偏移 0、各向异性 8。分段设置 30 和 60 帧上限，共采集 2,434 和 4,577 个移动期间的回调间隔。中位间隔约为 31 ms、16 ms。两段路线不同，统计为编辑器回调间隔，不代表最低帧或稳定帧率。
 - 待人工验收。真实鼠标手感、第三人称在所有狭角的遮挡、所有边界逐点碰撞、全屏长时性能。启动仍有 13 条历史 LogAutomationTest 条件错误，走查脚本通过。后续范围包括敌人、九章剧情与本图的联动、实际第七层异常及高层内部。
-- 交付范围为新地图、场景网格、Tests/Asylum 下两个脚本、RainNight/WARainNight.h 和 .cpp 以及本报告。Git 在独立索引上核对，复用 UE 5.9 分支，5.8 主线待迁移。
+- 交付范围为新地图、场景网格、Tests/Asylum 下两个脚本、RainNight/WARainNight.h 和 .cpp 以及本报告。此处记录院区最初的交付范围，主线合并结果见迁移验收。

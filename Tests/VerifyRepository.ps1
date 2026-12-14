@@ -4,6 +4,8 @@ param([string]$Git = 'F:\levn\app\Git\cmd\git.exe')
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path -Parent $PSScriptRoot
 if (-not (Test-Path -LiteralPath (Join-Path $projectRoot '.git'))) { throw 'Project-local Git repository is missing.' }
+$commonDir = & $Git -C $projectRoot rev-parse --path-format=absolute --git-common-dir
+if ($LASTEXITCODE -ne 0) { throw 'Cannot locate shared Git directory.' }
 $tracked = @(& $Git -C $projectRoot ls-files)
 if ($LASTEXITCODE -ne 0) { throw 'git ls-files failed' }
 $forbidden = @($tracked | Where-Object { $_ -match '(^|/)(Binaries|Intermediate|Saved|DerivedDataCache|\.vs|\.idea|\.vscode)/|\.(sln|slnx|suo|vcxproj)$' })
@@ -19,7 +21,7 @@ foreach ($line in $lfsLines) {
     $oid = $Matches[1]
     $relative = $Matches[2]
     $workingFile = Join-Path $projectRoot $relative
-    $objectFile = Join-Path $projectRoot ('.git\lfs\objects\' + $oid.Substring(0,2) + '\' + $oid.Substring(2,2) + '\' + $oid)
+    $objectFile = Join-Path $commonDir ('lfs\objects\' + $oid.Substring(0,2) + '\' + $oid.Substring(2,2) + '\' + $oid)
     if (-not (Test-Path -LiteralPath $objectFile)) { throw "Missing LFS object: $relative" }
     if ((Get-FileHash -LiteralPath $workingFile -Algorithm SHA256).Hash.ToLowerInvariant() -ne $oid) { throw "Working file does not match index LFS OID: $relative" }
     if ((Get-FileHash -LiteralPath $objectFile -Algorithm SHA256).Hash.ToLowerInvariant() -ne $oid) { throw "Corrupt LFS object: $relative" }

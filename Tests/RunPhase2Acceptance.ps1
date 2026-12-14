@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [string]$EngineRoot = 'F:\levn\game\Epic\UE_5.8',
+    [string]$EngineRoot = 'F:\levn\game\Epic\UE_5.9',
     [ValidateSet('Default','D3D11')][string]$RHI = 'Default'
 )
 $ErrorActionPreference = 'Stop'

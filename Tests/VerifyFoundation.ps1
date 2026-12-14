@@ -17,7 +17,7 @@ foreach ($relative in $required) {
     Assert-Foundation (Test-Path -LiteralPath (Join-Path $projectRoot $relative) -PathType Leaf) "Exists: $relative"
 }
 $project = Get-Content -LiteralPath (Join-Path $projectRoot 'WastelandAdventure.uproject') -Raw | ConvertFrom-Json
-Assert-Foundation ($project.EngineAssociation -eq '5.8') 'Engine association is 5.8'
+Assert-Foundation ($project.EngineAssociation -eq '5.9') 'Engine association is 5.9'
 Assert-Foundation ([bool]($project.Modules | Where-Object { $_.Name -eq 'WastelandAdventure' -and $_.Type -eq 'Runtime' })) 'Native runtime module exists'
 $engineConfig = Get-Content -LiteralPath (Join-Path $projectRoot 'Config\DefaultEngine.ini') -Raw
 Assert-Foundation ($engineConfig -match 'GameDefaultMap=/Game/ThirdPerson/Lvl_ThirdPerson') 'Basic Third Person map is default'

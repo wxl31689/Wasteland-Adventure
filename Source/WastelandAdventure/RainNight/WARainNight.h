@@ -1,0 +1,77 @@
+#pragma once
+
+#include "CoreMinimal.h"
+#include "GameFramework/Character.h"
+#include "GameFramework/GameModeBase.h"
+#include "WARainNight.generated.h"
+
+class UCameraComponent;
+class USpotLightComponent;
+class USoundWaveProcedural;
+class UAudioComponent;
+class STextBlock;
+class SWidget;
+class UGameViewportClient;
+
+UCLASS()
+class AWARainMode : public AGameModeBase
+{
+    GENERATED_BODY()
+public:
+    AWARainMode();
+};
+
+// This pawn and the story are scoped to the night map. No permanent inventory or save state.
+UCLASS()
+class AWARainWitness : public ACharacter
+{
+    GENERATED_BODY()
+public:
+    AWARainWitness();
+    virtual void Tick(float DeltaSeconds) override;
+    virtual void BeginPlay() override;
+    virtual void EndPlay(const EEndPlayReason::Type Reason) override;
+    virtual void SetupPlayerInputComponent(UInputComponent* Input) override;
+
+    UFUNCTION(BlueprintCallable, Category="Night")
+    void ReadOrAnswer(int32 Answer = 0);
+
+    UFUNCTION(BlueprintCallable, Category="Night")
+    void ToggleLamp();
+
+    UFUNCTION(BlueprintCallable, Category="Night")
+    void ResetStory();
+
+    UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Night")
+    int32 Beat = 0;
+
+    UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Night")
+    int32 Ending = 0;
+
+    UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Night")
+    int32 Echoes = 0;
+
+private:
+    UPROPERTY() TObjectPtr<UCameraComponent> Eye;
+    UPROPERTY() TObjectPtr<USpotLightComponent> Torch;
+    UPROPERTY() TObjectPtr<USoundWaveProcedural> Ambience;
+    UPROPERTY() TObjectPtr<UAudioComponent> Speaker;
+
+    void Enter(int32 Index);
+    void BuildOverlay();
+    void UpdateOverlay();
+    void QueueSound();
+    void Interact() { ReadOrAnswer(); }
+    void First() { ReadOrAnswer(1); }
+    void Second() { ReadOrAnswer(2); }
+    void Third() { ReadOrAnswer(3); }
+    void Help() { bHelp = !bHelp; }
+    bool CanReach() const;
+    TSharedPtr<SWidget> Layer;
+    TSharedPtr<STextBlock> Title, Line, Prompt, Guide;
+    TWeakObjectPtr<UGameViewportClient> Viewport;
+    int32 NextBeat = INDEX_NONE;
+    float Age = 0, TimeLeft = 0, SoundTime = 0, HitTime = -1, Stride = 0;
+    bool bLamp = true, bHelp = true;
+    FRandomStream Noise{1984};
+};

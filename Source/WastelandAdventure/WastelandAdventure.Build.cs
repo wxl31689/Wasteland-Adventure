@@ -21,7 +21,7 @@ public class WastelandAdventure : ModuleRules
 			"Slate"
 		});
 
-		PrivateDependencyModuleNames.AddRange(new string[] { });
+		PrivateDependencyModuleNames.Add("SlateCore");
 
 		if (Target.bBuildEditor)
 		{

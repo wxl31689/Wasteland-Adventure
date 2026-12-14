@@ -1105,4 +1105,5 @@ def build():
     cameras()
     finish()
 
-build()
+if not globals().get('RAIN_IMPORT_ONLY', False):
+    build()

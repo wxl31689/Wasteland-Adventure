@@ -3,6 +3,7 @@ import unreal as u
 import json, time, math, traceback
 from pathlib import Path
 folder=Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir()))/'Verification'/'RainNight'
+folder=folder/'Records'
 folder.mkdir(exist_ok=True,parents=True)
 levels=u.get_editor_subsystem(u.LevelEditorSubsystem)
 editor=u.get_editor_subsystem(u.UnrealEditorSubsystem)
@@ -72,6 +73,7 @@ def tick(dt):
                     assert tagged and all(a.get_editor_property('hidden')!=visible for a in tagged),tag
             if beat==0:
                 pawn.read_or_answer(0)  # too far away
+                assert not prop('compared_records') and prop('evidence_page')==0
                 pawn.toggle_lamp()
                 pawn.toggle_lamp()
         elapsed=t-state['since']
@@ -119,6 +121,28 @@ def tick(dt):
             snap(shots[beat])
             state.update(phase='shot',since=t)
             return
+        if beat in (6,11):
+            if state['phase']!='reading':
+                pawn.read_or_answer(3)
+                assert prop('evidence_page')==0
+                pawn.read_or_answer(0)
+                assert prop('evidence_page')==(1 if beat==6 else 4)
+                state.update(phase='reading',since=t)
+                if first:
+                    path=folder/('Handwritten.png' if beat==6 else 'DriverLog.png')
+                    u.SystemLibrary.execute_console_command(game,'Shot ShowUI filename='+path.as_posix(),pc)
+                return
+            if beat==6:
+                pawn.close_evidence()
+                assert prop('evidence_page')==0 and prop('beat')==6
+                pawn.read_or_answer(0)
+                for key,page in [(0,1),(2,2),(1,1),(2,2),(0,3),(1,5),(1,1),(2,2),(0,3),(2,6)]:
+                    pawn.read_or_answer(key)
+                    assert prop('evidence_page')==page,(key,page)
+                pawn.close_evidence()
+                pawn.read_or_answer(0)
+                assert prop('evidence_page')==6
+            assert prop('compared_records')
         if beat==5:
             assert all(a.get_editor_property('hidden') for a in u.GameplayStatics.get_all_actors_with_tag(game,u.Name('Borrowed')))
             assert prop('echoes')==1

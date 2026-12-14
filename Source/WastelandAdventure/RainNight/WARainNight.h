@@ -9,8 +9,9 @@ class UCameraComponent;
 class USpotLightComponent;
 class USoundWaveProcedural;
 class UAudioComponent;
+class SBorder;
 class STextBlock;
-class SWidget;
+class SOverlay;
 class UGameViewportClient;
 
 UCLASS()
@@ -51,7 +52,21 @@ public:
     UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Night")
     int32 Echoes = 0;
 
+    UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Night")
+    int32 EvidencePage = 0;
+
+    UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Night")
+    bool bComparedRecords = false;
+
+    UFUNCTION(BlueprintCallable, Category="Night")
+    void CloseEvidence();
+
 private:
+    void ShowEvidence(int32 Page);
+    bool HandleEvidence(int32 Answer);
+    TSharedPtr<SBorder> EvidenceCard;
+    TSharedPtr<STextBlock> EvidenceText;
+    uint8 ReadCopies = 0;
     UPROPERTY() TObjectPtr<UCameraComponent> Eye;
     UPROPERTY() TObjectPtr<USpotLightComponent> Torch;
     UPROPERTY() TObjectPtr<USoundWaveProcedural> Ambience;
@@ -67,7 +82,7 @@ private:
     void Third() { ReadOrAnswer(3); }
     void Help() { bHelp = !bHelp; }
     bool CanReach() const;
-    TSharedPtr<SWidget> Layer;
+    TSharedPtr<SOverlay> Layer;
     TSharedPtr<STextBlock> Title, Line, Prompt, Guide;
     TWeakObjectPtr<UGameViewportClient> Viewport;
     int32 NextBeat = INDEX_NONE;

@@ -14,6 +14,7 @@
 #include "Sound/SoundWaveProcedural.h"
 #include "Styling/CoreStyle.h"
 #include "Widgets/SOverlay.h"
+#include "Widgets/Layout/SBorder.h"
 #include "Widgets/Text/STextBlock.h"
 
 namespace RainNight
@@ -126,6 +127,7 @@ AWARainWitness::AWARainWitness()
 void AWARainWitness::SetupPlayerInputComponent(UInputComponent* Input)
 {
     Super::SetupPlayerInputComponent(Input);
+    Input->BindKey(EKeys::Q,IE_Pressed,this,&AWARainWitness::CloseEvidence);
     Input->BindKey(EKeys::E,IE_Pressed,this,&AWARainWitness::Interact);
     Input->BindKey(EKeys::F,IE_Pressed,this,&AWARainWitness::ToggleLamp);
     Input->BindKey(EKeys::H,IE_Pressed,this,&AWARainWitness::Help);
@@ -194,7 +196,23 @@ bool AWARainWitness::CanReach() const
 
 void AWARainWitness::ReadOrAnswer(int32 Answer)
 {
-    if(!CanReach()) return;
+    if(EvidencePage)
+    {
+        if(HandleEvidence(Answer)) return;
+    }
+    else
+    {
+        if(!CanReach()) return;
+        if(Beat==6 || Beat==11)
+        {
+            if(Answer==0)
+            {
+                if(Beat==6) ShowEvidence(bComparedRecords ? 6 : 1);
+                else if(bComparedRecords) ShowEvidence(4);
+            }
+            return;
+        }
+    }
     if(Beat==12)
     {
         if(Answer<1 || Answer>3) return;
@@ -206,9 +224,71 @@ void AWARainWitness::ReadOrAnswer(int32 Answer)
     TimeLeft=Beat==3?1.62f:.72f;
 }
 
+void AWARainWitness::CloseEvidence()
+{
+    EvidencePage=0;
+    if(EvidenceCard) EvidenceCard->SetVisibility(EVisibility::Collapsed);
+}
+
+void AWARainWitness::ShowEvidence(int32 Page)
+{
+    static const TCHAR* Pages[] = {
+        TEXT(""),
+        TEXT("榕埔療養院　｜　夜班手抄單\n民國五十八年　　轉送編號 012\n\n02:47　謝文生敲了兩次床沿。\n　　　 我問他是否繼續，他搖頭。\n　　　 本人要求停止。\n\n值班護理員　吳春枝\n\n[ 2 ] 翻看院方表格　　 [ Q ] 放回"),
+        TEXT("榕埔療養院　｜　轉送紀錄副本\n民國五十八年　　轉送編號 012\n\n02:47　謝文生。\n處置意見　本人在場。\n核閱　　　沈　　　　（紅印）\n\n[ 1 ] 回看手抄單　　 [ E ] 比對　　 [ Q ] 放回"),
+        TEXT("明川的勤務筆記\n\n兩張紙的編號與時刻相同。\n抄表的人究竟改了哪一項？\n\n[ 1 ] 轉送編號　　 [ 2 ] 本人的意願\n[ Q ] 放回重讀"),
+        TEXT("二樓值班室　｜　司機簽認欄\n\n03:00　候至三時，無人上車。\n\n夾頁　周明川手記\n012 號的護理原件寫著「本人要求停止」。\n院方寫了「本人在場」。在場，怎麼能算答應？\n\n[ E ] 合卷，回病房　　 [ Q ] 放回"),
+        TEXT("明川將兩張紙對齊。\n\n兩份都是 012 號。換掉的字在下一行。\n\n[ 1 ] 重讀兩張紙　　 [ 2 ] 記下本人的意願\n[ Q ] 放回"),
+        TEXT("勤務筆記　｜　已記下\n\n「本人要求停止」被抄成「本人在場」。\n明川將這兩句並排寫下，夾進勤務簿。\n\n[ E ] 收起筆記，回中庭　　 [ Q ] 留在護理站")
+    };
+    check(Page>0 && Page<UE_ARRAY_COUNT(Pages));
+    GetCharacterMovement()->StopMovementImmediately();
+    EvidencePage=Page;
+    if(Page==1) ReadCopies|=1;
+    if(Page==2) ReadCopies|=2;
+    if(EvidenceText) EvidenceText->SetText(FText::FromString(Pages[Page]));
+    if(EvidenceCard) EvidenceCard->SetVisibility(EVisibility::HitTestInvisible);
+}
+
+bool AWARainWitness::HandleEvidence(int32 Answer)
+{
+    // Return false only when the open document authorizes the normal chapter transition.
+    switch(EvidencePage)
+    {
+    case 1:
+        if(Answer==2) ShowEvidence(2);
+        break;
+    case 2:
+        if(Answer==1) ShowEvidence(1);
+        if(Answer==0 && ReadCopies==3) ShowEvidence(3);
+        break;
+    case 3:
+    case 5:
+        if(Answer==1) ShowEvidence(EvidencePage==3 ? 5 : 1);
+        if(Answer==2)
+        {
+            bComparedRecords=true;
+            ShowEvidence(6);
+        }
+        break;
+    case 4:
+    case 6:
+        if(Answer==0)
+        {
+            CloseEvidence();
+            return false;
+        }
+        break;
+    }
+    return true;
+}
+
 void AWARainWitness::ResetStory()
 {
     if(Beat!=RainNight::Last) return;
+    CloseEvidence();
+    ReadCopies=0;
+    bComparedRecords=false;
     Ending=Echoes=0;
     bLamp=true;
     HitTime=-1;
@@ -266,6 +346,15 @@ void AWARainWitness::BuildOverlay()
     [SAssignNew(Prompt,STextBlock).Font(FCoreStyle::GetDefaultFontStyle("Bold",17)).ColorAndOpacity(Gold).ShadowOffset(Offset)]
     +SOverlay::Slot().HAlign(HAlign_Center).VAlign(VAlign_Bottom).Padding(12,0,12,29)
     [SAssignNew(Guide,STextBlock).Font(FCoreStyle::GetDefaultFontStyle("Regular",14)).ColorAndOpacity(Ivory).ShadowOffset(Offset)];
+    Layer->AddSlot().HAlign(HAlign_Center).VAlign(VAlign_Center)
+    [SAssignNew(EvidenceCard,SBorder)
+        .BorderImage(FCoreStyle::Get().GetBrush("WhiteBrush"))
+        .BorderBackgroundColor(FLinearColor(.80f,.73f,.55f,.99f))
+        .Padding(FMargin(32,24)).Visibility(EVisibility::Collapsed)
+        [SAssignNew(EvidenceText,STextBlock)
+            .Font(FCoreStyle::GetDefaultFontStyle("Regular",17))
+            .ColorAndOpacity(FLinearColor(.056f,.042f,.025f))
+            .WrapTextAt(540.f)]];
     Viewport->AddViewportWidgetContent(Layer.ToSharedRef(),15);
 }
 
@@ -307,6 +396,7 @@ void AWARainWitness::UpdateOverlay()
         if(bHelp) Note=TEXT("WASD  行走      Shift  快步      F  手電筒      E  查看      H  隱藏引導");
     }
     if(NextBeat!=INDEX_NONE) { Hint.Empty(); Note.Empty(); }
+    if(EvidencePage) { Caption.Empty(); Hint.Empty(); Note.Empty(); }
     Title->SetText(FText::FromString(Banner));
     Line->SetText(FText::FromString(Caption));
     Prompt->SetText(FText::FromString(Hint));
@@ -331,7 +421,7 @@ void AWARainWitness::Tick(float Dt)
         TimeLeft-=Dt;
         if(TimeLeft<=0) Enter(NextBeat);
     }
-    if(NextBeat==INDEX_NONE)
+    if(NextBeat==INDEX_NONE && !EvidencePage)
     {
         float DX=0,DY=0;
         PC->GetInputMouseDelta(DX,DY);

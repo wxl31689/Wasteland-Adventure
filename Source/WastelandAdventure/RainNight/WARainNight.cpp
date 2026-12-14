@@ -11,6 +11,7 @@
 #include "GameFramework/CharacterMovementComponent.h"
 #include "GameFramework/PlayerController.h"
 #include "InputCoreTypes.h"
+#include "Misc/ConfigCacheIni.h"
 #include "Sound/SoundWaveProcedural.h"
 #include "Styling/CoreStyle.h"
 #include "Widgets/SOverlay.h"
@@ -127,6 +128,10 @@ AWARainWitness::AWARainWitness()
 void AWARainWitness::SetupPlayerInputComponent(UInputComponent* Input)
 {
     Super::SetupPlayerInputComponent(Input);
+    Input->BindKey(EKeys::Equals,IE_Pressed,this,&AWARainWitness::FasterLook);
+    Input->BindKey(EKeys::Add,IE_Pressed,this,&AWARainWitness::FasterLook);
+    Input->BindKey(EKeys::Hyphen,IE_Pressed,this,&AWARainWitness::SlowerLook);
+    Input->BindKey(EKeys::Subtract,IE_Pressed,this,&AWARainWitness::SlowerLook);
     Input->BindKey(EKeys::Q,IE_Pressed,this,&AWARainWitness::CloseEvidence);
     Input->BindKey(EKeys::E,IE_Pressed,this,&AWARainWitness::Interact);
     Input->BindKey(EKeys::F,IE_Pressed,this,&AWARainWitness::ToggleLamp);
@@ -140,6 +145,8 @@ void AWARainWitness::SetupPlayerInputComponent(UInputComponent* Input)
 void AWARainWitness::BeginPlay()
 {
     Super::BeginPlay();
+    GConfig->GetInt(TEXT("RainNight.Input"),TEXT("SensitivityPercent"),LookSensitivity,GGameUserSettingsIni);
+    LookSensitivity=FMath::Clamp(LookSensitivity,10,300);
     Ambience = NewObject<USoundWaveProcedural>(this);
     Ambience->NumChannels = 1;
     Ambience->SetSampleRate(24000);
@@ -181,6 +188,14 @@ void AWARainWitness::QueueSound()
         SoundTime+=1.f/24000.f;
     }
     Ambience->QueueAudio(reinterpret_cast<const uint8*>(PCM.GetData()),PCM.Num()*sizeof(int16));
+}
+
+void AWARainWitness::AdjustLookSensitivity(int32 Change)
+{
+    LookSensitivity=FMath::Clamp(LookSensitivity+Change,10,300);
+    GConfig->SetInt(TEXT("RainNight.Input"),TEXT("SensitivityPercent"),LookSensitivity,GGameUserSettingsIni);
+    GConfig->Flush(false,GGameUserSettingsIni);
+    SensitivityHintTime=2.f;
 }
 
 void AWARainWitness::ToggleLamp(){ bLamp=!bLamp; }
@@ -393,10 +408,11 @@ void AWARainWitness::UpdateOverlay()
             const TCHAR* Dir=FMath::Abs(Angle)>133?TEXT("身後"):Angle>26?TEXT("右側"):Angle<-26?TEXT("左側"):TEXT("前方");
             Hint=FString::Printf(TEXT("%s     /     %s %.1f m"),Scene.Trace,Dir,To.Size2D()/100.);
         }
-        if(bHelp) Note=TEXT("WASD  行走      Shift  快步      F  手電筒      E  查看      H  隱藏引導");
+        if(bHelp) Note=TEXT("WASD  行走      Shift  快步      F  手電筒      E  查看      − / =  視角靈敏度      H  隱藏引導");
     }
     if(NextBeat!=INDEX_NONE) { Hint.Empty(); Note.Empty(); }
     if(EvidencePage) { Caption.Empty(); Hint.Empty(); Note.Empty(); }
+    if(SensitivityHintTime>0.f) Note=FString::Printf(TEXT("視角靈敏度  %d%%     [ − ] 調低     [ = ] 調高"),LookSensitivity);
     Title->SetText(FText::FromString(Banner));
     Line->SetText(FText::FromString(Caption));
     Prompt->SetText(FText::FromString(Hint));
@@ -409,6 +425,7 @@ void AWARainWitness::Tick(float Dt)
     auto* PC=Cast<APlayerController>(Controller);
     if(!PC || !PC->IsLocalController()) return;
     Age+=Dt;
+    SensitivityHintTime=FMath::Max(0.f,SensitivityHintTime-Dt);
     BuildOverlay();
     QueueSound();
     if(Beat==RainNight::Dawn && Age>=3.1f && NextBeat==INDEX_NONE)
@@ -426,8 +443,10 @@ void AWARainWitness::Tick(float Dt)
         float DX=0,DY=0;
         PC->GetInputMouseDelta(DX,DY);
         FRotator R=PC->GetControlRotation().GetNormalized();
-        R.Yaw+=DX*.16f;
-        R.Pitch=FMath::Clamp(R.Pitch+DY*.16,-81.,81.);
+        // Mouse delta already represents this frame's travel on the configured axes.
+        const double LookScale=1.6*LookSensitivity/100.0;
+        R.Yaw+=DX*LookScale;
+        R.Pitch=FMath::Clamp(R.Pitch+DY*LookScale,-81.,81.);
         R.Roll=0;
         PC->SetControlRotation(R);
         if(Beat<RainNight::Dawn)

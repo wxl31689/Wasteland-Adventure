@@ -80,6 +80,12 @@ private:
     void First() { ReadOrAnswer(1); }
     void Second() { ReadOrAnswer(2); }
     void Third() { ReadOrAnswer(3); }
+    UPROPERTY(VisibleInstanceOnly, Category="Night")
+    int32 LookSensitivity = 100;
+    float SensitivityHintTime = 0.f;
+    void AdjustLookSensitivity(int32 Change);
+    void FasterLook() { AdjustLookSensitivity(10); }
+    void SlowerLook() { AdjustLookSensitivity(-10); }
     void Help() { bHelp = !bHelp; }
     bool CanReach() const;
     TSharedPtr<SOverlay> Layer;

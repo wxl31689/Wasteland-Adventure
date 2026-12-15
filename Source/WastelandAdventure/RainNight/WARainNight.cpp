@@ -155,9 +155,10 @@ void AWACampusMode::BeginPlay()
     {
         EnableInput(PC);
         InputComponent->BindKey(EKeys::V, IE_Pressed, this, &AWACampusMode::ToggleView);
-        InputComponent->BindKey(EKeys::T, IE_Pressed, this, &AWACampusMode::ResetPractice);
+        if (bPracticeEnabled) InputComponent->BindKey(EKeys::T, IE_Pressed, this, &AWACampusMode::ResetPractice);
         ApplyView();
     }
+    if (!bPracticeEnabled) return;
     // The training class is optional on migration copies without the combat module.
     if (UClass* Target = FindObject<UClass>(nullptr, TEXT("/Script/WastelandAdventure.WATrainingTarget")))
     {

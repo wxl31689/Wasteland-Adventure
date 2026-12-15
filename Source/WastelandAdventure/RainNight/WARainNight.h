@@ -34,6 +34,9 @@ public:
     virtual void BeginPlay() override;
     virtual void RestartPlayer(AController* NewPlayer) override;
 
+protected:
+    bool bPracticeEnabled = true;
+
 private:
     void ToggleView();
     void ApplyView();

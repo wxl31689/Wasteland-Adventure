@@ -55,6 +55,8 @@ def stage(n):
     result['stages'].append(n)
 
 def play():
+    # Scope the unfocused editor gain override to this offscreen test process.
+    command('au.DisableAppVolume 1')
     command('t.MaxFPS 45')
     result['pawn']=pawn.get_class().get_name()
     result['mode']=mode.get_class().get_name()
@@ -63,6 +65,13 @@ def play():
     assert len(trays)==1
     tray=trays[0]
     result['rest']=str(tray.get_actor_location())
+    doors=u.GameplayStatics.get_all_actors_with_tag(game,'TreatmentDoor')
+    assert len(doors)==1
+    door=doors[0]
+    closed=door.get_actor_location().x
+    for name in ['Report','Call','Answer']:
+        a=u.GameplayStatics.get_all_actors_with_tag(game,'Opening'+name)
+        assert len(a)==1 and a[0].get_component_by_class(u.AudioComponent).get_editor_property('sound')
     stage(0)
     yield from photo('01Gate',90,9)
     yield from walk(0,-6390)
@@ -76,22 +85,46 @@ def play():
     yield from photo('04Tracks',119,-24)
     yield from photo('04Banyan',94,0)
     yield from walk(-634,-721)
+    assert mode.get_editor_property('at_banyan')
     yield from walk(-1120,-202)
     yield from photo('05Clinic',174,2)
     yield from walk(-2260,0)
     yield from walk(-2930,0)
     stage(2)
+    yield from photo('05Waiting',-76,-6)
     yield from photo('06West',180,-3)
     yield from press('E')
     stage(2)
     yield from walk(-3880,0)
     yield from photo('07Door',-153,-6)
     yield from walk(-4360,-101)
+    pc.set_control_rotation(u.Rotator(yaw=-90,pitch=0))
+    end=now+1.1
+    while now<end:
+        pawn.add_movement_input(u.Vector(0,-1,0),1.,False)
+        yield
+    result['closed_stop_y']=pawn.get_actor_location().y
+    assert -224<result['closed_stop_y']<-172,result
+    yield from walk(-4360,13)
+    yield from photo('07Closed',-90,1)
+    u.AudioMixerLibrary.start_recording_output(game,9.)
     yield from press('E')
     stage(3)
-    yield from pause(4.6)
+    yield from pause(3.6)
+    assert abs(door.get_actor_location().x-closed)<1
+    yield from pause(2.55)
     stage(4)
+    u.AudioMixerLibrary.stop_recording_output(game,u.AudioRecordingExportType.WAV_FILE,'Exchange_'+out.name,'')
+    result['travel_cm']=door.get_actor_location().x-closed
+    assert abs(result['travel_cm']-204)<1
+    yield from photo('07Open',-90,-3)
     yield from walk(-4360,-406)
+    yield from photo('08Surgery',-28,0)
+    yield from press('E')
+    stage(4)  # Looking away from the tray must not trigger the fall.
+    yield from press('F')
+    yield from photo('08Reflector',-23,0)
+    yield from press('F')
     yield from photo('08Room',-121,-14)
     light=pawn.get_component_by_class(u.SpotLightComponent)
     assert light and not light.is_visible()
@@ -102,16 +135,26 @@ def play():
     yield from press('F')
     assert light.is_visible()
     yield from photo('09Tray',-109,-17)
+    mixer=u.AudioMixerLibrary
+    export=u.AudioRecordingExportType.WAV_FILE
+    mixer.start_recording_output(game,7.0)
     yield from press('E')
     stage(5)
     yield from pause(.48)
-    command('HighResShot 1600x900 filename='+(out/'10Fall.png').as_posix())
-    result['shots'].append('10Fall')
+    # Keep a second run free of GPU readback while the tray is bouncing.
+    if '-ArrivalTiming' not in u.SystemLibrary.get_command_line():
+        command('HighResShot 1600x900 filename='+(out/'10Fall.png').as_posix())
+        result['shots'].append('10Fall')
     yield from pause(.62)
     result['floor']=str(tray.get_actor_location())
     assert tray.get_actor_location().z<8 and not light.is_visible()
-    yield from pause(2.5)
+    yield from pause(.5)
+    command('HighResShot 1600x900 filename='+(out/'11Black.png').as_posix())
+    result['shots'].append('11Black')
+    yield from pause(2.)
     stage(6)
+    mixer.stop_recording_output(game,export,'Impacts_'+out.name,'')
+    yield from pause(1.5)
     command('Input.+key E')
     for i in range(400):
         yield
@@ -121,6 +164,9 @@ def play():
     assert abs(pawn.get_actor_location().y+6840)<50
     yield from walk(0,-5900)
     stage(1)
+    yield from walk(0,-6320)
+    yield from press('E')
+    stage(1)  # Returning to the gate permits inspection without advancing to the clinic.
     assert all((out/(name+'.png')).is_file() for name in result['shots'])
 
 def finish(error=None):

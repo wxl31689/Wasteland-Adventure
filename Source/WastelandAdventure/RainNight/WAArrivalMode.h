@@ -4,6 +4,7 @@
 #include "WAArrivalMode.generated.h"
 
 class ACameraActor;
+class UPointLightComponent;
 
 // The four arrival spaces share one continuous world, with no travel or save-state dependency.
 UCLASS()
@@ -20,6 +21,8 @@ public:
     int32 Stage = 0;
 
 private:
+    void PlayLine(FName Tag, float Volume, float Pitch);
+    void UpdateRoute(const FVector& P, float Dt);
     void Interact();
     void ToggleLight();
     // A held key can deliver repeated Pressed events in Enhanced Input.
@@ -32,7 +35,15 @@ private:
     bool InReach() const;
     void SetCaption(const FString& Voice, const FString& Action);
     TWeakObjectPtr<APlayerController> Player;
-    TWeakObjectPtr<AActor> Tray;
+    TWeakObjectPtr<AActor> Tray, Door;
+    TWeakObjectPtr<UPointLightComponent> HallLight;
+    FVector DoorStart = FVector::ZeroVector;
+    float StoryTime = 0.f, Wind = 1.f, HallPower = 0.f;
+    float TreeTime = -1.f, SealTime = -1.f, HallTime = -1.f;
+    float SlideTime = -1.f, SwitchTime = -1.f;
+    bool bReport = false, bReply = false;
+    UPROPERTY(VisibleInstanceOnly, Category="Arrival")
+    bool bAtBanyan = false;
     TWeakObjectPtr<ACameraActor> FallCamera;
     UPROPERTY() TObjectPtr<USpotLightComponent> Light;
     UPROPERTY() TObjectPtr<USoundWaveProcedural> Sound;
@@ -41,9 +52,10 @@ private:
     TSharedPtr<STextBlock> Caption, Hint;
     TWeakObjectPtr<UGameViewportClient> Screen;
     float Age = 0.f, Outside = 1.f, Foot = 0.f, FootAge = 1.f;
+    int64 AudioSamples = 0;
     float Low = 0.f, AudioTime = 0.f;
     bool bReadSeal = false;
-    float FallStartAudio = 0.f;
+    void QueueFallAudio();
     int32 Impacts = 0;
     FRandomStream Weather{198410};
     FVector Rest = FVector::ZeroVector;

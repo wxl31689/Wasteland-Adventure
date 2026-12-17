@@ -16,6 +16,7 @@
 #include "Sound/SoundWaveProcedural.h"
 #include "Styling/CoreStyle.h"
 #include "Widgets/SOverlay.h"
+#include "Widgets/Layout/SBorder.h"
 #include "Widgets/Text/STextBlock.h"
 
 namespace Arrival
@@ -63,7 +64,7 @@ void AWAArrivalMode::BeginPlay()
     }
     Sound = NewObject<USoundWaveProcedural>(this);
     Sound->SetSampleRate(Arrival::Rate);
-    Sound->NumChannels = 1;
+    Sound->NumChannels = 2;
     Sound->Duration = INDEFINITELY_LOOPING_DURATION;
     Audio = NewObject<UAudioComponent>(this);
     Audio->bAllowSpatialization = false;
@@ -78,11 +79,19 @@ void AWAArrivalMode::BeginPlay()
         const FVector2D Shadow(1.5,1.5);
         SAssignNew(Overlay,SOverlay).Visibility(EVisibility::HitTestInvisible)
         + SOverlay::Slot().HAlign(HAlign_Center).VAlign(VAlign_Bottom).Padding(0,0,0,102)
-        [SAssignNew(Caption,STextBlock).Font(FCoreStyle::GetDefaultFontStyle("Regular",19))
-            .Justification(ETextJustify::Center).ColorAndOpacity(FLinearColor(.94f,.91f,.81f)).ShadowOffset(Shadow)]
+        [SAssignNew(CaptionBox,SBorder)
+            .BorderImage(FCoreStyle::Get().GetBrush("WhiteBrush"))
+            .BorderBackgroundColor(FLinearColor(.006f,.009f,.008f,.78f))
+            .Padding(FMargin(18,5)).Visibility(EVisibility::Collapsed)
+            [SAssignNew(Caption,STextBlock).Font(FCoreStyle::GetDefaultFontStyle("Regular",24))
+                .Justification(ETextJustify::Center).ColorAndOpacity(FLinearColor(.94f,.91f,.81f)).ShadowOffset(Shadow)]]
         + SOverlay::Slot().HAlign(HAlign_Center).VAlign(VAlign_Bottom).Padding(0,0,0,54)
-        [SAssignNew(Hint,STextBlock).Font(FCoreStyle::GetDefaultFontStyle("Bold",14))
-            .ColorAndOpacity(FLinearColor(.85f,.65f,.38f)).ShadowOffset(Shadow)];
+        [SAssignNew(HintBox,SBorder)
+            .BorderImage(FCoreStyle::Get().GetBrush("WhiteBrush"))
+            .BorderBackgroundColor(FLinearColor(.006f,.009f,.008f,.78f))
+            .Padding(FMargin(18,5)).Visibility(EVisibility::Collapsed)
+            [SAssignNew(Hint,STextBlock).Font(FCoreStyle::GetDefaultFontStyle("Bold",18))
+                .ColorAndOpacity(FLinearColor(.85f,.65f,.38f)).ShadowOffset(Shadow)]];
         Screen->AddViewportWidgetContent(Overlay.ToSharedRef(),15);
     }
     Player->SetControlRotation(FRotator(9.f,90.f,0.f));
@@ -94,7 +103,9 @@ void AWAArrivalMode::EndPlay(const EEndPlayReason::Type Reason)
     if (Audio) Audio->Stop();
     if (Overlay && Screen.IsValid()) Screen->RemoveViewportWidgetContent(Overlay.ToSharedRef());
     Overlay.Reset();
+    CaptionBox.Reset();
     Caption.Reset();
+    HintBox.Reset();
     Hint.Reset();
     Super::EndPlay(Reason);
 }
@@ -162,8 +173,16 @@ void AWAArrivalMode::ToggleLight()
 
 void AWAArrivalMode::SetCaption(const FString& Voice, const FString& Action)
 {
-    if (Caption && Caption->GetText().ToString()!=Voice) Caption->SetText(FText::FromString(Voice));
-    if (Hint && Hint->GetText().ToString()!=Action) Hint->SetText(FText::FromString(Action));
+    if (Caption && Caption->GetText().ToString()!=Voice)
+    {
+        Caption->SetText(FText::FromString(Voice));
+        CaptionBox->SetVisibility(Voice.IsEmpty()?EVisibility::Collapsed:EVisibility::HitTestInvisible);
+    }
+    if (Hint && Hint->GetText().ToString()!=Action)
+    {
+        Hint->SetText(FText::FromString(Action));
+        HintBox->SetVisibility(Action.IsEmpty()?EVisibility::Collapsed:EVisibility::HitTestInvisible);
+    }
 }
 
 void AWAArrivalMode::PlayLine(FName Tag, float Volume, float Pitch)
@@ -312,7 +331,7 @@ void AWAArrivalMode::QueueFallAudio()
     // Queue the whole beat before the camera moves. A slow render frame must
     // never insert silence between the three resonances.
     TArray<int16> Samples;
-    Samples.Reserve(Arrival::Rate*2);
+    Samples.Reserve(Arrival::Rate*4);
     float Filter=0.f;
     for (int32 I=0; I<Arrival::Rate*2; ++I)
     {
@@ -328,7 +347,9 @@ void AWAArrivalMode::QueueFallAudio()
                 .65f*FMath::Sin(8781*S)+.5f*FMath::Sin(15412*S));
         }
         X*=1.f-FMath::SmoothStep(1.68f,1.85f,T);
-        Samples.Add(static_cast<int16>(FMath::Clamp(X,-1.f,1.f)*28000.f));
+        const int16 Center=static_cast<int16>(FMath::Clamp(X,-1.f,1.f)*28000.f);
+        Samples.Add(Center);
+        Samples.Add(Center);
     }
     Sound->ResetAudio();
     Sound->QueueAudio(reinterpret_cast<const uint8*>(Samples.GetData()),Samples.Num()*sizeof(int16));
@@ -343,17 +364,36 @@ void AWAArrivalMode::MixAudio(float Dt)
     const bool bInHall=Pos.X<-2390 && FMath::Abs(Pos.Y)<920;
     Foot+=Player->GetPawn()->GetVelocity().Size2D()*Dt;
     if (Foot>143 && Stage<5) { FootAge=0; Foot=0; }
-    for (int32 Batch=0; Batch<2 && Sound->GetAvailableAudioByteCount()<4800; ++Batch)
+    for (int32 Batch=0; Batch<2 && Sound->GetAvailableAudioByteCount()<9600; ++Batch)
     {
         TArray<int16> Buffer;
-        Buffer.Reserve(1200);
+        Buffer.Reserve(2400);
         for (int32 I=0; I<1200; ++I)
         {
             const float N=Weather.FRandRange(-1.f,1.f);
             Low+=.055f*(N-Low);
-            const float Drip=FMath::Fmod(AudioTime,2.31f);
-            float X=.16f*Low*(.3f+Outside)+.016f*N*Outside+.023f*FMath::Sin(AudioTime*282.f);
-            X+=.059f*FMath::Exp(-Drip*25.f)*FMath::Sin(Drip*(5150+12000*Drip));
+            // Two independent, slowly beating gusts and a diffuse canopy above the path.
+            const float Gust=.72f+.24f*FMath::Sin(.81f*AudioTime)+.16f*FMath::Sin(2.04f*AudioTime);
+            Breeze+=.024f*(Weather.FRandRange(-1.f,1.f)-Breeze);
+            float X=(.19f*Low+.012f*N)*(.22f+Outside)*Gust+.015f*FMath::Sin(AudioTime*282.f);
+            float Side=.15f*Breeze*Outside*Gust;
+            if (AudioTime>=NextDrop)
+            {
+                DropStart=AudioTime;
+                DropPitch=Weather.FRandRange(3450.f,7210.f);
+                DropPan=Weather.FRandRange(-.78f,.78f);
+                NextDrop+=Weather.FRand()<.23f ? Weather.FRandRange(.21f,.42f) : Weather.FRandRange(.84f,2.73f);
+            }
+            const float T=AudioTime-DropStart;
+            if (T<.53f)
+            {
+                const float Tap=FMath::Sin(T*(DropPitch+9200.f*T))+.32f*FMath::Sin(T*DropPitch*1.73f);
+                const float Drop=(.097f*Tap*FMath::Exp(-T*24.f)+.068f*N*FMath::Exp(-T*121.f)
+                    +.012f*FMath::Sin(T*DropPitch*.64f)*FMath::Exp(-T*10.f))*(.52f+.48f*Outside);
+                X+=Drop;
+                Side+=Drop*DropPan;
+            }
+            Side*=Wind;
             X+=(Low+.18f*N)*.75f*FMath::Exp(-FootAge*20.f);
             // Sample clock keeps the delays intact across render stalls.
             X*=Wind;
@@ -381,7 +421,8 @@ void AWAArrivalMode::MixAudio(float Dt)
                     X+=FMath::Sin(S*1.915f)*(.34f*Low+.028f*FMath::Sin(2284*S+16*FMath::Sin(19*S)));
                 X+=.44f*Low*Pulse(SlideTime+1.64f,22.f);
             }
-            Buffer.Add(static_cast<int16>(FMath::Clamp(X,-1.f,1.f)*28000.f));
+            Buffer.Add(static_cast<int16>(FMath::Clamp(X-Side,-1.f,1.f)*28000.f));
+            Buffer.Add(static_cast<int16>(FMath::Clamp(X+Side,-1.f,1.f)*28000.f));
             FootAge+=1.f/Arrival::Rate;
             AudioTime=static_cast<float>(++AudioSamples)/Arrival::Rate;
         }

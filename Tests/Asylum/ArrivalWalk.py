@@ -54,6 +54,43 @@ def stage(n):
     assert actual==n,(actual,n,pawn.get_actor_location())
     result['stages'].append(n)
 
+def gate_checks():
+    result['gate_stops']=[]
+    mixer=u.AudioMixerLibrary
+    mixer.start_recording_output(game,12.)
+    yield from pause(8.)
+    mixer.stop_recording_output(game,u.AudioRecordingExportType.WAV_FILE,'Rain_'+out.name,'')
+    for x in [-348,-845,845,348]:
+        yield from walk(x,-6620)
+        yield from walk(x,-6440)
+        yield from pause(.32)
+        if x==-348:
+            yield from photo('01Seal',90,6)
+            yield from photo('01Lock',64,-38)
+        pc.set_control_rotation(u.Rotator(yaw=90,pitch=0))
+        start_y=pawn.get_actor_location().y
+        end=now+1.6
+        while now<end:
+            pawn.add_movement_input(u.Vector(0,1,0),1.,False)
+            yield
+        p=pawn.get_actor_location()
+        wall=abs(x)>400
+        front=-6215 if wall else -6247
+        gap=front-p.y
+        stop=dict(target=x,x=p.x,y=p.y,z=p.z,gap=gap,travel=p.y-start_y)
+        result['gate_stops'].append(stop)
+        u.log('GATE STOP '+str(stop))
+        assert 24<gap<59 and abs(x-p.x)<28 and p.y-start_y>75,stop
+        yield from walk(x,-6650)
+        yield from pause(.3)
+    yield from walk(0,-6650)
+    yield from photo('01Plate',90,30)
+    yield from press('F')
+    assert pawn.get_component_by_class(u.SpotLightComponent).is_visible()
+    yield from photo('01Light',90,-7)
+    yield from press('F')
+    yield from photo('01Print',90,-34)
+
 def play():
     # Scope the unfocused editor gain override to this offscreen test process.
     command('au.DisableAppVolume 1')
@@ -74,6 +111,8 @@ def play():
         assert len(a)==1 and a[0].get_component_by_class(u.AudioComponent).get_editor_property('sound')
     stage(0)
     yield from photo('01Gate',90,9)
+    check='-GateAcceptance' in u.SystemLibrary.get_command_line()
+    if check:yield from gate_checks()
     yield from walk(0,-6390)
     yield from press('E')
     stage(1)
@@ -86,7 +125,12 @@ def play():
     yield from photo('04Banyan',94,0)
     yield from walk(-634,-721)
     assert mode.get_editor_property('at_banyan')
+    if check:
+        yield from walk(-476,-795)
+        yield from photo('04Roots',57,-4)
+        yield from walk(-634,-721)
     yield from walk(-1120,-202)
+    if check:yield from photo('04Tower',58,44)
     yield from photo('05Clinic',174,2)
     yield from walk(-2260,0)
     yield from walk(-2930,0)
@@ -180,7 +224,7 @@ def finish(error=None):
 def tick(dt):
     global game,pc,pawn,mode,now
     try:
-        if time.monotonic()-start>330:raise TimeoutError()
+        if time.monotonic()-start>480:raise TimeoutError()
         game=editor.get_game_world()
         if not game:return
         pawn=u.GameplayStatics.get_player_pawn(game,0)

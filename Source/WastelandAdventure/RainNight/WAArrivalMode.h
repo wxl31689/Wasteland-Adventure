@@ -4,6 +4,7 @@
 #include "WAArrivalMode.generated.h"
 
 class ACameraActor;
+class SBorder;
 class UPointLightComponent;
 
 // The four arrival spaces share one continuous world, with no travel or save-state dependency.
@@ -48,12 +49,14 @@ private:
     UPROPERTY() TObjectPtr<USpotLightComponent> Light;
     UPROPERTY() TObjectPtr<USoundWaveProcedural> Sound;
     UPROPERTY() TObjectPtr<UAudioComponent> Audio;
+    TSharedPtr<SBorder> CaptionBox, HintBox;
     TSharedPtr<SOverlay> Overlay;
     TSharedPtr<STextBlock> Caption, Hint;
     TWeakObjectPtr<UGameViewportClient> Screen;
     float Age = 0.f, Outside = 1.f, Foot = 0.f, FootAge = 1.f;
     int64 AudioSamples = 0;
     float Low = 0.f, AudioTime = 0.f;
+    float Breeze = 0.f, NextDrop = .64f, DropStart = -1.f, DropPitch = 0.f, DropPan = 0.f;
     bool bReadSeal = false;
     void QueueFallAudio();
     int32 Impacts = 0;

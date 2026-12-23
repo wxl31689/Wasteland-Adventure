@@ -40,6 +40,13 @@ void AWAArrivalMode::BeginPlay()
     InputComponent->BindKey(EKeys::F,IE_Pressed,this,&AWAArrivalMode::ToggleLight);
     InputComponent->BindKey(EKeys::F,IE_Released,this,&AWAArrivalMode::ReleaseLight);
     InputComponent->BindKey(EKeys::E,IE_Released,this,&AWAArrivalMode::ReleaseInteract);
+    InputComponent->BindKey(EKeys::J,IE_Pressed,this,&AWAArrivalMode::ToggleJournal);
+    InputComponent->BindKey(EKeys::J,IE_Released,this,&AWAArrivalMode::ReleaseJournal);
+    for (const FKey& Key : {EKeys::One, EKeys::Two, EKeys::Three})
+    {
+        InputComponent->BindKey(Key,IE_Pressed,this,&AWAArrivalMode::ChooseDirection);
+        InputComponent->BindKey(Key,IE_Released,this,&AWAArrivalMode::ReleaseDirection);
+    }
     for (TActorIterator<AActor> It(GetWorld()); It; ++It)
     {
         if (It->ActorHasTag(TEXT("ArrivalTray"))) { Tray = *It; Rest = It->GetActorLocation(); }
@@ -92,6 +99,7 @@ void AWAArrivalMode::BeginPlay()
             .Padding(FMargin(18,5)).Visibility(EVisibility::Collapsed)
             [SAssignNew(Hint,STextBlock).Font(FCoreStyle::GetDefaultFontStyle("Bold",18))
                 .ColorAndOpacity(FLinearColor(.85f,.65f,.38f)).ShadowOffset(Shadow)]];
+        BuildJournal();
         Screen->AddViewportWidgetContent(Overlay.ToSharedRef(),15);
     }
     Player->SetControlRotation(FRotator(9.f,90.f,0.f));
@@ -100,6 +108,10 @@ void AWAArrivalMode::BeginPlay()
 
 void AWAArrivalMode::EndPlay(const EEndPlayReason::Type Reason)
 {
+    SetJournalOpen(false);
+    Journal.Reset();
+    Entries.Reset();
+    Direction.Reset();
     if (Audio) Audio->Stop();
     if (Overlay && Screen.IsValid()) Screen->RemoveViewportWidgetContent(Overlay.ToSharedRef());
     Overlay.Reset();
@@ -112,6 +124,7 @@ void AWAArrivalMode::EndPlay(const EEndPlayReason::Type Reason)
 
 void AWAArrivalMode::Advance(int32 Next)
 {
+    if (Next == 3 || Next == 5) SetJournalOpen(false);
     Stage = Next;
     Age = 0;
     UE_LOG(LogTemp,Display,TEXT("ARRIVAL stage=%d tray=%s"),Stage,*GetNameSafe(Tray.Get()));
@@ -132,7 +145,7 @@ bool AWAArrivalMode::InReach() const
     if (!Player.IsValid() || !Player->GetPawn()) return false;
     const FVector P = Player->GetPawn()->GetActorLocation();
     if (FMath::Abs(P.Z-92)>90.) return false;
-    if (Stage<=1 && !bReadSeal) return P.Y < -6100 && P.Y > -6500 && FMath::Abs(P.X)<330;
+    if (Stage<=1 && !Observations.Contains(EWAArrivalClue::Seal)) return P.Y < -6100 && P.Y > -6500 && FMath::Abs(P.X)<330;
     if (Stage==2) return FMath::Abs(P.X+4360)<183 && P.Y<97 && P.Y>-240;
     if (Stage==4 && Tray.IsValid() && P.Y < -347 && P.Y > -760)
     {
@@ -148,11 +161,16 @@ void AWAArrivalMode::Interact()
 {
     if (bInteractHeld) return;
     bInteractHeld=true;
+    if (bJournalOpen) return;
     if (Stage==6) { UGameplayStatics::OpenLevel(this,TEXT("/Game/Maps/Asylum/L_Asylum_Arrival_01")); return; }
-    if (!InReach()) return;
+    if (!InReach())
+    {
+        ExaminePrint();
+        return;
+    }
     if (Stage<=1)
     {
-        bReadSeal=true;
+        RecordClue(EWAArrivalClue::Seal);
         SealTime=AudioTime;
         if (Stage==0) Advance(1);
         UE_LOG(LogTemp,Display,TEXT("ARRIVAL seal examined"));
@@ -165,6 +183,9 @@ void AWAArrivalMode::ToggleLight()
 {
     if (!Light || Stage>=5 || bLightHeld) return;
     bLightHeld=true;
+    if (bJournalOpen) return;
+    FocusedPrint=EWAArrivalClue::None;
+    FocusSeconds=0.f;
     SwitchTime=AudioTime;
     Light->ToggleVisibility();
     UE_LOG(LogTemp,Display,TEXT("ARRIVAL flashlight=%d stage=%d t=%.3f"),
@@ -220,6 +241,7 @@ void AWAArrivalMode::UpdateRoute(const FVector& P, float Dt)
         if (!bReply && Age>=3.72f)
         {
             bReply=true;
+            RecordClue(EWAArrivalClue::DoorReply);
             PlayLine(TEXT("OpeningAnswer"),.67f,.84f);
         }
         if (Age>=4.84f)
@@ -262,14 +284,18 @@ void AWAArrivalMode::Tick(float Dt)
     switch (Stage)
     {
     case 0:
-        Cue=InReach()? TEXT("E　查看撕開的封條") : TEXT("民國七十三年　　榕埔療養院　　　　F　手電筒");
+        Cue=InReach()? TEXT("E　查看撕開的封條") : TEXT("民國七十三年　　榕埔療養院　　　F　手電筒　　J　手記");
         break;
     case 1:
         if (InReach()) Cue=TEXT("E　查看撕開的封條");
-        else if (bReadSeal && AudioTime-SealTime<3.6f) Cue=TEXT("封存十五年，紙的斷口卻是新的。");
+        else if (SealTime>=0 && AudioTime-SealTime<3.6f) Cue=TEXT("封存十五年，紙的斷口卻是新的。　J　手記");
         else if (P.Y<-6100) Cue=TEXT("走進院門");
         else if (bAtBanyan && SinceTree<3.3f) Cue=TEXT("〔榕樹後又響了兩步〕");
-        else if (P.Y<-1500) Cue=TEXT("沿著濕鞋印，走向院裡的榕樹");
+        else if (P.Y<-1500) Cue=TEXT("沿濕鞋印走向榕樹　　F　用手電筒低照鞋印");
+        else if (bWestDeduced) Cue=TEXT("鞋印轉向西翼　　穿過門診部");
+        else if (bAtBanyan && SinceTree<15.f)
+            Cue=Observations.Contains(EWAArrivalClue::CourtyardTurn)
+                ? TEXT("J　翻開手記，辨認鞋印的去向") : TEXT("樹池旁的泥印轉了彎　　F　低照鞋印");
         else Cue=TEXT("循鞋印前往西翼　　門診部");
         if (Line.IsEmpty() && Age<11.f && !bAtBanyan && P.Y>-6080)
             Line=TEXT("明川　「泥還沒乾。有人剛走過去。」");
@@ -318,9 +344,10 @@ void AWAArrivalMode::Tick(float Dt)
     case 6:
         if (Age<.75f) break;
         Line=TEXT("榕埔派出所　　出勤簿\n周明川　　　回報時間　＿＿：＿＿");
-        Cue=TEXT("第一章　完　　　　E　重返院門");
+        Cue=TEXT("第一章　完　　　J　回看手記　　　E　重返院門");
         break;
     }
+    UpdateInvestigation(Dt,Cue);
     SetCaption(Line,Cue);
     MixAudio(Dt);
 }

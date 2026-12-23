@@ -1,11 +1,18 @@
 #pragma once
 
 #include "RainNight/WARainNight.h"
+#include "InputCoreTypes.h"
 #include "WAArrivalMode.generated.h"
 
 class ACameraActor;
 class SBorder;
 class UPointLightComponent;
+
+UENUM()
+enum class EWAArrivalClue : uint8
+{
+    None, Seal, WetPrints, CourtyardTurn, ClinicTrail, DoorReply
+};
 
 // The four arrival spaces share one continuous world, with no travel or save-state dependency.
 UCLASS()
@@ -22,6 +29,35 @@ public:
     int32 Stage = 0;
 
 private:
+    // Chapter-local observations never gate a story stage or persist across a restart.
+    UPROPERTY(VisibleInstanceOnly, Category="Arrival|Investigation")
+    TArray<EWAArrivalClue> Observations;
+    UPROPERTY(VisibleInstanceOnly, Category="Arrival|Investigation")
+    EWAArrivalClue FocusedPrint = EWAArrivalClue::None;
+    UPROPERTY(VisibleInstanceOnly, Category="Arrival|Investigation")
+    bool bJournalOpen = false;
+    UPROPERTY(VisibleInstanceOnly, Category="Arrival|Investigation")
+    bool bWestDeduced = false;
+
+    void BuildJournal();
+    void ToggleJournal();
+    void ReleaseJournal() { bJournalHeld = false; }
+    void SetJournalOpen(bool bOpen);
+    void RefreshJournal();
+    void ChooseDirection(FKey Key);
+    void ReleaseDirection(FKey Key) { HeldDirections.RemoveSingle(Key); }
+    void RecordClue(EWAArrivalClue Clue);
+    EWAArrivalClue FindLitPrint() const;
+    void UpdateInvestigation(float Dt, FString& Cue);
+    void ExaminePrint();
+    TSharedPtr<SBorder> Journal;
+    TSharedPtr<STextBlock> Entries, Direction;
+    FString DirectionFeedback;
+    TArray<FKey, TInlineAllocator<3>> HeldDirections;
+    bool bJournalHeld = false;
+    float FocusSeconds = 0.f;
+    float ReadUntil = 0.f;
+
     void PlayLine(FName Tag, float Volume, float Pitch);
     void UpdateRoute(const FVector& P, float Dt);
     void Interact();
@@ -57,7 +93,6 @@ private:
     int64 AudioSamples = 0;
     float Low = 0.f, AudioTime = 0.f;
     float Breeze = 0.f, NextDrop = .64f, DropStart = -1.f, DropPitch = 0.f, DropPan = 0.f;
-    bool bReadSeal = false;
     void QueueFallAudio();
     int32 Impacts = 0;
     FRandomStream Weather{198410};

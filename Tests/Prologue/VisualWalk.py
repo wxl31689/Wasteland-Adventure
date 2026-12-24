@@ -1,0 +1,236 @@
+"""UE 5.9 D3D12 PIE. Start on PR02 home. Player actions use actual keys; no teleport, fixture changes or exposure commands."""
+import unreal as u
+import time,json,struct,math,hashlib,traceback
+from pathlib import Path
+root=Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
+proof=root/'Saved/Verification/PR03'
+out=proof/('Play_'+time.strftime('%Y%m%d_%H%M%S'))
+out.mkdir(parents=True)
+reference=json.loads((Path(__file__).with_name('Reference.json')).read_text(encoding='utf-8'))
+ed=u.get_editor_subsystem(u.UnrealEditorSubsystem)
+levels=u.get_editor_subsystem(u.LevelEditorSubsystem)
+G=u.GameplayStatics
+V=u.Vector
+clock=time.monotonic
+start=clock()
+data={'version':u.SystemLibrary.get_engine_version(),'checks':[],'pictures':{},'levels':{},'path':[]}
+def log(s):u.log('PR03 '+str(s))
+def save():
+    (out/'Play.json').write_text(json.dumps(data,indent=1,ensure_ascii=False),encoding='utf-8')
+def vec(o):return [round(t,3) for t in (o.x,o.y,o.z)]
+def rot(o):return [round(t,3) for t in (o.pitch,o.yaw,o.roll)]
+def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest().upper()
+def cmd(t):u.SystemLibrary.execute_console_command(game,t,pc)
+def pause(s,n=3):
+    until=clock()+s
+    while clock()<until or n>0:
+        n-=1
+        yield
+def settle(s):
+    t=G.get_time_seconds(game)
+    while G.get_time_seconds(game)-t<s:yield
+def press(k='E',duration=.115,after=.85):
+    cmd('Input.+key '+k)
+    yield from settle(duration)
+    cmd('Input.-key '+k)
+    yield from settle(after)
+def face(y,p=-10.):
+    pc.set_control_rotation(u.Rotator(yaw=y,pitch=p))
+    yield from settle(.2)
+def state(label,step,inside=False,carry=False):
+    sp=pawn.get_editor_property
+    pt=vec(pawn.get_actor_location())
+    observed=[sp('step').name.lower(),sp('inspecting'),sp('has_slip')]
+    data['checks'].append(dict(key=label,state=observed,position=pt,world=game.get_name(),t=G.get_time_seconds(game)))
+    log((label,observed,pt));save()
+    assert observed==[step,inside,carry],(label,observed,step,inside,carry)
+def walk(x,yaw):
+    yield from face(yaw)
+    pos=vec(pawn.get_actor_location())
+    start_x=pos[0]
+    sign=1 if x>start_x else -1
+    t=clock()
+    cmd('Input.+key W')
+    try:
+        while True:
+            yield
+            pos=vec(pawn.get_actor_location())
+            if (x-pos[0])*sign<=12:break
+            assert clock()-t<14 and abs(pos[2]+5909)<20,('blocked',pos,x,start_x)
+    finally:cmd('Input.-key W')
+    yield from settle(.4)
+    pos=vec(pawn.get_actor_location())
+    log('WALK '+str(pos))
+    assert abs(pos[0]-x)<50,(pos,x)
+    data['path'].append([game.get_name(),start_x,pos])
+def shot(key,ui=False,normal=False):
+    p=out/(key+'.png')
+    assert not p.exists()
+    mode='Shot ShowUI -nosuffix' if ui else ('Shot -nosuffix' if normal else 'HighResShot 1920x1200')
+    a=G.get_player_camera_manager(game,0)
+    row=dict(world=game.get_name(),mode=mode,pos=vec(a.get_camera_location()),rot=rot(a.get_camera_rotation()),fov=a.get_fov_angle())
+    cmd(mode+' filename='+p.as_posix())
+    t=clock()
+    while clock()-t<36:
+        yield
+        if p.exists() and p.stat().st_size>2048:
+            try:raw=p.read_bytes()
+            except OSError:continue
+            if b'IEND' in raw[-24:]:break
+    else:raise RuntimeError('Screenshot missing '+str(p))
+    row.update(size=struct.unpack('>II',raw[16:24]),sha256=digest(p))
+    if not ui and not normal:assert row['size']==(1920,1200)
+    data['pictures'][key]=row;save()
+    log('PNG '+key+' '+str(row['size']))
+    yield from pause(.18,4)
+def connect(room):
+    global game,pc,pawn
+    wanted={'Home':'L_PR02_MercerHome','Station':'L_PR02_CedarHollowPD','Arrival':'L_Asylum_Arrival_01'}[room]
+    t=clock()
+    while clock()-t<135:
+        yield
+        game=ed.get_game_world()
+        if not game or wanted not in game.get_name():continue
+        pc=G.get_player_controller(game,0)
+        pawn=G.get_player_character(game,0)
+        if pc and pawn and G.get_game_mode(game) and G.get_time_seconds(game)>.5:break
+    else:raise RuntimeError('travel incomplete '+room)
+    assert 'UEDPIE_' in game.get_path_name()
+    row=dict(world=game.get_path_name(),mode=G.get_game_mode(game).get_class().get_name(),pawn=pawn.get_class().get_name(),
+        position=vec(pawn.get_actor_location()))
+    row['settings']={key:u.SystemLibrary.get_console_variable_int_value(key) for key in
+         ['r.ShadowQuality','r.AmbientOcclusionLevels','r.ContactShadows','r.AntiAliasingMethod','r.Shadow.MaxResolution']}
+    row['offset']=u.SystemLibrary.get_console_variable_float_value('r.ExposureOffset')
+    data['levels'][room]=row;save()
+    log('IN '+str(row))
+    if room=='Arrival':
+        assert row['mode']=='WAArrivalMode' and G.get_game_mode(game).get_editor_property('stage')==0
+        return
+    assert row['mode']=='WAPrologueMode' and row['pawn']=='WAProloguePlayer'
+    assert row['settings']['r.ShadowQuality']>0 and row['offset']==0.
+    cmds=[a for a in G.get_all_actors_of_class(game,u.StaticMeshActor) if a.get_actor_label().startswith('PR02_')]
+    assert len(cmds)==(60 if room=='Home' else 77)
+    for a in cmds:
+        assert '/Finish03/M_PR03_' in a.static_mesh_component.get_material(0).get_path_name(),a
+    disk=root/'Content/Maps/Prologue/Rooms02'/(wanted+'.umap')
+    row.update(meshes=len(cmds),sha256=digest(disk))
+    assert row['sha256']==reference[room]['hash']
+    cmd('t.MaxFPS 45')
+    for k in ['r.ShadowQuality','r.ExposureOffset','r.ContactShadows','r.AmbientOcclusionLevels','r.ScreenPercentage']:cmd(k)
+    yield from settle(.5)
+def photo_set(room):
+    before=reference[room]['frames']
+    cams={c.get_actor_label():c for c in G.get_all_actors_of_class(game,u.CameraActor)}
+    for i,(label,old) in enumerate(before.items()):
+        a=cams['PR02_'+label]
+        pc.set_view_target_with_blend(a,0.)
+        yield from pause(2.7 if i==0 else 1.1,30 if i==0 else 15)
+        if i==0:yield from shot(label+'_Viewport',normal=True)
+        name=label+('_HQ' if i in [0,1,2,4] else '')
+        yield from shot(name,normal=i not in [0,1,2,4])
+        row=data['pictures'][name]
+        assert math.dist(row['pos'],old['pos'])<.26 and abs(row['fov']-old['fov'])<.2
+        assert max(abs(math.remainder(p-q,360)) for p,q in zip(row['rot'],old['rot']))<.07
+    pc.set_view_target_with_blend(pawn,0.)
+    yield from settle(.6)
+def act(tag):
+    found=G.get_all_actors_with_tag(game,u.Name('PR03_'+tag))
+    assert len(found)==1,(tag,len(found))
+    return found[0]
+def end_scene(next_room):
+    global game,pc,pawn
+    yield from press(after=.14)
+    game=pc=pawn=None
+    yield from connect(next_room)
+def play():
+    assert not ed.get_game_world()
+    u.SystemLibrary.execute_console_command(ed.get_editor_world(),'Editor.AsyncAssetCompilationFinishAll')
+    data['before']={'shadow':u.SystemLibrary.get_console_variable_int_value('r.ShadowQuality'),'ao':u.SystemLibrary.get_console_variable_int_value('r.AmbientOcclusionLevels')}
+    levels.editor_request_begin_play()
+    yield from connect('Home')
+    state('home start','breakfast')
+    yield from photo_set('Home')
+    yield from press()
+    state('far blocked','breakfast')
+    yield from walk(-6810,0.)
+    yield from face(180.)
+    yield from press()
+    state('facing away blocked','breakfast')
+    yield from face(0.,-24.)
+    yield from shot('Home_Standing')
+    yield from shot('Home_Player',ui=True)
+    cup=vec(act('Cup').get_actor_location())
+    yield from press(duration=1.25,after=.18)
+    state('hold once','breakfast',True)
+    yield from shot('Home_Slip')
+    yield from shot('Home_PickupUI',ui=True)
+    yield from press('Q')
+    state('cancel','breakfast')
+    yield from press(after=1.2)
+    yield from press()
+    state('cup moved','eighth',True)
+    assert abs(vec(act('Cup').get_actor_location())[1]-cup[1]+17)<.05
+    yield from shot('Home_Eighth')
+    yield from shot('Home_Reading',ui=True)
+    yield from press()
+    state('promise','packed',True,True)
+    assert act('Slip').get_editor_property('hidden')
+    yield from press()
+    state('take slip','packed',False,True)
+    yield from walk(-7322,180.)
+    yield from shot('Home_Exit',ui=True)
+    yield from end_scene('Station')
+    state('travel with slip','call',False,True)
+    yield from photo_set('Station')
+    yield from press()
+    state('far phone blocked','call',False,True)
+    yield from walk(-6750,0.)
+    yield from face(-16.,-23.)
+    yield from shot('Station_Standing')
+    yield from shot('Station_Player',ui=True)
+    yield from press(duration=1.12)
+    state('report heard','report',False,True)
+    yield from shot('Station_Call',ui=True)
+    yield from face(0.,-24.)
+    yield from press()
+    state('inspect log','report',True,True)
+    yield from shot('Station_Unsigned')
+    yield from press('Q')
+    state('back unsigned','report',False,True)
+    yield from press()
+    yield from press()
+    state('signed','signed',True,True)
+    yield from shot('Station_Signed')
+    yield from shot('Station_Ink',ui=True)
+    yield from press()
+    state('leave desk','signed',False,True)
+    yield from walk(-7310,180.)
+    yield from shot('Station_Exit',ui=True)
+    yield from end_scene('Arrival')
+    log('ARRIVAL OK')
+    yield from settle(.75)
+    yield from shot('Arrival_Handoff',ui=True)
+    assert data['levels']['Arrival']['settings']['r.ShadowQuality']==data['before']['shadow']
+    assert data['levels']['Arrival']['settings']['r.AmbientOcclusionLevels']==data['before']['ao']
+    levels.editor_request_end_play()
+    yield from pause(.9)
+    while ed.get_game_world():yield
+    data['complete']=True
+def tick(dt):
+    try:
+        if clock()-start>530:raise TimeoutError('PIE exceeded time limit')
+        next(flow)
+        return
+    except StopIteration:
+        log('PLAY_OK')
+    except Exception:
+        data['error']=traceback.format_exc()
+        u.log_error('PR03 FAILED '+data['error'])
+        if ed.get_game_world():levels.editor_request_end_play()
+    u.unregister_slate_post_tick_callback(handle)
+    save()
+    u.EditorPythonScripting.set_keep_python_script_alive(False)
+log('OUT '+str(out))
+flow=play()
+u.EditorPythonScripting.set_keep_python_script_alive(True)
+handle=u.register_slate_post_tick_callback(tick)

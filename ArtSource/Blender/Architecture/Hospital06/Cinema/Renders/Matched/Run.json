@@ -1,0 +1,26 @@
+{
+  "source": "CH07_StormCourt.blend",
+  "sha": "8a2f17468d3980c6ecca3e1b7ed8abcc6efba6f3eee8d57b0c596295c16123dc",
+  "camera": "02 | CH06 comparison",
+  "mode": "south",
+  "seconds": 65.78,
+  "device": "GPU",
+  "canvas": [
+    2560,
+    1520
+  ],
+  "frame": [
+    0,
+    1,
+    0,
+    1
+  ],
+  "samples": 40,
+  "adaptive": 0.024000000208616257,
+  "filter_width": 1.0700000524520874,
+  "color": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": 0.18000000715255737,
+  "denoiser": "OPENIMAGEDENOISE",
+  "passes": false
+}

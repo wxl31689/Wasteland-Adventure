@@ -109,3 +109,27 @@
 **本轮未执行**　未改动 C++ 和配置，未重建、未打包、未跑 T4 或九章回归。
 
 **待人工验收**　院门实际视线、砖色、钟楼比例及远景雾。
+
+## CH07 · 2026-12-26 · 医院 Blender 电影布光与分层渲染
+
+[审图报告](../World/CH07_Cinema.md)。F 盘 HEAD `f81bae236c517919ffe9419e743b48dd5c5990d5`，主线 HEAD `130b73ee7c224ad4651f45bf2acea2073963ac1a`。Windows x64，Blender 4.5.3 LTS 67807e1800cc，Cycles CUDA，GTX 1650 4096 MiB，驱动 617.42。
+
+**本轮实际执行**　A 为 `ArtSource/Blender/Architecture/Hospital06`，C 为其下 Cinema，D 为本机 `Saved/Verification/CH07`。Blender 共用参数 `--background --factory-startup -t 6 --python-exit-code 17 --python C/Scripts/<脚本> -- <参数>`。
+
+| 项目 | 脚本与参数 | 真实日志与结果 |
+| --- | --- | --- |
+| T0 环境及历史输入 | Probe.py 只读打开高模，核对 CH06 的 Delivery.json | Probe.log，确认 Metric、Cycles、FBX 和 19 个模块，90 个历史文件未变 |
+| T1 场景 | Stage.py A/CH06_High.blend C/CH07_StormCourt.blend | FinalStage.txt，47 个对象，内嵌 15 张材质贴图 |
+| T1 画面 | Render.py C/CH07_StormCourt.blend C/Renders/输出目录 模式。Hero 用 master，Matched 用 south，Stone 用 detail | Hero.txt、Matched.txt、DetailFinal.txt，三张 16 位 PNG 及多通道 EXR 正常写入，具体参数见各自 Run.json。退出时记录了一个未释放小内存块 |
+| T2 分层与复核 | Passes.py C/Renders/Hero/master.exr C/Renders/Layers，python D/Inspect.py C/Renders/Hero/master.exr，python D/InspectFinal.py | LayerFinal.txt、Results.log、Delivery.json，9 张预览、12 张 PNG 完整性、24 组通道及审图页逻辑通过。CheckLayers.err 记录试片直接访问像素失败，换用 EXR 图层读回完成 |
+| T0 输入与输出 SHA-256 | 逐文件记录在 D/Delivery.json | 清单 `232cb3ba7fcfdee50ecf401fe5319192d0197fad5b95b66a64ad48cf0cf44b27` |
+
+- 输入 CH06_High.blend　`4f9a355d8b38b7573f3f4214b5d3a3ad18debbc2655e98280c48679991df3dd4`
+- 输出 CH07_StormCourt.blend　`8a2f17468d3980c6ecca3e1b7ed8abcc6efba6f3eee8d57b0c596295c16123dc`
+- 原始多层 EXR　`fb0e82a100cd78d3ab58458a4299a237c1a04627ecdaf1d4e1ddd70306a6986f`
+
+**历史测试复用**　CH06 的模型与游戏资产哈希相同，沿用结构和通行证据，不用于证明新渲染效果。
+
+**本轮未执行**　UE5、PIE、重新构建、T4、浏览器端实际操作与实时画面诊断。
+
+**待人工验收**　原像素清晰度、冷暖和暗部层次、局部材质。

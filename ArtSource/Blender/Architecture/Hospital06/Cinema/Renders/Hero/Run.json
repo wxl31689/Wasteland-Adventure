@@ -1,0 +1,26 @@
+{
+  "source": "CH07_StormCourt.blend",
+  "sha": "8a2f17468d3980c6ecca3e1b7ed8abcc6efba6f3eee8d57b0c596295c16123dc",
+  "camera": "01 | Storm court",
+  "mode": "master",
+  "seconds": 170.27,
+  "device": "GPU",
+  "canvas": [
+    3840,
+    2016
+  ],
+  "frame": [
+    0,
+    1,
+    0,
+    1
+  ],
+  "samples": 48,
+  "adaptive": 0.024000000208616257,
+  "filter_width": 1.0700000524520874,
+  "color": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": 0.18000000715255737,
+  "denoiser": "OPENIMAGEDENOISE",
+  "passes": true
+}

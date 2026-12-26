@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cedar Hollow · 雨后前院</title>
+<style>
+*{box-sizing:border-box}body{background:#111413;color:#e4ded3;margin:auto;max-width:1800px;padding:18px 3vw 38px;font:14px/1.65 'Segoe UI','Microsoft YaHei',sans-serif}
+header,section,nav,footer,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,section,footer{justify-content:space-between}header{padding:4px 0 16px;border-bottom:1px solid #49443a}
+h1{margin:0;line-height:1.2;font:clamp(22px,2.2vw,34px)/1.35 Georgia,serif;letter-spacing:.07em;color:#fff3d9}
+small{color:#d0a569;letter-spacing:.16em;font:11px/1.4 Consolas,monospace}
+button,a{display:inline-block;background:none;color:#cfcac3;border:1px solid #434741;border-radius:3px;cursor:pointer;text-decoration:none;line-height:1.3;font:inherit;padding:6px 13px}
+button:hover,a:hover{background:#282c2b;color:white}button[aria-pressed=true]{color:#191917;border-color:#dab37e;background:#dab37e}
+section{padding:12px 0}nav{gap:7px}#stage{position:relative;overflow:hidden;background:#090b0a;isolation:isolate;border:1px solid #3b403f;height:clamp(260px,65vh,1200px);touch-action:none;cursor:zoom-in}
+#picture{position:absolute;inset:0;pointer-events:none}img{width:100%;height:100%;display:block;object-fit:contain;position:absolute;inset:0}
+#stage.zoom{cursor:grab}#stage.zoom.drag{cursor:grabbing}#stage:fullscreen{height:100vh}#slider{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:ew-resize;margin:0}
+#line{position:absolute;top:0;bottom:0;width:1px;background:#f1c88c;pointer-events:none}
+#line::after{content:'↔';position:absolute;top:48%;left:-15px;background:#171916;border:1px solid #d1aa75;padding:0;width:29px;height:29px;border-radius:50%;display:grid;place-items:center}
+[hidden]{display:none!important}.caption{padding:9px 0 12px;color:#b9bfb8;margin:0}#meta{font-family:Consolas,monospace;color:#dac098;font-size:12px}
+#channels{padding-bottom:12px}#channels button{font-size:13px;padding:4px 11px}
+footer{border-top:1px solid #49443a;padding-top:14px;color:#949c97;font-size:12px}
+@media(max-width:700px){body{padding:10px}#stage{height:52vh}button,a{padding:5px 8px}header .row{display:none}}
+</style></head>
+<body>
+<header><div><small>CH07 &nbsp; / &nbsp; SOUTH COURT &nbsp; / &nbsp; CYCLES</small><h1>CEDAR HOLLOW &nbsp;·&nbsp; 雨后前院</h1></div>
+<div class="row"><a href="CH07_StormCourt.blend">Blender 场景</a><a href="Renders/Hero/master.exr">多层 EXR</a></div></header>
+<section><nav id="tabs"><button>电影主图</button><button>同机位对比</button><button>砖石局部</button><button>分层预览</button></nav>
+<nav><button id="zoom">1:1 原像素</button><button id="full">全屏</button><a id="open" href="Renders/Hero/master.png" target="_blank">打开原图 ↗</a></nav></section>
+<nav id="channels" hidden></nav>
+<div id="stage"><div id="picture"><img id="current" alt="当前渲染图" draggable="false"><img id="previous" alt="上一版南立面" src="../Renders/South.png" hidden draggable="false"></div><div id="line" hidden></div><input type="range" id="slider" min="0" max="1000" value="500" aria-label="新旧画面分割位置" hidden></div>
+<section><p class="caption" id="caption"></p><div id="meta"></div></section>
+<footer><span>Blender 4.5.3　 /　 AgX　 /　 GPU CUDA　 /　 离线审图</span><span>点击图像查看原像素，按住拖拽平移。按 Esc 退出全屏。</span></footer>
+<script>
+const $=id=>document.getElementById(id),stage=$('stage'),pic=$('picture'),img=$('current'),old=$('previous'),line=$('line'),range=$('slider');
+const tabs=[...$('tabs').children],reveal=$('channels');
+const layers=[['Linear','合成前','合成前的去噪画面，按标准显示变换预览。'],['Albedo','漫反射色','查看砖色、石材和窗框本色。'],['Key','直接漫反射','曝光降低 1.35 档，检查日光与树影。'],['Reflections','直接光泽','检查积水、湿砖及玻璃上的高光。'],['AO','环境遮蔽','检查窗台、墙脚和屋檐下的接触暗部。'],['Normal','法线','世界空间方向，映射到可显示的 RGB 范围。'],['Depth','深度','近黑远白，预览范围 7 至 98 米。'],['Mist','雾因子','查看雾效随距离增长的权重。'],['Emission','自发光','检查铸铁路灯灯罩的自发光区域。']];
+let state=0,mag=false,left=0,topY=0,drag=null;
+function compare(){let x=range.value/10;line.style.left=x+'%';old.style.clipPath='inset(0 '+(100-x)+'% 0 0)'}
+function fit(){mag=false;left=topY=0;draw()}
+function draw(){
+ let w=mag?img.naturalWidth:stage.clientWidth,h=mag?img.naturalHeight:stage.clientHeight;
+ let x=Math.max(0,(w-stage.clientWidth)/2),y=Math.max(0,(h-stage.clientHeight)/2);
+ left=Math.min(x,Math.max(-x,left));topY=Math.min(y,Math.max(-y,topY));
+ Object.assign(pic.style,{width:w+'px',height:h+'px',left:((stage.clientWidth-w)/2+left)+'px',top:((stage.clientHeight-h)/2+topY)+'px'});
+ stage.classList.toggle('zoom',mag);$('zoom').textContent=mag?'适应窗口':'1:1 原像素'
+}
+function select(i,j=0){
+ state=i;const cmp=i===1;
+ tabs.forEach((el,k)=>el.setAttribute('aria-pressed',i===k));[...reveal.children].forEach((el,k)=>el.setAttribute('aria-pressed',k===j));
+ old.hidden=line.hidden=range.hidden=!cmp;reveal.hidden=i!==3;$('zoom').hidden=cmp;
+ let source=['Hero/master','Matched/south','Stone/detail','Layers/'+layers[j][0]][i];
+ $('caption').textContent=['雨后前院　·　日暮侧光与路灯反射，保留钟楼和门厅的中轴构图。','左侧 CH06，右侧 CH07　·　同一机位和焦距，拖动分隔线对照。场景布置、材质、光照与采样均有变化。','从 7680 × 4320 的相机画幅局部采样，检查砖缝、雨痕和石材边缘。',layers[j][2]][i];
+ $('meta').textContent='';img.onload=()=>{$('meta').textContent=img.naturalWidth+' × '+img.naturalHeight+(i===3?'   /   EXR PREVIEW':'   /   16 BIT');fit()};
+ img.src='Renders/'+source+'.png';$('open').href=img.src;compare();fit()
+}
+layers.forEach((p,i)=>{let btn=document.createElement('button');btn.textContent=p[1];btn.onclick=()=>select(3,i);reveal.appendChild(btn)});
+tabs.forEach((btn,i)=>btn.onclick=()=>select(i));range.oninput=compare;
+$('zoom').onclick=()=>{mag=!mag;draw()};$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():stage.requestFullscreen();
+stage.onpointerdown=e=>{if(state===1)return;drag=[e.clientX,e.clientY,left,topY];stage.setPointerCapture(e.pointerId);stage.classList.add('drag')};
+stage.onpointermove=e=>{if(mag&&drag){left=drag[2]+e.clientX-drag[0];topY=drag[3]+e.clientY-drag[1];draw()}};
+stage.onpointerup=e=>{if(!drag)return;if(Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<4){mag=!mag;draw()}drag=null;stage.classList.remove('drag')};
+stage.onpointercancel=()=>{drag=null;stage.classList.remove('drag')};window.addEventListener('resize',draw);document.addEventListener('fullscreenchange',draw);select(0);
+</script></body></html>

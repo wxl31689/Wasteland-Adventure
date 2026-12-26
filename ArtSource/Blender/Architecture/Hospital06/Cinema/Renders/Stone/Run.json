@@ -1,0 +1,26 @@
+{
+  "source": "CH07_StormCourt.blend",
+  "sha": "8a2f17468d3980c6ecca3e1b7ed8abcc6efba6f3eee8d57b0c596295c16123dc",
+  "camera": "04 | Masonry",
+  "mode": "detail",
+  "seconds": 54.25,
+  "device": "GPU",
+  "canvas": [
+    7680,
+    4320
+  ],
+  "frame": [
+    0.37,
+    0.63,
+    0.3,
+    0.65
+  ],
+  "samples": 48,
+  "adaptive": 0.017999999225139618,
+  "filter_width": 1.0700000524520874,
+  "color": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": 0.18000000715255737,
+  "denoiser": "OPENIMAGEDENOISE",
+  "passes": false
+}

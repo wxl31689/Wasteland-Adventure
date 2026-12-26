@@ -81,3 +81,31 @@
 **本轮未执行**　整院美术重制、打包、全章回归、门扇全程运动、音频验收。启动阶段既有 13 条 LogAutomationTest 条件错误仍在。
 
 **待人工验收**　门楣、告示与墙柱接缝的视觉效果以及柱身洞口偏宽约 5 cm 的处理。
+
+
+## CH06 · 2026-12-26 · Cedar Hollow 医院外立面、两翼及连廊
+
+[交付与验收报告](../World/WORLD06_Hospital.md)　｜　F 盘起点 `f81bae236c517919ffe9419e743b48dd5c5990d5`，主线起点 `1820da518191e785ca823174eaa9678835b2c426`。Windows x64，Blender 4.5.3 LTS，Cycles CUDA / GTX 1650，UE 5.9 Preview 2 CL 61469031，D3D12，WAArrivalMode。下表的日志均相对本机 `Saved/Verification/Hospital06/`。A 指 `ArtSource/Blender/Architecture/Hospital06`，D 指上述日志目录，UE 指项目现有 UnrealEditor.exe。
+
+| 本轮实际执行 | 命令和证据 | 结论 |
+| --- | --- | --- |
+| T0 输入和保护 | `python -B D/Measure.py <main工作树>`，InputSHA.json、Boxes.json | 原地图两份均为 BB093D27…56C9，实读原开口及 608 个 Actor，原件备份在 Original |
+| T1 材质、建模与重开 | `blender --background --factory-startup -t 6 --python-exit-code 17 --python A/Scripts/<脚本> -- A Renders`，按 Materials.py、Architecture.py、Review.py 顺序在无旧输出目录中执行。PBR01.txt、Architecture03.txt、Review03.txt | 3 份源文件、15 张贴图、19 个 FBX、4 张 Cycles 图通过。早期问题见 Review01.err 和 Draft1 |
+| T2 外饰与尺寸 | `UE WastelandAdventure.uproject /Game/Maps/Asylum/L_Asylum_Arrival_01 -NoLiveCoding -NoSplash -d3d12 -RenderOffscreen -ResX=1920 -ResY=1200 -unattended -nop4 -multiprocess -nosound -ModelContextProtocolPort=8217 -ABSLOG=<日志> -ExecutePythonScript=<脚本>`。实际先执行 A/Scripts/InstallUE.py 当时版本（留档 Install02.py），再运行 D/Finish.py | Install01.log 中单位错误已修正。Install02.log 和 UE_20261226_084127 下逐件核对边界、材质和三角面。Finish01.log 和 UE_20261226_182107 下的 Cleanup.json、Reloaded.json 核对五金副本及 627 个 Actor |
+| T3 真实路线与参考视角 | 同上，Finish.py 随安装修正后自动进入 PIE，D/Reference.py 只补相机视角。Finish01.log、Reference01.log、UE_20261226_182107/Walk.json、UE_20261226_182309/Walk.json | 19 个新实例无碰撞，调查封条后从院门到旧处置室门前，阶段 0、1、2、2，最终版共 15 张 1920×1080 实机图。原有 13 条启动自动化错误仍在 |
+| T0 交付复核 | `python -B D/CheckFinal.py UE_20261226_182107 Finish01.log`，Verification.txt、Delivery.json | 324 项受保护输入未变。全部模型、地图、脚本及引擎资产逐文件 SHA-256 见清单。最终合并安装脚本只做语法及函数对照 |
+
+| 证据 | SHA-256 |
+| --- | --- |
+| 原地图 | BB093D27BEA3ABDABC09018B68FEC8D6B9DF1C9EEC2A2926551FEC55D74A56C9 |
+| 最终第一章地图 | 1C15D3D9C8647776726D01D07815927220F69FCC99F00C8CB563F9C8625E6E33 |
+| 输入清单 | 86CF5FFADF9760F061E59B1224B74EAEFAFC8E5961530D361D11F74ADA45FC3B |
+| 交付清单 | 204D0F62D94625475B04F9323B49BBC16BDEF13648902C8BAD7FE76A3B365831 |
+| 最终路线记录 | 4F1BB31026369D888AAB823CA2207FE1F2F05A38B898450A8C75CFA0C2F8EE6F |
+| 补拍记录 | 9BD928200017C9A6F19A29DA05CED42C1547A9584C4D95066862F1E22E9BC10B |
+
+**历史测试复用**　SC05 原地图、既有场景依赖与 WORLD-03 源几何经哈希和姿态对照后用于定位。修改后的实机表现另测。
+
+**本轮未执行**　未改动 C++ 和配置，未重建、未打包、未跑 T4 或九章回归。
+
+**待人工验收**　院门实际视线、砖色、钟楼比例及远景雾。

@@ -155,6 +155,7 @@ void AWACampusMode::BeginPlay()
     {
         EnableInput(PC);
         InputComponent->BindKey(EKeys::V, IE_Pressed, this, &AWACampusMode::ToggleView);
+        InputComponent->BindKey(EKeys::V, IE_Released, this, &AWACampusMode::ReleaseView);
         if (bPracticeEnabled) InputComponent->BindKey(EKeys::T, IE_Pressed, this, &AWACampusMode::ResetPractice);
         ApplyView();
     }
@@ -194,6 +195,8 @@ void AWACampusMode::RestartPlayer(AController* NewPlayer)
 
 void AWACampusMode::ToggleView()
 {
+    if (bViewHeld) return;
+    bViewHeld = true;
     bFirstPerson = !bFirstPerson;
     ApplyView();
 }

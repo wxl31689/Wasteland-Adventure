@@ -1,4 +1,5 @@
 #include "RainNight/WAArrivalMode.h"
+#include "Interaction/WAInteractionHand.h"
 #include "Camera/CameraActor.h"
 #include "Camera/CameraComponent.h"
 #include "Camera/PlayerCameraManager.h"
@@ -131,10 +132,36 @@ void AWAArrivalMode::Advance(int32 Next)
     if (Stage==2 && HallTime<0) HallTime=AudioTime;
     if (Stage==3) PlayLine(TEXT("OpeningCall"),.89f,1.02f);
     if (Stage != 5 || !Player.IsValid()) return;
-    QueueFallAudio();
-    Player->HiddenActors.AddUnique(Player->GetPawn());
     Player->SetIgnoreMoveInput(true);
     Player->SetIgnoreLookInput(true);
+    if (IsFirstPerson() && Tray.IsValid() && Player->GetPawn())
+    {
+        const FVector Eye = Rest + FVector(17, 56, 48);
+        TrayView = GetWorld()->SpawnActor<ACameraActor>(Eye, (Rest + FVector(0, 6, 1) - Eye).Rotation());
+        if (TrayView.IsValid())
+        {
+            TrayView->GetCameraComponent()->SetConstraintAspectRatio(false);
+            TrayView->GetCameraComponent()->SetFieldOfView(67);
+            TrayHand = NewObject<UWAInteractionHand>(Player->GetPawn(), TEXT("TrayHand"));
+            TrayHand->RegisterComponent();
+            Player->SetViewTargetWithBlend(TrayView.Get(), .34f, VTBlend_Cubic);
+            return;
+        }
+    }
+    BeginFall();
+}
+
+void AWAArrivalMode::BeginFall()
+{
+    if (TrayHand)
+    {
+        TrayHand->Stow();
+        TrayHand->DestroyComponent();
+        TrayHand = nullptr;
+    }
+    Age = 0.f;
+    QueueFallAudio();
+    Player->HiddenActors.AddUnique(Player->GetPawn());
     if (Light) Light->SetVisibility(false);
     FallCamera = GetWorld()->SpawnActor<ACameraActor>(FVector(-4360,-432,152),FRotator(-23,-109,0));
     if (FallCamera.IsValid()) Player->SetViewTargetWithBlend(FallCamera.Get(),.24f);
@@ -319,6 +346,21 @@ void AWAArrivalMode::Tick(float Dt)
         break;
     case 5:
     {
+        if (TrayHand)
+        {
+            if (!IsFirstPerson() || Age >= .73f || !Tray.IsValid()) BeginFall();
+            else
+            {
+                if (Age > .21f)
+                {
+                    const FVector Lip = Tray->GetActorLocation() + FVector(4, 14.8, 2.58);
+                    TrayHand->Reach(TEXT("Paper"), Lip, FRotator(-12, -129, 1), FVector(16.4, -3.4, -2.8),
+                        FMath::SmoothStep(.21f, .55f, Age), FMath::SmoothStep(.24f, .51f, Age),
+                        FMath::SmoothStep(.62f, .73f, Age), FVector(42, 29, 4));
+                }
+                break;
+            }
+        }
         if (Age<.62f) Line=TEXT("〔身後一聲悶響〕");
         const float A=FMath::Clamp((Age-.15f)/.65f,0.f,1.f);
         if (FallCamera.IsValid()) FallCamera->SetActorLocationAndRotation(

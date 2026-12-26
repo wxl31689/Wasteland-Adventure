@@ -133,3 +133,21 @@
 **本轮未执行**　UE5、PIE、重新构建、T4、浏览器端实际操作与实时画面诊断。
 
 **待人工验收**　原像素清晰度、冷暖和暗部层次、局部材质。
+
+## FP08 · 第一人称右手交互
+
+2026-12-26 至 27（本机）　[操作与实机截图](../World/FP08_Hands.md)　|　Win64 · Blender 4.5.3 LTS / Cycles · UE 5.9.0 Preview 2 CL 61469031 / D3D12 · 编辑器关闭 Live Coding。
+
+**本轮实际执行**
+
+- 测试工作树 HEAD `f81bae236c517919ffe9419e743b48dd5c5990d5`，main 同步前 `276503b39835e85c02d638f2822f5862b0005f5a`。两处相关代码修改前哈希一致。下列相对日志路径从 `Saved/Verification/Hands08/` 起算。
+- FP08-01 · T0/T1。Git 状态、SHA-256、原网格和 Actor 实测、脚本语法、手部五个形态键、独立源文件重开、导入及材质。逐文件输入与交付 SHA-256 见 `Before.json`、`Delivery.json`（清单哈希 `7be54569af55c60b1e9d4023a259516ddbd17c210b0cb5f2c4ea52e8a7aefd58`）。两张序章地图、第一章地图与原 PR01 资产未变。运行 `blender --background --factory-startup -t 8 --python-exit-code 17 --python Hand03.py -- <Morning01/PR01_Game.blend> <Draft3>`，后台编辑器分别运行 Probe.py、ImportUE.py。见 Inspect.txt、Measure.log、Objects.json、Hand03.txt、Import01.log、Import02.log。初导骨架未持久化，补存并重新加载。FBX 有绑定姿势警告，检查到腕部与各手势实际变形。
+- FP08-02 · 构建及 T2。关闭编辑器运行 `Tests/BuildEditor.ps1`，Development Editor 实际编译并链接成功。见 FBuild1.txt、FBuild2.txt、FBuild3.txt 与上一级 EditorBuild-20261227-004201.log、EditorBuild-20261227-004703.log、EditorBuild-20261227-005145.log。main 初次编译因中文路径出现 C1083，改用临时英文联接后仍读取旧路径。保留失败命令生成的 Makefile.bin，使用项目历史联接 WastelandAdventure-Main59 重新生成并编译成功。见 CBuild1.txt、CBuild2.txt、CBuild3.txt 和 main 的 EditorBuild-20261227-005456.log、EditorBuild-20261227-005619.log、EditorBuild-20261227-005725.log。
+- FP08-03 · T3。UE5.9 运行 `-d3d12 -RenderOffscreen -ResX=1920 -ResY=1200 -nosound -NoLiveCoding -Hands08 -ExecutePythonScript=<工程>/Tests/Prologue/VisualWalk.py`。PIE01.log 记录首次实测材质回退和按住 V 的失败。修正变形材质用途及按键去重后，PIE02.log（由 RepairPlay.py 先修正本轮新材质再运行相同检查）和 `Play_20261227_004936/Play.json` 通过。住宅至警局正常转场，验证 E、Q、物件取放、签名和携带状态。第一章 V 切换的相机臂长为 0 / 400 / 0 cm，定点进入西翼，检查朝向、触盘、跌落和结尾。日志中的 13 条 LogAutomationTest Condition failed 在修改前 Measure.log 也存在，单独保留。
+- FP08-04 · T3。补齐听筒动态连线后直接加载 `L_PR02_CedarHollowPD`，追加 `-PhoneOnly`。PIE03.log 和 `Play_20261227_005359/Play.json` 记录听筒取放、连线随动与收起、解除按键占用和返回簿册。上述截图用慢速播放抓取接触瞬间。
+
+**历史测试复用**　无。PR03 与 SC05 仅供核对操作及场景，未将旧记录作本轮手部验收。
+
+**本轮未执行**　全院步行回归、T4、打包版、声音效果、逐帧逐指碰撞测量。
+
+**待人工验收**　正常速度下的腕部姿态、物品接触和接电话镜头舒适度。

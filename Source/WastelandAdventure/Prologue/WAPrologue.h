@@ -6,6 +6,9 @@
 class ACameraActor;
 class APlayerController;
 class UTextRenderComponent;
+class UStaticMeshComponent;
+class UInstancedStaticMeshComponent;
+class UWAInteractionHand;
 
 // These two interiors share first-person controls. The existing hospital keeps its own mode.
 UCLASS()
@@ -50,6 +53,28 @@ private:
 
     UPROPERTY(Transient)
     TObjectPtr<UTextRenderComponent> Ink;
+
+    UPROPERTY(VisibleAnywhere, Category="Interaction")
+    TObjectPtr<UWAInteractionHand> RightHand;
+    UPROPERTY() TObjectPtr<UStaticMeshComponent> Receiver;
+    UPROPERTY() TObjectPtr<UStaticMeshComponent> Cradle;
+    UPROPERTY() TObjectPtr<UInstancedStaticMeshComponent> PhoneCord;
+    UPROPERTY() TObjectPtr<UStaticMeshComponent> PenInHand;
+    TWeakObjectPtr<UStaticMeshComponent> DeskPen;
+    TWeakObjectPtr<ACameraActor> PhoneView;
+
+    enum class EAction : uint8 { None, Cup, Slip, Answer, Write };
+    EAction Action = EAction::None;
+    float ActionTime = 0.f;
+    bool bContact = false;
+
+    void BeginAction(EAction Next);
+    void TickAction(float Dt);
+    void FinishAction();
+    void AnimateWriting();
+    void AnimatePhone();
+    void PrepareDesk();
+    FVector SignaturePoint() const;
 
     TWeakObjectPtr<AActor> Cup, Slip, Ledger, Phone, Door, Table;
     TWeakObjectPtr<ACameraActor> CloseUp;

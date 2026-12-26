@@ -81,6 +81,9 @@ private:
     bool bReport = false, bReply = false;
     UPROPERTY(VisibleInstanceOnly, Category="Arrival")
     bool bAtBanyan = false;
+    void BeginFall();
+    UPROPERTY(Transient) TObjectPtr<class UWAInteractionHand> TrayHand;
+    TWeakObjectPtr<ACameraActor> TrayView;
     TWeakObjectPtr<ACameraActor> FallCamera;
     UPROPERTY() TObjectPtr<USpotLightComponent> Light;
     UPROPERTY() TObjectPtr<USoundWaveProcedural> Sound;

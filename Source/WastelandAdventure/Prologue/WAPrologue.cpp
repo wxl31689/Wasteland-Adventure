@@ -1,4 +1,12 @@
 #include "Prologue/WAPrologue.h"
+#include "Interaction/WAInteractionHand.h"
+#include "Components/StaticMeshComponent.h"
+#include "Components/InstancedStaticMeshComponent.h"
+#include "Materials/MaterialInstanceDynamic.h"
+#include "Engine/StaticMeshActor.h"
+#include "Engine/StaticMesh.h"
+#include "EngineUtils.h"
+#include "UObject/ConstructorHelpers.h"
 
 #include "Camera/CameraActor.h"
 #include "Camera/PlayerCameraManager.h"
@@ -67,6 +75,35 @@ AWAProloguePlayer::AWAProloguePlayer()
     Eye->SetRelativeLocation(FVector(0, 0, 70));
     Eye->bUsePawnControlRotation = true;
     Eye->SetFieldOfView(79.f);
+    RightHand = CreateDefaultSubobject<UWAInteractionHand>(TEXT("RightHand"));
+    RightHand->SetupAttachment(GetCapsuleComponent());
+    Receiver = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("Receiver"));
+    Cradle = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("Cradle"));
+    PenInHand = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("PenInHand"));
+    static ConstructorHelpers::FObjectFinder<UStaticMesh> Handset(
+        TEXT("/Game/BenRenZaiChang/CedarHollow/Prologue/Hands08/SM_FP08_Receiver.SM_FP08_Receiver"));
+    static ConstructorHelpers::FObjectFinder<UStaticMesh> Base(
+        TEXT("/Game/BenRenZaiChang/CedarHollow/Prologue/Hands08/SM_FP08_Cradle.SM_FP08_Cradle"));
+    Receiver->SetStaticMesh(Handset.Object);
+    Cradle->SetStaticMesh(Base.Object);
+    PhoneCord = CreateDefaultSubobject<UInstancedStaticMeshComponent>(TEXT("PhoneCord"));
+    static ConstructorHelpers::FObjectFinder<UStaticMesh> Strand(TEXT("/Engine/BasicShapes/Cylinder.Cylinder"));
+    PhoneCord->SetStaticMesh(Strand.Object);
+    PhoneCord->SetupAttachment(GetCapsuleComponent());
+    PhoneCord->SetAbsolute(true, true, true);
+    PhoneCord->SetGenerateOverlapEvents(false);
+    PhoneCord->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+    PhoneCord->SetCanEverAffectNavigation(false);
+    PhoneCord->SetVisibility(false);
+    for (UStaticMeshComponent* Part : { Receiver.Get(), Cradle.Get(), PenInHand.Get() })
+    {
+        Part->SetupAttachment(GetCapsuleComponent());
+        Part->SetAbsolute(true, true, true);
+        Part->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+        Part->SetGenerateOverlapEvents(false);
+        Part->SetCanEverAffectNavigation(false);
+        Part->SetVisibility(false);
+    }
     bUseControllerRotationYaw = true;
     GetCharacterMovement()->MaxWalkSpeed = 212.f;
     GetCharacterMovement()->BrakingDecelerationWalking = 1850.f;
@@ -106,6 +143,7 @@ void AWAProloguePlayer::BeginPlay()
     {
         Ledger = Find(TEXT("PR03_Ledger"));
         Phone = Find(TEXT("PR03_Phone"));
+        PrepareDesk();
         const auto* Mode = GetWorld()->GetAuthGameMode<AWAPrologueMode>();
         bHasSlip = Mode && UGameplayStatics::HasOption(Mode->OptionsString, TEXT("CarrySlip"));
     }
@@ -155,15 +193,14 @@ void AWAProloguePlayer::SetInspect(bool bNew)
 
 void AWAProloguePlayer::Back()
 {
-    if (bInspecting && LockTime <= 0.f && !bTravelling) SetInspect(false);
+    if (bInspecting && LockTime <= 0.f && !bTravelling && Action == EAction::None) SetInspect(false);
 }
 
 void AWAProloguePlayer::Sign()
 {
     if (!Ledger.IsValid() || Ink) return;
-    // The fifth line of the right-hand page. Ink lives only in this play world.
-    const FTransform Base = Ledger->GetActorTransform();
-    const FVector Top = Base.GetLocation() + FRotator(0, 4, 0).RotateVector(FVector(1.45, 14.55, 2.22));
+    const FVector Top = SignaturePoint();
+    // The ink is created only in the play world.
     Ink = NewObject<UTextRenderComponent>(this);
     Ink->SetMobility(EComponentMobility::Movable);
     Ink->SetCollisionEnabled(ECollisionEnabled::NoCollision);
@@ -176,28 +213,19 @@ void AWAProloguePlayer::Sign()
     Ink->SetWorldLocationAndRotation(Top, FRotationMatrix::MakeFromXZ(FVector::UpVector, FRotator(0, 4, 0).Vector()).Rotator());
     Ink->RegisterComponent();
     SetStep(EWAPrologueStep::Signed);
-    LockTime = .7f;
+    LockTime = .5f;
 }
 
 void AWAProloguePlayer::Use()
 {
     if (bHeld) return;
     bHeld = true;
-    if (bTravelling || LockTime > 0.f) return;
+    if (bTravelling || LockTime > 0.f || Action != EAction::None) return;
     if (bInspecting)
     {
-        if (Step == EWAPrologueStep::Breakfast)
-        {
-            SetStep(EWAPrologueStep::Eighth);
-            LockTime = .8f;
-        }
-        else if (Step == EWAPrologueStep::Eighth)
-        {
-            bHasSlip = true;
-            SetStep(EWAPrologueStep::Packed);
-            LockTime = .8f;
-        }
-        else if (Step == EWAPrologueStep::Report) Sign();
+        if (Step == EWAPrologueStep::Breakfast) BeginAction(EAction::Cup);
+        else if (Step == EWAPrologueStep::Eighth) BeginAction(EAction::Slip);
+        else if (Step == EWAPrologueStep::Report) BeginAction(EAction::Write);
         else Back();
         return;
     }
@@ -212,8 +240,7 @@ void AWAProloguePlayer::Use()
     }
     else if (Step == EWAPrologueStep::Call)
     {
-        SetStep(EWAPrologueStep::Report);
-        LockTime = .65f;
+        BeginAction(EAction::Answer);
     }
     else
     {
@@ -235,17 +262,219 @@ void AWAProloguePlayer::AnimateProps()
         const double T = FMath::SmoothStep(.22, .86, double(InspectTime));
         Slip->SetActorLocation(SlipRest + FVector(17, -15, .12) * (1. - T));
     }
-    if (Step == EWAPrologueStep::Eighth && StepTime < 1.25f)
+}
+
+void AWAProloguePlayer::PrepareDesk()
+{
+    // Find the original pen by its mesh near this ledger, not an editor-only actor label.
+    for (TActorIterator<AStaticMeshActor> It(GetWorld()); It; ++It)
     {
-        const double T = FMath::SmoothStep(.0, .65, double(StepTime));
-        Cup->SetActorLocation(CupRest + FVector(0, -17*T, 1.1*FMath::Sin(PI*T)));
+        UStaticMeshComponent* Part = It->GetStaticMeshComponent();
+        if (Part->GetStaticMesh() && Part->GetStaticMesh()->GetFName() == TEXT("SM_CH_PR01_FountainPen") &&
+            Ledger.IsValid() && FVector::DistSquared(It->GetActorLocation(), Ledger->GetActorLocation()) < 50.*50.)
+        {
+            DeskPen = Part;
+            PenInHand->SetStaticMesh(Part->GetStaticMesh());
+            PenInHand->SetMaterial(0, Part->GetMaterial(0));
+            break;
+        }
     }
-    if (Step == EWAPrologueStep::Packed && !Slip->IsHidden())
+    if (!Phone.IsValid()) return;
+    UStaticMeshComponent* Original = Phone->FindComponentByClass<UStaticMeshComponent>();
+    if (!Original) return;
+    for (UStaticMeshComponent* Part : { Receiver.Get(), Cradle.Get() })
     {
-        const double T = FMath::SmoothStep(.0, .6, double(StepTime));
-        Slip->SetActorLocation(SlipRest + FVector(-22*T, -5*T, 10*T));
-        if (T >= 1.) Slip->SetActorHiddenInGame(true);
+        Part->SetMaterial(0, Original->GetMaterial(0));
+        Part->SetWorldTransform(Phone->GetActorTransform());
     }
+    if (UMaterialInstanceDynamic* Rubber = PhoneCord->CreateDynamicMaterialInstance(0))
+        Rubber->SetVectorParameterValue(TEXT("Color"), FLinearColor(.009f, .007f, .006f));
+    const FTransform Frame = Phone->GetActorTransform();
+    const FVector Eye = Frame.TransformPosition(FVector(25, -46, 49));
+    const FVector Target = Frame.TransformPosition(FVector(0, 1, 14));
+    PhoneView = GetWorld()->SpawnActor<ACameraActor>(Eye, (Target-Eye).Rotation());
+    if (PhoneView.IsValid())
+    {
+        PhoneView->GetCameraComponent()->SetConstraintAspectRatio(false);
+        PhoneView->GetCameraComponent()->SetFieldOfView(61.f);
+    }
+}
+
+FVector AWAProloguePlayer::SignaturePoint() const
+{
+    // The fifth row on the right page, in the ledger's local frame.
+    return Ledger->GetActorTransform().TransformPosition(FVector(-14.55, 1.45, 2.22));
+}
+
+void AWAProloguePlayer::BeginAction(EAction Next)
+{
+    if (Next == EAction::Answer)
+    {
+        if (!Phone.IsValid() || !PhoneView.IsValid()) return;
+        CastChecked<APlayerController>(Controller)->SetViewTargetWithBlend(PhoneView.Get(), .34f, VTBlend_Cubic);
+        GetCharacterMovement()->StopMovementImmediately();
+        Phone->SetActorHiddenInGame(true);
+        Cradle->SetVisibility(true);
+        Receiver->SetVisibility(true);
+    }
+    if (Next == EAction::Write && DeskPen.IsValid())
+    {
+        DeskPen->SetHiddenInGame(true);
+        PenInHand->SetVisibility(true);
+    }
+    Action = Next;
+    ActionTime = 0.f;
+    bContact = false;
+    TickAction(0.f);
+}
+
+void AWAProloguePlayer::FinishAction()
+{
+    if (Action == EAction::Answer)
+    {
+        if (Phone.IsValid()) Phone->SetActorHiddenInGame(false);
+        Cradle->SetVisibility(false);
+        Receiver->SetVisibility(false);
+        PhoneCord->SetVisibility(false);
+        PhoneCord->ClearInstances();
+        if (auto* PC = Cast<APlayerController>(Controller))
+            PC->SetViewTargetWithBlend(this, .29f, VTBlend_Cubic);
+        LockTime = .3f;
+    }
+    if (Action == EAction::Write)
+    {
+        PenInHand->SetVisibility(false);
+        if (DeskPen.IsValid()) DeskPen->SetHiddenInGame(false);
+    }
+    Action = EAction::None;
+    RightHand->Stow();
+}
+
+void AWAProloguePlayer::AnimatePhone()
+{
+    if (!Phone.IsValid()) { FinishAction(); return; }
+    const float T = ActionTime;
+    const float Lift = FMath::SmoothStep(.61f, 1.01f, T) - FMath::SmoothStep(1.16f, 1.45f, T);
+    const FTransform Base = Phone->GetActorTransform();
+    const FVector Handle(0, 5.37, 13.15);
+    const FVector Contact = Base.TransformPosition(Handle + FVector(3*Lift, -40*Lift*Lift, 31*Lift));
+    const FQuat Turn = Base.GetRotation() * FRotator(24*Lift, -12*Lift, 0).Quaternion();
+    Receiver->SetWorldLocationAndRotation(Contact - Turn.RotateVector(Handle), Turn);
+
+    // Continue the baked coil from its cut end to the moving earpiece.
+    const FVector Jack(11, 6, 10.2);
+    const FVector Start = Base.TransformPosition(Jack);
+    const FVector End = Receiver->GetComponentTransform().TransformPosition(Jack);
+    PhoneCord->SetVisibility(Lift > .01f);
+    if (Lift > .01f)
+    {
+        constexpr int32 Links = 12;
+        const FVector Bow = Base.TransformVectorNoScale(FVector(7.5, 0, -4.8)) * Lift;
+        FVector A = Start;
+        for (int32 Index = 0; Index < Links; ++Index)
+        {
+            const double U = double(Index + 1) / Links;
+            const FVector B = FMath::Lerp(Start, End, U) + Bow * (4*U*(1-U));
+            const FTransform Link(FRotationMatrix::MakeFromZ(B-A).ToQuat(), (A+B)*.5,
+                FVector(.0062, .0062, ((B-A).Size()+.08)/100.));
+            if (PhoneCord->GetInstanceCount() <= Index) PhoneCord->AddInstance(Link, true);
+            else PhoneCord->UpdateInstanceTransform(Index, Link, true, Index == Links-1, true);
+            A = B;
+        }
+    }
+    if (T >= .24f)
+    {
+        const FRotator Aim = (Turn * FRotator(-8, 90, 0).Quaternion()).Rotator();
+        RightHand->Reach(TEXT("Phone"), Contact, Aim, FVector(8.34, 0, -3.9),
+            FMath::SmoothStep(.24f, .55f, T), FMath::SmoothStep(.4f, .6f, T) - FMath::SmoothStep(1.45f, 1.59f, T),
+            FMath::SmoothStep(1.47f, 1.69f, T), FVector(-33, 44, 3));
+    }
+    if (T >= .61f && !bContact)
+    {
+        bContact = true;
+        SetStep(EWAPrologueStep::Report);
+    }
+    if (T >= 1.69f) FinishAction();
+}
+
+void AWAProloguePlayer::AnimateWriting()
+{
+    if (!Ledger.IsValid()) { FinishAction(); return; }
+    const float T = ActionTime;
+    const float Stroke = FMath::SmoothStep(.29f, .71f, T);
+    const FQuat Page = Ledger->GetActorQuat() * FRotator(0, 90, 0).Quaternion();
+    const double Wave = FMath::Sin(Stroke * 14 * PI);
+    const FVector Nib = SignaturePoint() + Page.RotateVector(FVector(.34*Wave, 6.2*(Stroke-.5), .035));
+    const FRotator Wrist = (Page * FRotator(-7, -38, 5 + 2*Wave).Quaternion()).Rotator();
+    const float Approach = FMath::SmoothStep(0.f, .28f, T);
+    const float Release = FMath::SmoothStep(.72f, .95f, T);
+    const float OnPage = Approach - Release;
+    const FVector Tip = Nib + FVector(-3, 25, 5)*(1-OnPage) + FVector(0, 0, 3*FMath::Sin(PI*OnPage));
+    if (DeskPen.IsValid())
+    {
+        const FQuat Shaft = FRotationMatrix::MakeFromY(Wrist.RotateVector(FVector(-.62, 0, .785))).ToQuat();
+        const FVector Origin = Tip - Shaft.RotateVector(FVector(0, -7.34, .59));
+        const float InHand = FMath::SmoothStep(.01f, .16f, T) - FMath::SmoothStep(.84f, .95f, T);
+        PenInHand->SetWorldLocationAndRotation(FMath::Lerp(DeskPen->GetComponentLocation(), Origin, InHand),
+            FQuat::Slerp(DeskPen->GetComponentQuat(), Shaft, InHand));
+    }
+    RightHand->Reach(TEXT("Write"), Tip, Wrist, FVector(15.63, -4.17, -7.96),
+        FMath::SmoothStep(.0f, .11f, T), FMath::SmoothStep(0.f, .19f, T)-FMath::SmoothStep(.84f, .95f, T),
+        FMath::SmoothStep(.85f, .95f, T), FVector(-7, 16, 1));
+    if (T >= .29f && !bContact)
+    {
+        bContact = true;
+        Sign();
+    }
+    if (Ink)
+    {
+        const FString Signature(TEXT("D. Mercer"));
+        const int32 Count = FMath::Clamp(1+FMath::FloorToInt(Stroke*Signature.Len()), 1, Signature.Len());
+        Ink->SetText(FText::FromString(Signature.Left(Count)));
+        Ink->SetWorldLocation(SignaturePoint() + Page.RotateVector(FVector(0, -3.1*(1.-double(Count)/Signature.Len()), 0)));
+    }
+    if (T >= .95f) FinishAction();
+}
+
+void AWAProloguePlayer::TickAction(float Dt)
+{
+    ActionTime += Dt;
+    if (Action == EAction::Answer) { AnimatePhone(); return; }
+    if (Action == EAction::Write) { AnimateWriting(); return; }
+    if (Action == EAction::None) return;
+    if (!Cup.IsValid() || !Slip.IsValid()) { FinishAction(); return; }
+
+    const bool bCup = Action == EAction::Cup;
+    const float T = ActionTime;
+    const float Grip = FMath::SmoothStep(.14f, .33f, T);
+    const float Move = FMath::SmoothStep(.33f, bCup ? .72f : .9f, T);
+    const float Leave = FMath::SmoothStep(.73f, .94f, T);
+    if (T >= .33f && !bContact)
+    {
+        bContact = true;
+        if (!bCup) bHasSlip = true;
+        SetStep(bCup ? EWAPrologueStep::Eighth : EWAPrologueStep::Packed);
+    }
+    if (bCup)
+    {
+        const FVector AtCup = CupRest + FVector(0, -17*Move, 1.1*FMath::Sin(PI*Move));
+        Cup->SetActorLocation(AtCup);
+        RightHand->Reach(TEXT("Cup"), AtCup + FVector(0, 0, 9.55), FRotator(-9, -43, 0),
+            FVector(8.83, -1.03, -1.86), FMath::SmoothStep(0.f, .31f, T),
+            Grip - FMath::SmoothStep(.72f, .85f, T), Leave, FVector(-37, 52, 7));
+    }
+    else
+    {
+        const float Lift = FMath::SmoothStep(.05f, .80f, Move);
+        const FVector Location = SlipRest + FVector(-32*Move, 6*Move, 14*Lift);
+        const FRotator Tilt(22*Lift, -99+16*Lift, -11*Lift);
+        Slip->SetActorLocationAndRotation(Location, Tilt);
+        RightHand->Reach(TEXT("Paper"), Location + Tilt.RotateVector(FVector(-6.8, -.62, .35)),
+            FRotator(-5+10*Lift, -45+16*Lift, -5*Lift), FVector(16.4, -3.4, -2.8),
+            FMath::SmoothStep(0.f,.32f,T), Grip, 0.f);
+        if (Move >= 1.f) Slip->SetActorHiddenInGame(true);
+    }
+    if (T >= .94f) FinishAction();
 }
 
 void AWAProloguePlayer::Tick(float Dt)
@@ -267,7 +496,8 @@ void AWAProloguePlayer::Tick(float Dt)
         }
         return;
     }
-    if (!bInspecting)
+    if (Action != EAction::None) TickAction(Dt);
+    if (!bInspecting && Action != EAction::Answer)
     {
         float DX, DY;
         PC->GetInputMouseDelta(DX, DY);
@@ -359,7 +589,7 @@ void AWAProloguePlayer::UpdateUI()
         Cue = bNear ? TEXT("E　查看出勤簿") : TEXT("走近前臺的出勤簿");
     }
     if (!bInspecting && !bExit && At(Door.Get(), 158.)) Cue = bHome ? TEXT("先回餐桌，女兒在等你。") : TEXT("先在櫃檯辦完出勤。");
-    if (LockTime > 0.f) Cue.Reset();
+    if (LockTime > 0.f || Action != EAction::None) Cue.Reset();
     auto Set = [](const FString& Value, FString& Last, TSharedPtr<STextBlock>& Text, TSharedPtr<SBorder>& Box)
     {
         if (Last == Value) return;
@@ -373,6 +603,8 @@ void AWAProloguePlayer::UpdateUI()
 
 void AWAProloguePlayer::EndPlay(const EEndPlayReason::Type Reason)
 {
+    if (Action != EAction::None) FinishAction();
+    if (PhoneView.IsValid()) PhoneView->Destroy();
     if (Viewport.IsValid() && Overlay) Viewport->RemoveViewportWidgetContent(Overlay.ToSharedRef());
     Overlay.Reset();
     Super::EndPlay(Reason);

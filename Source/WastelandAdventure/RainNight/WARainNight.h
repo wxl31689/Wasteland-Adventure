@@ -36,9 +36,12 @@ public:
 
 protected:
     bool bPracticeEnabled = true;
+    bool IsFirstPerson() const { return bFirstPerson; }
 
 private:
     void ToggleView();
+    void ReleaseView() { bViewHeld = false; }
+    bool bViewHeld = false;
     void ApplyView();
     void ResetPractice();
     TWeakObjectPtr<AActor> Practice;

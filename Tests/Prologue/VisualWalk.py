@@ -5,7 +5,8 @@ from pathlib import Path
 root=Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
 gate_only='-scenegate' in u.SystemLibrary.get_command_line().lower().split()
 route=gate_only or '-sceneroute' in u.SystemLibrary.get_command_line().lower().split()
-proof=root/'Saved/Verification'/('Scenes05' if route else 'PR03')
+hands='-hands08' in u.SystemLibrary.get_command_line().lower().split()
+proof=root/'Saved/Verification'/('Hands08' if hands else 'Scenes05' if route else 'PR03')
 out=proof/('Play_'+time.strftime('%Y%m%d_%H%M%S'))
 out.mkdir(parents=True)
 reference=json.loads((Path(__file__).with_name('Reference.json')).read_text(encoding='utf-8'))
@@ -16,7 +17,7 @@ V=u.Vector
 clock=time.monotonic
 start=clock()
 data={'version':u.SystemLibrary.get_engine_version(),'checks':[],'pictures':{},'levels':{},'path':[]}
-def log(s):u.log(('SCENES05 ' if route else 'PR03 ')+str(s))
+def log(s):u.log(('HANDS08 ' if hands else 'SCENES05 ' if route else 'PR03 ')+str(s))
 def save():
     (out/'Play.json').write_text(json.dumps(data,indent=1,ensure_ascii=False),encoding='utf-8')
 def vec(o):return [round(t,3) for t in (o.x,o.y,o.z)]
@@ -247,7 +248,175 @@ def cross_gate():
     assert row['passed_gate']
     log('SCENES05 verified B01, ten W01 pieces, wall traces, pawn stop and gate crossing')
     save()
+def hand():
+    return next((m for m in pawn.get_components_by_class(u.SkeletalMeshComponent)
+                 if m.get_name() in ('RightHand','TrayHand')),None)
+def prop(key):
+    return next(m for m in pawn.get_components_by_class(u.StaticMeshComponent) if m.get_name()==key)
+def capture(label,pose):
+    h=hand()
+    assert h and h.is_visible(),label
+    assert h.get_collision_enabled()==u.CollisionEnabled.NO_COLLISION
+    row=dict(frame=label,pose=pose,weight=h.get_morph_target(pose),origin=vec(h.get_world_location()),
+             angles=rot(h.get_world_rotation()),world=game.get_name())
+    assert row['weight']>.84,row
+    data.setdefault('contacts',[]).append(row)
+    log(row)
+    yield from shot(label)
+def test_action(name,at,carry=True):
+    h=hand()
+    assert h and not h.is_visible()
+    cmd('slomo 0.20')
+    yield from settle(.03)
+    t=G.get_time_seconds(game)
+    cmd('Input.+key E')
+    yield from settle(.14)
+    if name=='Cup':
+        assert abs(act('Cup').get_actor_location().y)<.1
+        state('before contact','breakfast',True)
+        yield from press('Q',.04,.02)
+        state('Q during reach','breakfast',True)
+    if name=='Paper':state('not taken yet','eighth',True)
+    if name=='Phone':state('not answered yet','call',False,carry)
+    if name=='Write':state('not signed yet','report',True,True)
+    yield from settle(at-(G.get_time_seconds(game)-t))
+    if name=='Cup':
+        y=act('Cup').get_actor_location().y
+        assert -17<y<0,y
+    if name=='Paper':assert not act('Slip').get_editor_property('hidden')
+    if name=='Phone':
+        assert act('Phone').get_editor_property('hidden')
+        assert prop('Cradle').is_visible() and prop('Receiver').is_visible()
+        cord=prop('PhoneCord')
+        assert cord.is_visible() and cord.get_instance_count()==12
+        assert cord.get_collision_enabled()==u.CollisionEnabled.NO_COLLISION
+        assert prop('Receiver').get_world_location().z > prop('Cradle').get_world_location().z+10
+    if name=='Write':assert prop('PenInHand').is_visible()
+    yield from capture(name,name)
+    cmd('slomo 1')
+    yield from settle(1.4 if name=='Phone' else .75)
+    cmd('Input.-key E')
+    yield from settle(.15)
+    assert not h.is_visible() and h.get_morph_target(name)<.001
+    if name=='Phone':
+        assert not prop('PhoneCord').is_visible() and prop('PhoneCord').get_instance_count()==0
+def hand_play(tray_only):
+    u.SystemLibrary.execute_console_command(ed.get_editor_world(),'Editor.AsyncAssetCompilationFinishAll')
+    levels.editor_request_begin_play()
+    if '-phoneonly' in u.SystemLibrary.get_command_line().lower().split():
+        yield from connect('Station')
+        state('station direct','call')
+        yield from walk(-6750,0.)
+        yield from face(-16.,-23.)
+        yield from test_action('Phone',.817,False)
+        state('receiver down','report')
+        assert not act('Phone').get_editor_property('hidden') and not prop('Receiver').is_visible()
+        assert not prop('Cradle').is_visible()
+        yield from shot('Returned')
+        yield from face(0.,-24.)
+        yield from press()
+        state('input restored','report',True)
+        yield from press('Q')
+        state('exit desk','report')
+        levels.editor_request_end_play()
+        while ed.get_game_world():yield
+        data['complete']=True
+        return
+    if not tray_only:
+        yield from connect('Home')
+        asset=hand().get_editor_property('skeletal_mesh_asset')
+        assert asset.get_editor_property('skeleton')
+        assert sorted(map(str,asset.get_all_morph_target_names()))==['Cup','Paper','Phone','Relax','Write']
+        yield from press()
+        state('far','breakfast')
+        yield from walk(-6810,0.)
+        yield from face(0.,-24.)
+        yield from press(after=1.1)
+        state('at table','breakfast',True)
+        yield from press('Q')
+        state('cancel','breakfast')
+        yield from press(after=1.1)
+        yield from test_action('Cup',.495)
+        state('cup','eighth',True)
+        assert abs(act('Cup').get_actor_location().y+17)<.05
+        yield from test_action('Paper',.481)
+        state('packed','packed',True,True)
+        assert act('Slip').get_editor_property('hidden')
+        yield from press()
+        state('stand','packed',False,True)
+        yield from walk(-7322,180.)
+        yield from end_scene('Station')
+        state('new level','call',False,True)
+        yield from walk(-6750,0.)
+        yield from face(-16.,-23.)
+        yield from test_action('Phone',.817)
+        state('answer','report',False,True)
+        assert not act('Phone').get_editor_property('hidden') and not prop('Cradle').is_visible()
+        assert not prop('Receiver').is_visible()
+        yield from face(0.,-24.)
+        yield from press()
+        state('ledger','report',True,True)
+        yield from test_action('Write',.525)
+        state('signature','signed',True,True)
+        assert not prop('PenInHand').is_visible()
+        assert str(pawn.get_components_by_class(u.TextRenderComponent)[0].get_editor_property('text'))=='D. Mercer'
+        yield from shot('Ink')
+        yield from press()
+        yield from walk(-7310,180.)
+        yield from end_scene('Arrival')
+    else:yield from connect('Arrival')
+    yield from tray_play()
+    levels.editor_request_end_play()
+    yield from pause(.9)
+    while ed.get_game_world():yield
+    data['complete']=True
+
+def tray_play():
+    mode=G.get_game_mode(game)
+    assert hand() is None
+    def check_view(first):
+        length=pawn.get_component_by_class(u.SpringArmComponent).get_editor_property('target_arm_length')
+        hidden=pawn.get_editor_property('mesh').get_editor_property('owner_no_see')
+        data.setdefault('views',[]).append([length,hidden])
+        log(('view',length,hidden))
+        assert (length==0)==first and hidden==first and hand() is None,(length,hidden,first)
+    check_view(True)
+    yield from press('V',.32)
+    check_view(False)
+    yield from press('V',.13)
+    check_view(True)
+    def place(x,y,angle):
+        pawn.set_actor_location_and_rotation(V(x,y,99),u.Rotator(yaw=angle),False,True)
+        yield from face(angle,-17.)
+        yield from settle(.4)
+    # Test the interactable, leaving the unchanged walk to the existing route suite.
+    yield from place(0,-5800,90)
+    yield from place(-4360,-101,-90)
+    assert mode.get_editor_property('stage')==2
+    yield from press()
+    yield from settle(6.15)
+    assert mode.get_editor_property('stage')==4
+    yield from place(-4360,-406,65)
+    yield from press()
+    assert mode.get_editor_property('stage')==4 and hand() is None
+    yield from face(-109.,-17.)
+    cmd('slomo 0.16')
+    yield from settle(.02)
+    yield from press('E',.09,.464)
+    assert mode.get_editor_property('stage')==5
+    yield from capture('Tray','Paper')
+    cmd('slomo 1')
+    yield from settle(1.45)
+    assert hand() is None and G.get_all_actors_with_tag(game,'ArrivalTray')[0].get_actor_location().z<8
+    yield from settle(2.62)
+    assert mode.get_editor_property('stage')==6
+    data['tray_stage']=6
+    log('Tray complete')
+
 def play():
+    if hands:
+        yield from hand_play('-trayonly' in u.SystemLibrary.get_command_line().lower().split())
+        return
     assert not ed.get_game_world()
     if gate_only:
         data['startup']=ed.get_editor_world().get_path_name()

@@ -1,9 +1,11 @@
-"""UE 5.9 D3D12 PIE. Start on PR02 home. Player actions use actual keys; no teleport, fixture changes or exposure commands."""
+"""UE 5.9 PIE. -SceneRoute from default Home or -SceneGate from the installed chapter-one map."""
 import unreal as u
 import time,json,struct,math,hashlib,traceback
 from pathlib import Path
 root=Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
-proof=root/'Saved/Verification/PR03'
+gate_only='-scenegate' in u.SystemLibrary.get_command_line().lower().split()
+route=gate_only or '-sceneroute' in u.SystemLibrary.get_command_line().lower().split()
+proof=root/'Saved/Verification'/('Scenes05' if route else 'PR03')
 out=proof/('Play_'+time.strftime('%Y%m%d_%H%M%S'))
 out.mkdir(parents=True)
 reference=json.loads((Path(__file__).with_name('Reference.json')).read_text(encoding='utf-8'))
@@ -14,7 +16,7 @@ V=u.Vector
 clock=time.monotonic
 start=clock()
 data={'version':u.SystemLibrary.get_engine_version(),'checks':[],'pictures':{},'levels':{},'path':[]}
-def log(s):u.log('PR03 '+str(s))
+def log(s):u.log(('SCENES05 ' if route else 'PR03 ')+str(s))
 def save():
     (out/'Play.json').write_text(json.dumps(data,indent=1,ensure_ascii=False),encoding='utf-8')
 def vec(o):return [round(t,3) for t in (o.x,o.y,o.z)]
@@ -64,6 +66,7 @@ def walk(x,yaw):
     assert abs(pos[0]-x)<50,(pos,x)
     data['path'].append([game.get_name(),start_x,pos])
 def shot(key,ui=False,normal=False):
+    if route and key not in ('Home_01_Morning_HQ','Home_Player','Home_Eighth','Station_01_SignOut_HQ','Station_Ink','Station_Player','Arrival_Gate','Arrival_Wall','Arrival_Campus','Arrival_Left','Arrival_Inside'):return
     p=out/(key+'.png')
     assert not p.exists()
     mode='Shot ShowUI -nosuffix' if ui else ('Shot -nosuffix' if normal else 'HighResShot 1920x1200')
@@ -122,6 +125,7 @@ def photo_set(room):
     before=reference[room]['frames']
     cams={c.get_actor_label():c for c in G.get_all_actors_of_class(game,u.CameraActor)}
     for i,(label,old) in enumerate(before.items()):
+        if route and i:break
         a=cams['PR02_'+label]
         pc.set_view_target_with_blend(a,0.)
         yield from pause(2.7 if i==0 else 1.1,30 if i==0 else 15)
@@ -142,8 +146,127 @@ def end_scene(next_room):
     yield from press(after=.14)
     game=pc=pawn=None
     yield from connect(next_room)
+def cross_gate():
+    """Exercise the production gate on foot after leaving the real police map."""
+    mode=G.get_game_mode(game)
+    actual='L_Asylum_Arrival_01'
+    assert game.get_name()==actual
+    row=data['levels']['Arrival']
+    row['sha256']=digest(root/'Content/Maps/Asylum'/(actual+'.umap'))
+    objs={a.get_actor_label():a for a in G.get_all_actors_of_class(game,u.StaticMeshActor)}
+    def mesh(k):
+        return objs[k].static_mesh_component.static_mesh.get_path_name().split('.')[0]
+    row['pillars']={k:mesh(k) for k in ('RP_GatePillar_A','RP_GatePillar_B')}
+    assert mesh('RP_GatePillar_A').endswith('/GameReady_B01/SM_CH_GatePillar_B01')
+    assert mesh('RP_GatePillar_B').endswith('/GameReady_A03/SM_CH_GatePillar_A03')
+    kit={'RP_IronGate_R':'LeafA','RP_IronGate_L':'LeafB'}
+    kit.update({'CH_Entry_'+k:k for k in ['Beam','Type','Mounts','Evidence','Chain','Padlock']})
+    row['entrance']={}
+    for k,n in kit.items():
+        assert mesh(k).endswith('/Gate/Meshes/SM_CH_'+n)
+        sm=objs[k].static_mesh_component
+        assert sm.is_visible() and sm.get_collision_enabled()==u.CollisionEnabled.NO_COLLISION
+        assert all(m and m.get_name().startswith('MI_CH_') for m in sm.get_materials())
+        row['entrance'][k]=[mesh(k),vec(objs[k].get_actor_location())]
+    for k in ['RP_Nameboard','RP_Notice_L','RP_Notice_R','RP_ChainLock_L','RP_ChainLock_R']:
+        assert not objs[k].static_mesh_component.is_visible()
+    row['walls']={}
+    base='/Game/BenRenZaiChang/CedarHollow/Architecture/Wall01/SM_CH_W01_'
+    assert mesh('Campus_Ground_Lime')==base+'Return'
+    for side,order in [('L',['PierL','C','A','B','Short']),('R',['PierR','A','B','C','Short'])]:
+        sign=1 if side=='L' else -1
+        for i,(piece,x) in enumerate(zip(order,[511,511,823,1135,1447])):
+            label='CH_W01_'+side+str(i)+'_'+piece
+            pos=vec(objs[label].get_actor_location())
+            assert math.dist(pos,[sign*x,-6200,0])<.02 and mesh(label)==base+piece,label
+            sm=objs[label].static_mesh_component
+            assert sm.get_material(0).get_name()=='MI_CH_W01'
+            assert str(sm.get_collision_profile_name())=='BlockAll'
+            row['walls'][label]=pos
+    assert len([k for k in objs if k.startswith('CH_W01_')])==10
+    row['wall_hits']=[]
+    for sign in [-1,1]:
+        for part in [460,510.9,511.1,822.9,823.1,1134.9,1135.1,1446.9,1447.1,1550.9,1551.1]:
+            for z in [30,156,274]:
+                x=sign*part
+                hit=u.SystemLibrary.line_trace_single(game,V(x,-6280,z),V(x,-6120,z),
+                    u.TraceTypeQuery.TRACE_TYPE_QUERY1,False,[],u.DrawDebugTrace.NONE,True)
+                assert hit,(x,z)
+                info=hit.to_tuple()
+                name=info[9].get_actor_label()
+                assert (name.startswith('CH_W01_') if part<1551 else name=='Campus_Ground_Lime') and abs(info[5].y+6215)<.15,(x,z,name,vec(info[5]))
+                row['wall_hits'].append([x,z,name])
+    def approach(x,y):
+        t=clock()
+        while True:
+            p=pawn.get_actor_location()
+            dx,dy=x-p.x,y-p.y
+            r=math.hypot(dx,dy)
+            if r<15:break
+            assert clock()-t<30 and p.z>0,('gate path',vec(p),x,y)
+            if r>69:pc.set_control_rotation(u.Rotator(yaw=math.degrees(math.atan2(dy,dx)),pitch=-6))
+            pawn.add_movement_input(V(dx/r,dy/r,0),min(1,max(.09,r/118)),False)
+            yield
+        yield from settle(.32)
+        row.setdefault('walk',[]).append(vec(pawn.get_actor_location()))
+        save()
+    yield from face(90.,5.)
+    yield from pause(1.5,18)
+    yield from shot('Arrival_Gate')
+    yield from approach(292,-6510)
+    yield from face(78.,0.)
+    yield from pause(1.0,12)
+    yield from shot('Arrival_Left')
+    yield from approach(0,-6680)
+    yield from approach(-580,-6670)
+    yield from approach(-331,-6550)
+    yield from face(96.,0.)
+    yield from pause(1.1,12)
+    yield from shot('Arrival_Wall')
+    yield from approach(-585,-6420)
+    yield from face(90.,0.)
+    yield from press('W',duration=1.6,after=.25)
+    radius=pawn.get_component_by_class(u.CapsuleComponent).get_scaled_capsule_radius()
+    row['wall_stop']=vec(pawn.get_actor_location())
+    assert abs(row['wall_stop'][1]+6215+radius)<2.5,row['wall_stop']
+    yield from approach(-585,-6570)
+    yield from approach(0,-6570)
+    yield from approach(0,-6390)
+    assert mode.get_editor_property('stage')==0
+    yield from face(90.,-8.)
+    yield from press()
+    assert mode.get_editor_property('stage')==1
+    yield from approach(0,-5660)
+    yield from face(-90.,6.)
+    yield from pause(1,15)
+    yield from shot('Arrival_Inside')
+    yield from face(90.,7.)
+    yield from pause(1,15)
+    yield from shot('Arrival_Campus')
+    row['passed_gate']=row['walk'][-1][1]>-5750 and mode.get_editor_property('stage')==1
+    assert row['passed_gate']
+    log('SCENES05 verified B01, ten W01 pieces, wall traces, pawn stop and gate crossing')
+    save()
 def play():
     assert not ed.get_game_world()
+    if gate_only:
+        data['startup']=ed.get_editor_world().get_path_name()
+        assert data['startup'].startswith('/Game/Maps/Asylum/L_Asylum_Arrival_01.')
+        u.SystemLibrary.execute_console_command(ed.get_editor_world(),'Editor.AsyncAssetCompilationFinishAll')
+        levels.editor_request_begin_play()
+        yield from connect('Arrival')
+        cmd('t.MaxFPS 45')
+        yield from settle(1.2)
+        yield from cross_gate()
+        levels.editor_request_end_play()
+        yield from pause(.9)
+        while ed.get_game_world():yield
+        data['complete']=True
+        return
+    if route:
+        data['startup']=ed.get_editor_world().get_path_name()
+        log('Startup '+data['startup'])
+        assert data['startup'].startswith('/Game/Maps/Prologue/Rooms02/L_PR02_MercerHome.'),data['startup']
     u.SystemLibrary.execute_console_command(ed.get_editor_world(),'Editor.AsyncAssetCompilationFinishAll')
     data['before']={'shadow':u.SystemLibrary.get_console_variable_int_value('r.ShadowQuality'),'ao':u.SystemLibrary.get_console_variable_int_value('r.AmbientOcclusionLevels')}
     levels.editor_request_begin_play()
@@ -212,6 +335,7 @@ def play():
     yield from shot('Arrival_Handoff',ui=True)
     assert data['levels']['Arrival']['settings']['r.ShadowQuality']==data['before']['shadow']
     assert data['levels']['Arrival']['settings']['r.AmbientOcclusionLevels']==data['before']['ao']
+    if route:yield from cross_gate()
     levels.editor_request_end_play()
     yield from pause(.9)
     while ed.get_game_world():yield

@@ -53,3 +53,31 @@
 **本轮未执行**　打包、完整回归、其他章节及新配音。启动入口仅做 --check，实际游玩验证在 PIE 中执行。
 
 **待人工验收**　两处场景的真实观感、交互提示和出勤流程。
+
+## SC05 场景同步与正式院门 · 2026-12-26
+
+主线输入 `6aba7ffc90c0f54fb82aff1695e90c91117e6490`，F 盘验证副本 `f81bae236c517919ffe9419e743b48dd5c5990d5`，均含本地改动。Win64、UE 5.9.0 CL 61469031、D3D12 SM6、GTX 1650。以下文件相对于 `Saved/Verification/Scenes05/`。详见[场景交付与实测报告](../World/SC05_SceneDelivery.md)。
+
+**本轮实际执行**
+
+| 编号 | 操作与命令 | 结果与原始记录 |
+| --- | --- | --- |
+| SC05-01 · T0/T1 | `Tests/BuildEditor.ps1`、`OpenScenesUE59.cmd --check`、`PlayPrologue.cmd --check` | F 盘关卡类实际编译链接成功，启动器依赖检查通过。Build01.txt |
+| SC05-02 · T2 | UE Editor 执行 InstallWall.py、Cedar01.py、StreamCheck.py，保存后重新载入 | 原图 595、入口墙阶段 602、最终 608 个 Actor。原门轴、触发及保留的碰撞设置逐项对比。Author01.log、Cedar01.log、CedarReloaded.json、CedarKit.json |
+| SC05-03 · T3 | 启动编辑器不指定地图，`-SceneRoute -ExecutePythonScript=<工程>/Tests/Prologue/VisualWalk.py` | 住宅默认启动、携单、警局签出、进入第一章及穿门通过。此轮为入口墙阶段。Play01.log、Play_20261226_080904/Play.json |
+| SC05-04 · T3 | 正式第一章，`-SceneGate`，首次用 VisualWalk.py，调整 A03 实例后用 StreamCheck.py 调用定向检查 | 最终 8 个门构件、双柱、10 个墙体实例、66 条射线、角色阻挡、调查和通过均验证。Gate01.log、Gate02.log、Play_20261226_081633/Play.json |
+| SC05-05 · T0 | `python VerifyFinal.py local Play_20261226_080904 Play_20261226_081633` | 586 个场景包与证据核对通过。完整路径和摘要见 Manifest_local.sha256 |
+
+| 输入或记录 | SHA-256 |
+| --- | --- |
+| 最终第一章地图 | `BB093D27BEA3ABDABC09018B68FEC8D6B9DF1C9EEC2A2926551FEC55D74A56C9` |
+| 最终 VisualWalk.py | `8AF84B177FF8EC052883740AAED7A072B6B6F3274224DC4E6010A1C8618958C1` |
+| 入口墙阶段路线结果 | `E84F9EE047054FED3825DFAFB145D698EE2F3F501217D94C3096763280757176` |
+| 最终院门结果 | `FE5C09B35698D080A7F8AD8B864C1EDF174666B39430E43777B4294C0B439BEC` |
+| 本机文件清单 | `626356B3720B7C2AFBF65AE05117C3C9BF1A51C11F0AC31E19AD30B48B2D5FA0` |
+
+**历史测试复用**　PR03 和 CH-W01 的原资产记录用于比对，初始清单中有 443 项与历史摘要相符。使用已导入的 Blender 资源和已有顶点采样，没有重做建模及烘焙。
+
+**本轮未执行**　整院美术重制、打包、全章回归、门扇全程运动、音频验收。启动阶段既有 13 条 LogAutomationTest 条件错误仍在。
+
+**待人工验收**　门楣、告示与墙柱接缝的视觉效果以及柱身洞口偏宽约 5 cm 的处理。

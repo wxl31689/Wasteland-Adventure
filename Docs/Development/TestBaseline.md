@@ -168,3 +168,20 @@
 **本轮未执行**　第一章整段路线、打包版、音频验收、T4 及所有帧率下的连续碰撞证明。
 
 **待人工验收**　正常速度下的指腹贴合、动作节奏和听筒转腕。
+
+## I01 · 统一交互检测 · 2026-12-27（UTC+8）
+
+[实测报告与人工试玩步骤](I01_Interaction.md)。日常工程 `feature/phase3-4-1-montage` HEAD `f81bae236c517919ffe9419e743b48dd5c5990d5`。同步前 main HEAD `09c56e4a40c8aeecf3be37a197fbb40e3a75a7ca`。只同步本轮范围，保护工作树原有差异。Windows x64、UE 5.9.0 Preview 2 CL 61469031、Development Editor、D3D12 SM6、GTX 1650。下列日志以各自工程的 `Saved/Verification/I01/` 为基准。
+
+**本轮实际执行**
+
+- I01-01 · T0/T1。执行 `git rev-parse HEAD`、`git status --short --branch -uall`、`PlayInteraction.cmd --check` 与 `python -B -X utf8 Saved/Verification/I01/Collect.py`。比对工作树、四张原地图、前后文件和截图 SHA-256，解析两个测试脚本并校对文档链接。首次校对把目录链接当文件，修正后通过。见 `Audit2.txt`、`Before.json`（SHA-256 `f593c79595f434a1efb29e54a2d9e9a8d3daf6a612f67204bddeb9625f8d106d`）和 `Delivery.json`（SHA-256 `bc544a9d0482c66c9aae64cf99aff99e8d9582dee56ab20158889c1716bac605`）。
+- I01-02 · 编译和关卡准备。两份工程退出 UE 后分别运行 `Tests/BuildEditor.ps1`。首轮变量名遮蔽，改名后通过，随后调整重置触发点再编译通过。日志 `Build1.txt`、`Build2.txt`、`Build3.txt`、`CBuild1.txt`。通过 UE 编辑器运行 `Tests/Interaction/CreateLab.py` 一次，用警局模板创建 `/Game/Maps/Tests/L_I01_Interaction`。见 `Map01.log`、`Map.json`。
+- I01-03 · T2/T3。两份工程各运行 `UnrealEditor.exe <工程.uproject> /Game/Maps/Tests/L_I01_Interaction -NoLiveCoding -NoSplash -d3d12 -RenderOffscreen -ResX=1600 -ResY=1000 -unattended -nop4 -multiprocess -nosound -ModelContextProtocolPort=8231 -ABSLOG=<本轮日志> -ExecutePythonScript=<工程>/Tests/Interaction/CheckLab.py`。建图命令用住宅作启动图并换为 CreateLab.py。首次模拟松开 W 时输入系统重置了 E，第二次脚本在重载时仍读取旧世界。修正后，日常工程 `Lab03.log` 和 `PIE_20261227_224815/Result.json`、main `Lab01.log` 和 `PIE_20261227_225445/Result.json` 均为 36/36，分别留存 8 张截图。失败见日常工程 `Lab01.log`、`Lab02.log`。判定需同时核实 `complete`、断言、`PLAY_OK` 及退出码。
+- I01-04 · T3。原角色的共享输入入口有改动。日常工程沿用上述引擎参数，启动图换成 `/Game/Maps/Prologue/Rooms02/L_PR02_MercerHome`，使用 `-ResX=1920 -ResY=1200 -Hands09 -ExecutePythonScript=<工程>/Tests/Prologue/VisualWalk.py`。住宅取单、转场、接听、签字和退出近看共 16 个状态通过。见 `Prologue01.log`、`../Hands09/Play_20261227_225024/Play.json`。本轮各编辑器启动日志均有 13 条既有的 LogAutomationTest 条件错误，位于 PIE 前，单列保留。
+
+**历史测试复用**　FP09-01 中的手部网格与骨架资产核验。两份 .uasset 与 `../Hands09/Delivery.json` 相符。角色输入使用本轮实测。
+
+**本轮未执行**　T4、打包、音频、第三人称、手柄、第一章接入和 I02。未重新制作资产。
+
+**待人工验收**　前台瞄准、提示、距离、防连按和现有近景动作的手感。

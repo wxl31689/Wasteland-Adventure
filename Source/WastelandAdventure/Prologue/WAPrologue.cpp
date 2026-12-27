@@ -233,11 +233,22 @@ void AWAProloguePlayer::Sign()
     LockTime = .5f;
 }
 
+bool AWAProloguePlayer::IsInteractionBusy() const
+{
+    return bTravelling || LockTime > 0.f || Action != EAction::None;
+}
+
 void AWAProloguePlayer::Use()
 {
     if (bHeld) return;
     bHeld = true;
-    if (bTravelling || LockTime > 0.f || Action != EAction::None) return;
+    if (IsInteractionBusy()) return;
+    if (!bInspecting && !At(TargetActor(), ReadyToLeave() ? 158. : 190.)) return;
+    UseFocusedTarget();
+}
+
+void AWAProloguePlayer::UseFocusedTarget()
+{
     if (bInspecting)
     {
         if (Step == EWAPrologueStep::Breakfast) BeginAction(EAction::Cup);
@@ -246,7 +257,6 @@ void AWAProloguePlayer::Use()
         else Back();
         return;
     }
-    if (!At(TargetActor(), ReadyToLeave() ? 158. : 190.)) return;
     if (ReadyToLeave())
     {
         bTravelling = true;
@@ -658,6 +668,12 @@ void AWAProloguePlayer::UpdateUI()
     }
     if (!bInspecting && !bExit && At(Door.Get(), 158.)) Cue = bHome ? TEXT("先回餐桌，女兒在等你。") : TEXT("先在櫃檯辦完出勤。");
     if (LockTime > 0.f || Action != EAction::None) Cue.Reset();
+    ShowMessages(Line, Cue);
+}
+
+void AWAProloguePlayer::ShowMessages(const FString& Line, const FString& Cue)
+{
+    if (!Overlay) return;
     auto Set = [](const FString& Value, FString& Last, TSharedPtr<STextBlock>& Text, TSharedPtr<SBorder>& Box)
     {
         if (Last == Value) return;

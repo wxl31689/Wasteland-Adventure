@@ -41,6 +41,17 @@ public:
     virtual void SetupPlayerInputComponent(UInputComponent* Input) override;
     virtual void EndPlay(const EEndPlayReason::Type Reason) override;
 
+protected:
+    // Keep the same input bindings, close-ups and hand actions when using another focus policy.
+    virtual void Use();
+    virtual void ReleaseUse() { bHeld = false; }
+    virtual void UpdateUI();
+    bool IsInteractionBusy() const;
+    bool IsInspecting() const { return bInspecting; }
+    EWAPrologueStep GetStep() const { return Step; }
+    void UseFocusedTarget();
+    void ShowMessages(const FString& Line, const FString& Cue);
+
 private:
     UPROPERTY(VisibleInstanceOnly, Category="Prologue")
     EWAPrologueStep Step = EWAPrologueStep::Breakfast;
@@ -96,8 +107,6 @@ private:
     float MapTime = 0.f;
     FString LastCaption, LastHint;
 
-    void Use();
-    void ReleaseUse() { bHeld = false; }
     void Back();
     void SetInspect(bool bNew);
     void SetStep(EWAPrologueStep Next);
@@ -106,6 +115,5 @@ private:
     const AActor* TargetActor() const;
     void Sign();
     void CreateUI();
-    void UpdateUI();
     void AnimateProps();
 };

@@ -84,6 +84,8 @@ private:
     TSharedPtr<SBorder> CaptionBox, HintBox;
     FVector CupRest = FVector::ZeroVector;
     FVector SlipRest = FVector::ZeroVector;
+    FQuat CupFacing = FQuat::Identity;
+    FQuat SlipFacing = FQuat::Identity;
     bool bHome = false;
     bool bHeld = false;
     bool bTravelling = false;

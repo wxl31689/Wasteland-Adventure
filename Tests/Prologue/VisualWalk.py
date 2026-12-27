@@ -5,8 +5,9 @@ from pathlib import Path
 root=Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
 gate_only='-scenegate' in u.SystemLibrary.get_command_line().lower().split()
 route=gate_only or '-sceneroute' in u.SystemLibrary.get_command_line().lower().split()
-hands='-hands08' in u.SystemLibrary.get_command_line().lower().split()
-proof=root/'Saved/Verification'/('Hands08' if hands else 'Scenes05' if route else 'PR03')
+grips='-hands09' in u.SystemLibrary.get_command_line().lower().split()
+hands=grips or '-hands08' in u.SystemLibrary.get_command_line().lower().split()
+proof=root/'Saved/Verification'/('Hands09' if grips else 'Hands08' if hands else 'Scenes05' if route else 'PR03')
 out=proof/('Play_'+time.strftime('%Y%m%d_%H%M%S'))
 out.mkdir(parents=True)
 reference=json.loads((Path(__file__).with_name('Reference.json')).read_text(encoding='utf-8'))
@@ -17,7 +18,7 @@ V=u.Vector
 clock=time.monotonic
 start=clock()
 data={'version':u.SystemLibrary.get_engine_version(),'checks':[],'pictures':{},'levels':{},'path':[]}
-def log(s):u.log(('HANDS08 ' if hands else 'SCENES05 ' if route else 'PR03 ')+str(s))
+def log(s):u.log(('HANDS09 ' if grips else 'HANDS08 ' if hands else 'SCENES05 ' if route else 'PR03 ')+str(s))
 def save():
     (out/'Play.json').write_text(json.dumps(data,indent=1,ensure_ascii=False),encoding='utf-8')
 def vec(o):return [round(t,3) for t in (o.x,o.y,o.z)]
@@ -263,43 +264,87 @@ def capture(label,pose):
     data.setdefault('contacts',[]).append(row)
     log(row)
     yield from shot(label)
-def test_action(name,at,carry=True):
+# -Hands09 stops at the police desk. Record evaluated component transforms, including
+# every Slate tick during the screenshot readbacks, for mesh intersection checks in Blender.
+trace=None
+def sample_grip():
+    if not trace:return
+    name,t,object_part,poses=trace
+    h=hand()
+    if not h or not h.is_visible():return
+    weights=[h.get_morph_target(key) for key in poses]
+    assert abs(sum(weights)-1)<.002,(name,weights)
+    row=[round(G.get_time_seconds(game)-t,5),vec(h.get_world_location()),rot(h.get_world_rotation()),
+         weights,vec(object_part.get_world_location()),rot(object_part.get_world_rotation())]
+    frames=data['traces'][name]['frames']
+    if not frames or frames[-1][0]<row[0]:frames.append(row)
+
+def test_grip(name,carry):
+    global trace
+    h=hand()
+    assert not h.is_visible() and h.get_collision_enabled()==u.CollisionEnabled.NO_COLLISION
+    obj=prop('Receiver') if name=='Phone' else act('Slip' if name=='Paper' else 'Cup').static_mesh_component
+    poses,shots,duration={
+        'Cup':(['Relax','Fan','Cage','Cup'],[(.267,'Open'),(.48,'Close'),(.81,''),(1.20,'Set'),(1.41,'Back')],1.69),
+        'Paper':(['Relax','Slide','Tuck','Paper'],[(.35,'Press'),(.61,'Edge'),(.87,''),(1.055,'Pull')],1.44),
+        'Phone':(['Relax','Hook','Phone'],[(.47,'Hook'),(.938,''),(1.38,'Ear'),(2.17,'Set'),(2.49,'Back')],2.81)
+    }[name]
+    rest=vec(obj.get_world_location())
+    data.setdefault('traces',{})[name]=dict(poses=poses,rest=rest,frames=[])
+    cmd('slomo 0.22')
+    yield from settle(.03)
+    t=G.get_time_seconds(game)
+    trace=(name,t,obj,poses)
+    cmd('Input.+key E')
+    yield from settle(.135)
+    assert math.dist(rest,vec(obj.get_world_location()))<.02
+    if name=='Cup':
+        state('before touch','breakfast',True)
+        yield from press('Q',.036,.024)
+        state('locked on reach','breakfast',True)
+    elif name=='Paper':state('before pinch','eighth',True)
+    else:state('before answer','call',False,carry)
+    for at,label in shots:
+        yield from settle(at-(G.get_time_seconds(game)-t))
+        if not label:
+            if name=='Cup':assert -17<obj.get_world_location().y<0 and obj.get_world_location().z>rest[2]+1
+            if name=='Paper':assert not act('Slip').get_editor_property('hidden')
+            if name=='Phone':
+                assert act('Phone').get_editor_property('hidden') and prop('Cradle').is_visible()
+                assert prop('PhoneCord').is_visible() and prop('PhoneCord').get_instance_count()==12
+                assert prop('PhoneCord').get_collision_enabled()==u.CollisionEnabled.NO_COLLISION
+                assert obj.get_world_location().z>rest[2]+9
+            yield from capture(name,name)
+        else:yield from shot(name+label)
+    yield from settle(duration+.09-(G.get_time_seconds(game)-t))
+    trace=None
+    cmd('Input.-key E')
+    cmd('slomo 1')
+    yield from settle(.43)
+    assert not h.is_visible() and all(h.get_morph_target(k)<.001 for k in poses)
+    rows=data['traces'][name]['frames']
+    assert len(rows)>60 and all(max(v[3][idx] for v in rows)>.85 for idx in range(len(poses)))
+    if name=='Phone':
+        assert not prop('PhoneCord').is_visible() and prop('PhoneCord').get_instance_count()==0
+        assert math.dist(rest,vec(obj.get_world_location()))<.02
+    log(('stowed',name,len(rows)))
+    save()
+def test_write():
     h=hand()
     assert h and not h.is_visible()
     cmd('slomo 0.20')
     yield from settle(.03)
-    t=G.get_time_seconds(game)
     cmd('Input.+key E')
     yield from settle(.14)
-    if name=='Cup':
-        assert abs(act('Cup').get_actor_location().y)<.1
-        state('before contact','breakfast',True)
-        yield from press('Q',.04,.02)
-        state('Q during reach','breakfast',True)
-    if name=='Paper':state('not taken yet','eighth',True)
-    if name=='Phone':state('not answered yet','call',False,carry)
-    if name=='Write':state('not signed yet','report',True,True)
-    yield from settle(at-(G.get_time_seconds(game)-t))
-    if name=='Cup':
-        y=act('Cup').get_actor_location().y
-        assert -17<y<0,y
-    if name=='Paper':assert not act('Slip').get_editor_property('hidden')
-    if name=='Phone':
-        assert act('Phone').get_editor_property('hidden')
-        assert prop('Cradle').is_visible() and prop('Receiver').is_visible()
-        cord=prop('PhoneCord')
-        assert cord.is_visible() and cord.get_instance_count()==12
-        assert cord.get_collision_enabled()==u.CollisionEnabled.NO_COLLISION
-        assert prop('Receiver').get_world_location().z > prop('Cradle').get_world_location().z+10
-    if name=='Write':assert prop('PenInHand').is_visible()
-    yield from capture(name,name)
+    state('not signed yet','report',True,True)
+    yield from settle(.385)
+    assert prop('PenInHand').is_visible()
+    yield from capture('Write','Write')
     cmd('slomo 1')
-    yield from settle(1.4 if name=='Phone' else .75)
+    yield from settle(.75)
     cmd('Input.-key E')
     yield from settle(.15)
-    assert not h.is_visible() and h.get_morph_target(name)<.001
-    if name=='Phone':
-        assert not prop('PhoneCord').is_visible() and prop('PhoneCord').get_instance_count()==0
+    assert not h.is_visible() and h.get_morph_target('Write')<.001
 def hand_play(tray_only):
     u.SystemLibrary.execute_console_command(ed.get_editor_world(),'Editor.AsyncAssetCompilationFinishAll')
     levels.editor_request_begin_play()
@@ -308,7 +353,7 @@ def hand_play(tray_only):
         state('station direct','call')
         yield from walk(-6750,0.)
         yield from face(-16.,-23.)
-        yield from test_action('Phone',.817,False)
+        yield from test_grip('Phone',False)
         state('receiver down','report')
         assert not act('Phone').get_editor_property('hidden') and not prop('Receiver').is_visible()
         assert not prop('Cradle').is_visible()
@@ -326,7 +371,7 @@ def hand_play(tray_only):
         yield from connect('Home')
         asset=hand().get_editor_property('skeletal_mesh_asset')
         assert asset.get_editor_property('skeleton')
-        assert sorted(map(str,asset.get_all_morph_target_names()))==['Cup','Paper','Phone','Relax','Write']
+        assert sorted(map(str,asset.get_all_morph_target_names()))==['Cage','Cup','Fan','Hook','Paper','Phone','Relax','Slide','Tuck','Write']
         yield from press()
         state('far','breakfast')
         yield from walk(-6810,0.)
@@ -336,10 +381,10 @@ def hand_play(tray_only):
         yield from press('Q')
         state('cancel','breakfast')
         yield from press(after=1.1)
-        yield from test_action('Cup',.495)
+        yield from test_grip('Cup',False)
         state('cup','eighth',True)
         assert abs(act('Cup').get_actor_location().y+17)<.05
-        yield from test_action('Paper',.481)
+        yield from test_grip('Paper',False)
         state('packed','packed',True,True)
         assert act('Slip').get_editor_property('hidden')
         yield from press()
@@ -349,19 +394,25 @@ def hand_play(tray_only):
         state('new level','call',False,True)
         yield from walk(-6750,0.)
         yield from face(-16.,-23.)
-        yield from test_action('Phone',.817)
+        yield from test_grip('Phone',True)
         state('answer','report',False,True)
         assert not act('Phone').get_editor_property('hidden') and not prop('Cradle').is_visible()
         assert not prop('Receiver').is_visible()
         yield from face(0.,-24.)
         yield from press()
         state('ledger','report',True,True)
-        yield from test_action('Write',.525)
+        yield from test_write()
         state('signature','signed',True,True)
         assert not prop('PenInHand').is_visible()
         assert str(pawn.get_components_by_class(u.TextRenderComponent)[0].get_editor_property('text'))=='D. Mercer'
         yield from shot('Ink')
         yield from press()
+        if grips:
+            state('desk released','signed',False,True)
+            levels.editor_request_end_play()
+            while ed.get_game_world():yield
+            data['complete']=True
+            return
         yield from walk(-7310,180.)
         yield from end_scene('Arrival')
     else:yield from connect('Arrival')
@@ -459,12 +510,12 @@ def play():
     yield from press('Q')
     state('cancel','breakfast')
     yield from press(after=1.2)
-    yield from press()
+    yield from press(after=1.8)
     state('cup moved','eighth',True)
     assert abs(vec(act('Cup').get_actor_location())[1]-cup[1]+17)<.05
     yield from shot('Home_Eighth')
     yield from shot('Home_Reading',ui=True)
-    yield from press()
+    yield from press(after=1.55)
     state('promise','packed',True,True)
     assert act('Slip').get_editor_property('hidden')
     yield from press()
@@ -480,7 +531,7 @@ def play():
     yield from face(-16.,-23.)
     yield from shot('Station_Standing')
     yield from shot('Station_Player',ui=True)
-    yield from press(duration=1.12)
+    yield from press(duration=1.12,after=2.15)
     state('report heard','report',False,True)
     yield from shot('Station_Call',ui=True)
     yield from face(0.,-24.)
@@ -512,6 +563,7 @@ def play():
 def tick(dt):
     try:
         if clock()-start>530:raise TimeoutError('PIE exceeded time limit')
+        sample_grip()
         next(flow)
         return
     except StopIteration:

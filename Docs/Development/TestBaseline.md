@@ -151,3 +151,20 @@
 **本轮未执行**　全院步行回归、T4、打包版、声音效果、逐帧逐指碰撞测量。
 
 **待人工验收**　正常速度下的腕部姿态、物品接触和接电话镜头舒适度。
+
+## FP09 · 杯子、取货单和听筒的第一人称握姿
+
+2026-12-27 本机　[动作与实机检查](../World/FP09_Grip.md)　Windows x64，Blender 4.5.3 LTS / Cycles，UE 5.9.0 Preview 2 CL 61469031 / D3D12。
+
+**本轮实际执行**
+
+- FP09-01 · T0/T1。日常工程 HEAD `f81bae236c517919ffe9419e743b48dd5c5990d5`，main 同步前 `1a17753c5abf87ba9049c59267af91a54018650f`。检查 Git 状态、变更范围、文件 SHA-256、FBX/Cycles 环境和形态键。以下日志相对 `Saved/Verification/Hands09/`。输入见 Before.json，输出见 Delivery.json，清单 SHA-256 为 `cc25928115338046e8afe32ee5fc44e1ee9811e91cf9882e7f6760cd6318e4c1`。三张正式地图及原物件哈希未变。
+- FP09-02 · T1/T2。用 Blender 后台运行 `--background --factory-startup -t 6 --python-exit-code 17 --python Author.py -- <FP08_Right.blend> <新目录>`。源文件重开、10 个形态键、Cycles 和 UE 导入通过。见 Read.txt、Sweep1/2/3.txt、Second.txt、Import1.log。初次发现杯口凸线干涉，调整后复验。导入有 FBX 绑定姿势警告，已检查游戏中的腕部和弯指。两份工程分别在关闭编辑器后运行 `Tests/BuildEditor.ps1`，实际编译、链接成功，见 Build1.txt、CBuild1.txt 和各自上一级 EditorBuild-20261227-012332.log、EditorBuild-20261227-105900.log。
+- FP09-03 · T3。在住宅启动 `UnrealEditor.exe <工程> /Game/Maps/Prologue/Rooms02/L_PR02_MercerHome -d3d12 -RenderOffscreen -ResX=1920 -ResY=1200 -NoLiveCoding -nosound -Hands09 -ExecutePythonScript=<工程目录>/Tests/Prologue/VisualWalk.py`，检查接触前后状态、按住 E、Q、收手、携带纸单、电话归位与签字，16 个状态检查通过。见 Play01.log 和 Play_20261227_012550/Play.json。启动阶段仍出现与 FP08 相同的 13 条 LogAutomationTest Condition failed，另行保留。
+- FP09-04 · T2。用 Blender 后台 `--python Check.py -- <PR01_Game.blend> <Play.json> <新报告.json>` 重放 FP09-03 的 944 个采样姿态。见 Replay.txt、Replay.json。未发现手与被检道具三角面相交或手低于桌面，最小桌面余量 1.68 mm。范围见阶段报告。
+
+**历史测试复用**　FP08-01 中原物件的定位及材质依据。相关源文件和道具哈希一致，动作另行实测。
+
+**本轮未执行**　第一章整段路线、打包版、音频验收、T4 及所有帧率下的连续碰撞证明。
+
+**待人工验收**　正常速度下的指腹贴合、动作节奏和听筒转腕。

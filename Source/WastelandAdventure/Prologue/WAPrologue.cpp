@@ -5,6 +5,7 @@
 #include "Materials/MaterialInstanceDynamic.h"
 #include "Engine/StaticMeshActor.h"
 #include "Engine/StaticMesh.h"
+#include "Engine/SkeletalMesh.h"
 #include "EngineUtils.h"
 #include "UObject/ConstructorHelpers.h"
 
@@ -31,6 +32,11 @@ namespace Prologue
     const FName ShadowTag(TEXT("WA.Prologue.Interiors"));
     const TCHAR* Station = TEXT("/Game/Maps/Prologue/Rooms02/L_PR02_CedarHollowPD");
     const TCHAR* Arrival = TEXT("/Game/Maps/Asylum/L_Asylum_Arrival_01");
+
+    float Envelope(float Time, float Start, float Closed, float Release, float End)
+    {
+        return FMath::SmoothStep(Start, Closed, Time) - FMath::SmoothStep(Release, End, Time);
+    }
 }
 
 AWAPrologueMode::AWAPrologueMode()
@@ -77,6 +83,9 @@ AWAProloguePlayer::AWAProloguePlayer()
     Eye->SetFieldOfView(79.f);
     RightHand = CreateDefaultSubobject<UWAInteractionHand>(TEXT("RightHand"));
     RightHand->SetupAttachment(GetCapsuleComponent());
+    static ConstructorHelpers::FObjectFinder<USkeletalMesh> PrologueHand(
+        TEXT("/Game/BenRenZaiChang/CedarHollow/Prologue/Hands09/SK_FP09_Mercer.SK_FP09_Mercer"));
+    RightHand->SetSkeletalMesh(PrologueHand.Object);
     Receiver = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("Receiver"));
     Cradle = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("Cradle"));
     PenInHand = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("PenInHand"));
@@ -136,8 +145,16 @@ void AWAProloguePlayer::BeginPlay()
         Table = Find(TEXT("PR03_Table"));
         Cup = Find(TEXT("PR03_Cup"));
         Slip = Find(TEXT("PR03_Slip"));
-        if (Cup.IsValid()) CupRest = Cup->GetActorLocation();
-        if (Slip.IsValid()) SlipRest = Slip->GetActorLocation();
+        if (Cup.IsValid())
+        {
+            CupRest = Cup->GetActorLocation();
+            CupFacing = Cup->GetActorQuat();
+        }
+        if (Slip.IsValid())
+        {
+            SlipRest = Slip->GetActorLocation();
+            SlipFacing = Slip->GetActorQuat();
+        }
     }
     else
     {
@@ -322,6 +339,8 @@ void AWAProloguePlayer::BeginAction(EAction Next)
         DeskPen->SetHiddenInGame(true);
         PenInHand->SetVisibility(true);
     }
+    // Evaluate the grip even when the approaching hand is just outside the camera frustum.
+    RightHand->VisibilityBasedAnimTickOption = EVisibilityBasedAnimTickOption::AlwaysTickPoseAndRefreshBones;
     Action = Next;
     ActionTime = 0.f;
     bContact = false;
@@ -348,17 +367,21 @@ void AWAProloguePlayer::FinishAction()
     }
     Action = EAction::None;
     RightHand->Stow();
+    RightHand->VisibilityBasedAnimTickOption = EVisibilityBasedAnimTickOption::OnlyTickPoseWhenRendered;
 }
 
 void AWAProloguePlayer::AnimatePhone()
 {
     if (!Phone.IsValid()) { FinishAction(); return; }
     const float T = ActionTime;
-    const float Lift = FMath::SmoothStep(.61f, 1.01f, T) - FMath::SmoothStep(1.16f, 1.45f, T);
+    // Clear the two posts vertically before drawing the receiver towards the ear.
+    const float Lift = Prologue::Envelope(T, .692f, 1.17f, 1.76f, 2.197f);
+    const float Pull = Prologue::Envelope(T, .79f, 1.27f, 1.64f, 2.08f);
+    const float Bank = Prologue::Envelope(T, .822f, 1.32f, 1.60f, 2.065f);
     const FTransform Base = Phone->GetActorTransform();
     const FVector Handle(0, 5.37, 13.15);
-    const FVector Contact = Base.TransformPosition(Handle + FVector(3*Lift, -40*Lift*Lift, 31*Lift));
-    const FQuat Turn = Base.GetRotation() * FRotator(24*Lift, -12*Lift, 0).Quaternion();
+    const FVector Contact = Base.TransformPosition(Handle + FVector(4.5*Pull, -37*Pull, 30.5*Lift));
+    const FQuat Turn = Base.GetRotation() * FRotator(27*Bank, -11*Pull, 6.5*Bank).Quaternion();
     Receiver->SetWorldLocationAndRotation(Contact - Turn.RotateVector(Handle), Turn);
 
     // Continue the baked coil from its cut end to the moving earpiece.
@@ -382,19 +405,27 @@ void AWAProloguePlayer::AnimatePhone()
             A = B;
         }
     }
-    if (T >= .24f)
+    if (T >= .155f)
     {
-        const FRotator Aim = (Turn * FRotator(-8, 90, 0).Quaternion()).Rotator();
-        RightHand->Reach(TEXT("Phone"), Contact, Aim, FVector(8.34, 0, -3.9),
-            FMath::SmoothStep(.24f, .55f, T), FMath::SmoothStep(.4f, .6f, T) - FMath::SmoothStep(1.45f, 1.59f, T),
-            FMath::SmoothStep(1.47f, 1.69f, T), FVector(-33, 44, 3));
+        const float Back = 1-Prologue::Envelope(T, .155f, .535f, 2.39f, 2.81f);
+        const float Rise = 1-Prologue::Envelope(T, .34f, .615f, 2.29f, 2.57f);
+        const float Hook = Prologue::Envelope(T, .25f, .508f, 2.445f, 2.75f);
+        const float Grip = Prologue::Envelope(T, .521f, .685f, 2.223f, 2.403f);
+        const FQuat Wrist = Turn * FRotator(-6+7*Back, 90-15*Back, 24*Back+6*Rise).Quaternion();
+        const FVector Arc(-36*Back, -28*Back, 8.6*Rise+3*FMath::Sin(PI*Back));
+        const FVector Centre = Contact + Base.TransformVectorNoScale(Arc);
+        RightHand->SetWorldLocationAndRotation(Centre - Wrist.RotateVector(FVector(9.54,0,-3.53)), Wrist);
+        RightHand->SetMorphTarget(TEXT("Relax"), 1-Hook);
+        RightHand->SetMorphTarget(TEXT("Hook"), Hook-Grip);
+        RightHand->SetMorphTarget(TEXT("Phone"), Grip);
+        RightHand->SetVisibility(true);
     }
-    if (T >= .61f && !bContact)
+    if (T >= .692f && !bContact)
     {
         bContact = true;
         SetStep(EWAPrologueStep::Report);
     }
-    if (T >= 1.69f) FinishAction();
+    if (T >= 2.81f) FinishAction();
 }
 
 void AWAProloguePlayer::AnimateWriting()
@@ -444,37 +475,74 @@ void AWAProloguePlayer::TickAction(float Dt)
     if (Action == EAction::None) return;
     if (!Cup.IsValid() || !Slip.IsValid()) { FinishAction(); return; }
 
-    const bool bCup = Action == EAction::Cup;
     const float T = ActionTime;
-    const float Grip = FMath::SmoothStep(.14f, .33f, T);
-    const float Move = FMath::SmoothStep(.33f, bCup ? .72f : .9f, T);
-    const float Leave = FMath::SmoothStep(.73f, .94f, T);
-    if (T >= .33f && !bContact)
+    if (Action == EAction::Cup)
+    {
+        const float Lift = Prologue::Envelope(T, .46f, .69f, .95f, 1.14f);
+        const float Sweep = FMath::SmoothStep(.55f, 1.07f, T);
+        // The elbow leads. Open around the outside of the porcelain, then oppose the thumb.
+        const float Side = 1.f-FMath::SmoothStep(.16f, .39f, T)+FMath::SmoothStep(1.21f, 1.50f, T);
+        const float Back = 1.f-FMath::SmoothStep(0.f, .305f, T)+FMath::SmoothStep(1.32f, 1.69f, T);
+        const float Open = Prologue::Envelope(T, .04f, .22f, 1.37f, 1.64f);
+        const float Around = Prologue::Envelope(T, .19f, .35f, 1.265f, 1.48f);
+        const float Grip = Prologue::Envelope(T, .345f, .46f, 1.15f, 1.30f);
+        if (!bContact && T >= .46f)
+        {
+            bContact = true;
+            SetStep(EWAPrologueStep::Eighth);
+        }
+        const FVector AtCup = CupRest + FVector(0, -17*Sweep, 2.2*Lift);
+        const FQuat Turn = FRotator(-1.2*Lift, 6*Lift-3*FMath::Sin(PI*Sweep), 0).Quaternion();
+        Cup->SetActorLocationAndRotation(AtCup, Turn*CupFacing);
+        const FQuat Wrist = Turn*FRotator(-5.8+3*Back, -22-18*Back+6*Side, 90-42*Back-7*Side).Quaternion();
+        const FVector Offset(3*Side-37*Back, 14*Side+48*Back, 4.6*Side+4.8*FMath::Sin(PI*Back)+2*Back);
+        // Anchor the side grip in cup space until the base has settled back on the table.
+        const FVector Origin = AtCup + Turn.RotateVector(FVector(0,0,5.65)) + Offset;
+        RightHand->SetWorldLocationAndRotation(Origin - Wrist.RotateVector(FVector(8.25,0,-6.2)), Wrist);
+        RightHand->SetMorphTarget(TEXT("Relax"), 1-Open);
+        RightHand->SetMorphTarget(TEXT("Fan"), Open-Around);
+        RightHand->SetMorphTarget(TEXT("Cage"), Around-Grip);
+        RightHand->SetMorphTarget(TEXT("Cup"), Grip);
+        RightHand->SetVisibility(true);
+        if (T >= 1.69f) FinishAction();
+        return;
+    }
+
+    // Press the near corner, slide it closer, then tip on the opposite edge before sliding
+    // the thumb underneath. Keep the slip and the grip together until both leave the frame.
+    const float Slide = FMath::SmoothStep(.36f, .59f, T);
+    const float Edge = FMath::SmoothStep(.47f, .685f, T);
+    const float Take = FMath::SmoothStep(.86f, 1.44f, T);
+    const float Reach = 1-FMath::SmoothStep(.025f, .355f, T);
+    const float Press = FMath::SmoothStep(.09f, .353f, T);
+    const float Tuck = FMath::SmoothStep(.49f, .715f, T);
+    const float Pinch = FMath::SmoothStep(.71f, .856f, T);
+    const FVector Hinge(8,0,0);
+    const FQuat Pry = FRotator(-13*Edge, 0, 0).Quaternion();
+    const FQuat Page = SlipFacing*FRotator(-13*Edge-24*Take, 18*Take, -19*Take).Quaternion();
+    const FVector Pull(-4.1*Slide-34*Take, 1.1*Slide+10*Take, 5.6*Take+3.6*FMath::Sin(PI*Take));
+    const FVector AtSlip = SlipRest + Pull + SlipFacing.RotateVector(Hinge-Pry.RotateVector(Hinge));
+    Slip->SetActorLocationAndRotation(AtSlip, Page);
+    const FQuat Wrist = Page*FRotator(-9-8*Reach, 50+12*Reach, 15*Reach).Quaternion();
+    const FVector Hover(-26*Reach, 34*Reach, 3.3*Reach+4.7*FMath::Sin(PI*Reach));
+    const FVector Corner = AtSlip + Page.RotateVector(FVector(-5.1,-.75,.17));
+    RightHand->SetWorldLocationAndRotation(Corner + Hover - Wrist.RotateVector(FVector(14.72,-3.32,-5.44)), Wrist);
+    RightHand->SetMorphTarget(TEXT("Relax"), 1-Press);
+    RightHand->SetMorphTarget(TEXT("Slide"), Press-Tuck);
+    RightHand->SetMorphTarget(TEXT("Tuck"), Tuck-Pinch);
+    RightHand->SetMorphTarget(TEXT("Paper"), Pinch);
+    RightHand->SetVisibility(true);
+    if (!bContact && T >= .86f)
     {
         bContact = true;
-        if (!bCup) bHasSlip = true;
-        SetStep(bCup ? EWAPrologueStep::Eighth : EWAPrologueStep::Packed);
+        bHasSlip = true;
+        SetStep(EWAPrologueStep::Packed);
     }
-    if (bCup)
+    if (T >= 1.44f)
     {
-        const FVector AtCup = CupRest + FVector(0, -17*Move, 1.1*FMath::Sin(PI*Move));
-        Cup->SetActorLocation(AtCup);
-        RightHand->Reach(TEXT("Cup"), AtCup + FVector(0, 0, 9.55), FRotator(-9, -43, 0),
-            FVector(8.83, -1.03, -1.86), FMath::SmoothStep(0.f, .31f, T),
-            Grip - FMath::SmoothStep(.72f, .85f, T), Leave, FVector(-37, 52, 7));
+        Slip->SetActorHiddenInGame(true);
+        FinishAction();
     }
-    else
-    {
-        const float Lift = FMath::SmoothStep(.05f, .80f, Move);
-        const FVector Location = SlipRest + FVector(-32*Move, 6*Move, 14*Lift);
-        const FRotator Tilt(22*Lift, -99+16*Lift, -11*Lift);
-        Slip->SetActorLocationAndRotation(Location, Tilt);
-        RightHand->Reach(TEXT("Paper"), Location + Tilt.RotateVector(FVector(-6.8, -.62, .35)),
-            FRotator(-5+10*Lift, -45+16*Lift, -5*Lift), FVector(16.4, -3.4, -2.8),
-            FMath::SmoothStep(0.f,.32f,T), Grip, 0.f);
-        if (Move >= 1.f) Slip->SetActorHiddenInGame(true);
-    }
-    if (T >= .94f) FinishAction();
 }
 
 void AWAProloguePlayer::Tick(float Dt)

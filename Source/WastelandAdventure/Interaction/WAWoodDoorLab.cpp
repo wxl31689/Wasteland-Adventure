@@ -277,7 +277,10 @@ void AWAWoodDoorLabMode::DrawHand(float T)
     using namespace DoorLab;
     // Use the actual spindle transform throughout contact. After release, ease
     // the wrist away from the moving leaf so the elbow never follows its full arc.
-    const float U = FMath::Min(T, Down) - 1.24f * FMath::Max(0.f, T - 1.36f);
+    // Slow the retreat only after clearing the lever. Keep U decreasing
+    // throughout, including when the player cancels before unlocking.
+    const float U = FMath::Min(T, Down) - 1.24f * FMath::Max(0.f, T - 1.36f)
+        + .24f * Ease(T, 1.68f, 2.045f);
     if (U <= 0)
     {
         Hand->Stow();
@@ -285,14 +288,20 @@ void AWAWoodDoorLabMode::DrawHand(float T)
     }
     const float Away = 1 - Ease(U, 0, .615f);
     const float Height = -36 + 47 * Ease(U, 0, .43f) - 11 * Ease(U, .45f, .72f);
-    const float Hook = Ease(U, 0, .47f);
+    const bool bRetracting = T > 1.36f;
+    const float Supination = bRetracting ? Ease(T, 1.66f, 1.925f) : 1 - Ease(U, .18f, .495f);
+    const float Hook = Ease(U, 0, .47f) * (1 - (bRetracting ? .69f : .38f) * Supination);
     const float GripWeight = Ease(U, .59f, Down);
     const FVector Palm(9.54, 0, -3.53);
     // The return path passes inside the jamb. Keep following the spindle
     // until the fingers have opened and risen clear of the grip.
-    const bool bRetracting = T > 1.36f;
-    const FVector Offset((bRetracting ? -60 : -38) * Away, (bRetracting ? -8 : 25) * Away, Height);
-    const FQuat Bend = FRotator(-18 + 26 * Away, (bRetracting ? -12 : -22) * Away, -9 * Away).Quaternion();
+    // Approach thumb first. On release supinate the forearm and let the
+    // fingers uncurl as the wrist travels back in towards the chest.
+    const FVector Offset = bRetracting ? FVector(-60 * Away + Supination, -8 * Away - 3 * Supination, Height + 11 * Supination)
+                                       : FVector(-38 * Away, 25 * Away, Height);
+    const FQuat Bend = FRotator(-18 + 26 * Away + (bRetracting ? 13 : 5) * Supination,
+                                (bRetracting ? -12 : -22) * Away - (bRetracting ? 33 : 14) * Supination,
+                                -9 * Away + (bRetracting ? 129 : 93) * Supination).Quaternion();
     FVector Anchor = Door->Grip();
     FQuat Basis = Door->Lever->GetComponentQuat();
     if (T > 1.55f)

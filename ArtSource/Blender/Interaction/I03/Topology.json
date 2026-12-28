@@ -1,0 +1,98 @@
+{
+ "sources": {
+  "FP10_Game.blend": "b683036832b6c93c0d2f04c5b1b19b772465f095b8561c505e199810efde2051",
+  "FP09_Right.blend": "28b8a3973bab64edaefcf9a9e4a533fdea71c7ac905bb0f1296795e65c0b5c10"
+ },
+ "checks": [
+  {
+   "pose": "Basis",
+   "towards_next": 0,
+   "hits": 0
+  },
+  {
+   "pose": "Relax",
+   "towards_next": 0,
+   "hits": 0
+  },
+  {
+   "pose": "Relax",
+   "towards_next": 0.25,
+   "hits": 0
+  },
+  {
+   "pose": "Relax",
+   "towards_next": 0.5,
+   "hits": 0
+  },
+  {
+   "pose": "Relax",
+   "towards_next": 0.75,
+   "hits": 0
+  },
+  {
+   "pose": "Slide",
+   "towards_next": 0,
+   "hits": 0
+  },
+  {
+   "pose": "Slide",
+   "towards_next": 0.25,
+   "hits": 0
+  },
+  {
+   "pose": "Slide",
+   "towards_next": 0.5,
+   "hits": 0
+  },
+  {
+   "pose": "Slide",
+   "towards_next": 0.75,
+   "hits": 0
+  },
+  {
+   "pose": "Tuck",
+   "towards_next": 0,
+   "hits": 0
+  },
+  {
+   "pose": "Tuck",
+   "towards_next": 0.25,
+   "hits": 0
+  },
+  {
+   "pose": "Tuck",
+   "towards_next": 0.5,
+   "hits": 0
+  },
+  {
+   "pose": "Tuck",
+   "towards_next": 0.75,
+   "hits": 0
+  },
+  {
+   "pose": "Paper",
+   "towards_next": 0,
+   "hits": 0
+  },
+  {
+   "pose": "Paper",
+   "towards_next": 0.25,
+   "hits": 0
+  },
+  {
+   "pose": "Paper",
+   "towards_next": 0.5,
+   "hits": 0
+  },
+  {
+   "pose": "Paper",
+   "towards_next": 0.75,
+   "hits": 0
+  },
+  {
+   "pose": "Cradle",
+   "towards_next": 0,
+   "hits": 0
+  }
+ ]
+}

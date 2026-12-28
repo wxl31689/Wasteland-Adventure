@@ -218,3 +218,19 @@
 **本轮未执行**　正式场景、其他手势、混音复测、打包、T4。
 
 **待人工验收**　运行 PlayWoodDoor.cmd，查看握把、转腕和松手时的手型及皮肤、袖口质感。
+
+## 2026-12-28 至 29 日 · I03 取货单与 I02 掌心动作
+
+[报告与操作](I03_Receipt.md)。日常 HEAD `f81bae236c517919ffe9419e743b48dd5c5990d5`，main HEAD `1f37304b334b3e587266c52c4abc1662e47b12db`，均含工作区输入。Win64，UE 5.9.0 Preview 2 CL 61469031，D3D12 SM6，GTX 1650，Blender 4.5.3 LTS。目录为各树的 `Saved/Verification/I03/`。前置输入见 Before.json，SHA-256 `a6b8cd0639a90089c7fb0dc61251eb11884ee517d602d3465fcc0422ca367e4a`。44 个交付文件各自的 SHA-256 见 Delivery.json，清单 SHA-256 `e6fb5b281805f8e02cfa2db341380876f74b839d0e600bae59e0c305d341324a`，不包含基线自身。
+
+**本轮实际执行**
+
+- I03-01 · T0–T1。核对变更范围和哈希。按报告使用 Blender 后台执行 Receipt.py 与 PaperHand.py。纸张尺寸、UV、面朝向、源件重开和 Cycles 出图通过。初版托握有皮肤自交，修正后 18 个采样通过。见 Slip1.txt、PalmSet1/Topology.json、Palm2.txt、RenderPalm.txt、PalmTravel.json。UE 执行 CreateReceipt.py，见 Import01.log、Import02.log 和 Import.json，有 FBX 绑定姿势警告。
+- I03-02 · 编译与 T3。执行 `Tests/BuildEditor.ps1`。Build2.txt 中 C4459 已修正，Build3.txt 与 CBuild2.txt 通过。使用 `UnrealEditor.exe <工程> /Game/Maps/Tests/L_I03_Receipt -d3d12 -RenderOffscreen -nosound -ExecutePythonScript=<绝对路径>/Tests/Interaction/CheckReceipt.py`，木门使用 L_I02_WoodDoor、-I02HandReview 和 CheckDoor.py。两树各通过 15 项纸单与 8 项木门检查，另测掌面朝向及手型权重。日常 Play02.log、Door01.log，main 的 MainPlay01.log、MainDoor01.log。各有 13 条早于交互脚本的既有引擎启动条件错误。
+- I03-03 · T2。Blender 后台 `--python Contact.py -- PR01_Game.blend Result.json <新报告>` 和 `--python CheckContact.py -- Result.json <新报告> FP10_Game.blend`。日常 Replay02.json、DoorReplay01.json，main 对应轨迹回放为 MainReplay01.json、MainDoorReplay01.json，均保存于日常验证目录。纸单 908、860 帧，木门各 433 帧，受检姿态未检出相交。四条轨迹路径和接触间隙见报告。
+
+**历史测试复用**　复用 I02-H01 未修改的 FP10 基形与材质、I02-02 门体结构、I02-04 原声音时序及 FP09 桌面源网格。未复用旧动作结论。
+
+**本轮未执行**　正式关卡、其他交互、音频复测、打包及 T4。
+
+**待人工验收**　分别运行 PlayReceipt.cmd 和 PlayWoodDoor.cmd，检查掌面可见性、手指托握和收手节奏。

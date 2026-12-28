@@ -460,11 +460,21 @@ def hand_review():
     yield from wait(.18)
     take = "detail"
     yield from press("E", .06, .02)
-    for sec, name in [(.36, "Reach"), (.605, "Hook"), (.845, "Grip"), (1.105, "Turn"),
-                      (1.35, "Push"), (1.665, "Release"), (1.79, "Withdraw")]:
+    record["palm"] = {}
+    for sec, name in [(.225, "Offer"), (.36, "Reach"), (.605, "Hook"), (.845, "Grip"), (1.105, "Turn"),
+                      (1.35, "Push"), (1.665, "Release"), (1.79, "Withdraw"), (1.92, "OpenPalm")]:
         yield from until(lambda: clock() >= sec)
         assert hand.is_visible()
+        # Local +Z is dorsal. Measure from the eye to a point inside the palm.
+        to_palm = hand.get_world_location() + hand.get_forward_vector()*6 - camera.get_camera_location()
+        direction = xyz(to_palm)
+        facing = sum(a*b for a,b in zip(xyz(hand.get_up_vector()),direction))/math.hypot(*direction)
+        record["palm"][name] = dict(facing=round(facing,4), relaxed=hand.get_morph_target("Relax"))
         yield from shot(name)
+    assert record["palm"]["Offer"]["facing"] > .25
+    assert record["palm"]["Grip"]["facing"] < 0
+    assert record["palm"]["OpenPalm"]["facing"] > .72
+    assert record["palm"]["OpenPalm"]["relaxed"] > .6
     yield from until(lambda: phase() == "open")
     take = None
     cmd("slomo 1")

@@ -202,3 +202,19 @@
 **本轮未执行**　T4、打包版、正式关卡、第三人称开门、手柄和物理播放设备延迟。
 
 **待人工验收**　用 PlayWoodDoor.cmd 试玩，对位、转腕、松手、门声和通行感受待确认。
+
+## 2026-12-28 · I02 第一人称右手 FP10
+
+详见 [专项记录与七张实机截图](I02_Hand.md)。日常 HEAD `f81bae236c517919ffe9419e743b48dd5c5990d5`，main HEAD `daec871777f5808f4ee485caa851c9005eeb6a45`，带本轮增量。Win64、UE5.9.0 Preview 2 CL61469031、D3D12 SM6、Blender 4.5.3 LTS。文件 SHA-256 见两树 `Saved/Verification/I02Hand/Before.json` 和 `Delivery.json`。日志默认位于日常工程该目录。
+
+**本轮实际执行**
+
+- I02-H01 · T0–T1。Blender 后台 `--python Author.py -- FP09_Right.blend <新目录>` 和 `--python Inspect.py -- FP10_Game.blend <新报告>`。贴图边界和旧形态折叠修正后，源文件重开、UV 与拓扑检查、10 个皮肤采样、3 张 Cycles 图通过。见 Make3.txt、Topo3.json。
+- I02-H02 · 编译与 T3。UE `-ExecutePythonScript=ImportUE.py` 独立导入。FBX 有绑定姿势警告。首轮 Play01.log 发现空材质槽，Bind01.log 记录修正。`Tests/BuildEditor.ps1` 实际编译通过，见 Build1.txt 和 CBuild1.txt。`UnrealEditor.exe <工程> /Game/Maps/Tests/L_I02_WoodDoor -d3d12 -RenderOffscreen -nosound -I02HandReview -ExecutePythonScript=<绝对路径>/Tests/Interaction/CheckDoor.py`。重启后每树 8 项通过，核实玩家使用 FP10、取消、正常握持、松手与重置。日常 Play02.log、PIE_20261228_183212/Result.json，main 工程 MainPlay01.log、PIE_20261228_183555/Result.json。两树均保留 PIE 开始前已有的 13 条启动条件错误。
+- I02-H03 · T2。Blender 后台 `--python CheckContact.py -- <Result.json> <新报告> FP10_Game.blend`。Replay02.json 和 MainReplay01.json 分别回放 415、408 个可见手部姿态，未测到手与门体相交。完整握持各 94 次采样，五指最近顶点间隙合计范围 0.8548–2.5376 mm。
+
+**历史测试复用**　沿用 I02-02 门体结构、I02-03 未变的距离与遮挡规则、I02-04 音效记录。相关输入按各自 Before.json 核对。
+
+**本轮未执行**　正式场景、其他手势、混音复测、打包、T4。
+
+**待人工验收**　运行 PlayWoodDoor.cmd，查看握把、转腕和松手时的手型及皮肤、袖口质感。

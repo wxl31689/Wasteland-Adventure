@@ -1,6 +1,6 @@
-"""Blender --background --factory-startup --python-exit-code 17 --python CheckContact.py -- Result.json NEW.json
+"""Blender --background --factory-startup --python-exit-code 17 --python CheckContact.py -- Result.json NEW.json [FP10_Game.blend]
 
-Replay I02's visible hand samples on the exported FP09 morphs and I02 game meshes.
+Replay I02's visible hand samples on the exported FP09 or FP10 morphs and I02 game meshes.
 Positions are UE world cm, rotations are pitch, yaw, roll in degrees. All input
 scales must be one. This tests sampled source triangles, not skinned GPU output.
 """
@@ -17,6 +17,7 @@ from mathutils.bvhtree import BVHTree
 HERE = Path(__file__).resolve()
 DOOR = HERE.parents[1] / "I02_Game.blend"
 HAND = HERE.parents[3] / "Prologue/Hands09/FP09_Right.blend"
+HAND_NAME = "SK_FP09_Mercer"
 KEYS = ("Relax", "Hook", "Phone")
 PARTS = ("leaf", "lever", "bolt")
 HINGE = np.array([9.6, -54.65, 0.])
@@ -49,7 +50,7 @@ def models():
     for name, ob in zip(names, loaded.objects):
         points[name], tris[name] = verts(ob.data.vertices), faces(ob.data)
     with bpy.data.libraries.load(str(HAND), link=False) as (_, loaded):
-        loaded.objects = ["SK_FP09_Mercer"]
+        loaded.objects = [HAND_NAME]
     hand = loaded.objects[0].data
     tris["hand"] = faces(hand)
     keys = hand.shape_keys.key_blocks
@@ -190,10 +191,19 @@ def replay(run):
 
 
 if __name__ == "__main__":
-    src, out = map(Path, sys.argv[sys.argv.index("--") + 1:])
+    src, out, *custom = map(Path, sys.argv[sys.argv.index("--") + 1:])
+    if custom:
+        HAND, = custom
+        HAND_NAME = "SK_FP10_Mercer"
+    run = json.loads(src.read_bytes())
+    if not custom and run.get("hand_asset", "").endswith(".SK_FP10_Mercer"):
+        HAND = HERE.parents[2] / "I02Hand/FP10_Game.blend"
+        HAND_NAME = "SK_FP10_Mercer"
+    if "hand_asset" in run:
+        assert run["hand_asset"].split(".")[-1] == HAND_NAME
     if out.exists():
         raise FileExistsError(out)
-    result = replay(json.loads(src.read_bytes()))
+    result = replay(run)
     result["sha256"] = {p.name: hashlib.sha256(p.read_bytes()).hexdigest()
                         for p in (HAND, DOOR, src, HERE)}
     with out.open("x", encoding="utf8") as f:

@@ -1,5 +1,6 @@
 """UE 5.9 D3D12 PIE. Only simulated player inputs trigger the I02 interaction.
-Run with sound enabled. Result.json retains the visible hand poses for CheckContact.py.
+Run with sound enabled for the full test. -I02HandReview selects just the FP10
+visual and input checks. Result.json retains the visible poses for CheckContact.py.
 """
 import hashlib
 import json
@@ -11,7 +12,8 @@ from pathlib import Path
 import unreal as u
 
 ROOT = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
-OUT = ROOT / "Saved/Verification/I02" / time.strftime("PIE_%Y%m%d_%H%M%S")
+HAND_REVIEW = "-I02HandReview" in u.SystemLibrary.get_command_line().split()
+OUT = ROOT / "Saved/Verification" / ("I02Hand" if HAND_REVIEW else "I02") / time.strftime("PIE_%Y%m%d_%H%M%S")
 OUT.mkdir(parents=True)
 LEVEL = "/Game/Maps/Tests/L_I02_WoodDoor"
 DISK = ROOT / "Content/Maps/Tests/L_I02_WoodDoor.umap"
@@ -143,7 +145,7 @@ def place(loc):
 def shot(name):
     path = OUT / (name + ".png")
     before = sample()
-    cmd("Shot ShowUI -nosuffix filename=" + path.as_posix())
+    cmd(("Shot" if HAND_REVIEW else "Shot ShowUI") + " -nosuffix filename=" + path.as_posix())
     deadline = time.monotonic() + 30
     while time.monotonic() < deadline:
         yield
@@ -186,6 +188,7 @@ def connect(previous_time=None):
     components = {c.get_class().get_name(): c for c in pawn.get_components_by_class(u.ActorComponent)}
     sensor = components["WAInteractionComponent"]
     hand = components["WAInteractionHand"]
+    record["hand_asset"] = hand.get_skeletal_mesh_asset().get_path_name()
     camera = G.get_player_camera_manager(world, 0)
     door = tagged("I02_Door")
     origin = door.get_actor_location()
@@ -417,6 +420,63 @@ def play():
     record["complete"] = True
 
 
+def hand_review():
+    global take
+    assert not editor.get_game_world()
+    assert editor.get_editor_world().get_path_name().split(".")[0] == LEVEL
+    record["map"] = digest(DISK)
+    u.SystemLibrary.execute_console_command(editor.get_editor_world(), "Editor.AsyncAssetCompilationFinishAll")
+    levels.editor_request_begin_play()
+    yield from connect()
+    check("hand stowed", status="ready", phase="idle", commits=0, locked=False, visible=False)
+    package = "/Game/BenRenZaiChang/CedarHollow/Interaction/I02Hand/"
+    asset = hand.get_skeletal_mesh_asset()
+    record["material"] = hand.get_material(0).get_path_name()
+    record["morphs"] = sorted(map(str, asset.get_all_morph_target_names()))
+    assert record["hand_asset"] == package + "SK_FP10_Mercer.SK_FP10_Mercer"
+    assert record["material"] == package + "M_FP10_Mercer.M_FP10_Mercer"
+    assert record["morphs"] == ["Hook", "Phone", "Relax"]
+    yield from wait(.55)
+    take = "cancel"
+    yield from press("E", after=.04)
+    yield from until(lambda: phase() == "reach" and clock() > .83)
+    check("turn before cancel", locked=True, commits=0, visible=True)
+    yield from press("Q", after=.04)
+    yield from until(lambda: phase() == "idle")
+    yield from wait(.32)
+    take = None
+    check("stowed after cancel", phase="idle", commits=0, locked=False, visible=False)
+
+    take = "normal"
+    yield from press("E", after=.05)
+    yield from until(lambda: clock() >= .92)
+    check("full grip", locked=True, visible=True)
+    assert hand.get_morph_target("Phone") > .999
+    yield from until(lambda: phase() == "open")
+    take = None
+    check("released", phase="open", commits=1, locked=False, visible=False)
+    yield from restart()
+    cmd("slomo .27")
+    yield from wait(.18)
+    take = "detail"
+    yield from press("E", .06, .02)
+    for sec, name in [(.36, "Reach"), (.605, "Hook"), (.845, "Grip"), (1.105, "Turn"),
+                      (1.35, "Push"), (1.665, "Release"), (1.79, "Withdraw")]:
+        yield from until(lambda: clock() >= sec)
+        assert hand.is_visible()
+        yield from shot(name)
+    yield from until(lambda: phase() == "open")
+    take = None
+    cmd("slomo 1")
+    yield from wait(.30)
+    check("stowed after visual pass", phase="open", commits=1, locked=False, visible=False)
+    assert digest(DISK) == record["map"]
+    levels.editor_request_end_play()
+    while editor.get_game_world():
+        yield
+    record["complete"] = True
+
+
 def tick(_):
     try:
         if time.monotonic() - start > 260:
@@ -437,6 +497,6 @@ def tick(_):
 
 
 u.log("I02 output " + str(OUT))
-flow = play()
+flow = hand_review() if HAND_REVIEW else play()
 u.EditorPythonScripting.set_keep_python_script_alive(True)
 handle = u.register_slate_post_tick_callback(tick)

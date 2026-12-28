@@ -55,7 +55,7 @@ AWAWoodDoorLabMode::AWAWoodDoorLabMode()
     PrimaryActorTick.bCanEverTick = true;
     PrimaryActorTick.bStartWithTickEnabled = true;
     static ConstructorHelpers::FObjectFinder<USkeletalMesh> Mesh(
-        TEXT("/Game/BenRenZaiChang/CedarHollow/Prologue/Hands09/SK_FP09_Mercer.SK_FP09_Mercer"));
+        TEXT("/Game/BenRenZaiChang/CedarHollow/Interaction/I02Hand/SK_FP10_Mercer.SK_FP10_Mercer"));
     HandAsset = Mesh.Object;
 }
 

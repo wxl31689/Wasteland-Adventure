@@ -185,3 +185,20 @@
 **本轮未执行**　T4、打包、音频、第三人称、手柄、第一章接入和 I02。未重新制作资产。
 
 **待人工验收**　前台瞄准、提示、距离、防连按和现有近景动作的手感。
+
+## I02 · 第一人称木门 · 2026-12-28（UTC+8）
+
+[I02 实测报告、复现命令和试玩图](I02_WoodDoor.md)。日常工程 HEAD `f81bae236c517919ffe9419e743b48dd5c5990d5`，main 交付前 HEAD `2745398d0c5bd60b24fa041aa3e56636117785c6`。Windows x64、UE 5.9.0 Preview 2 CL 61469031、D3D12 SM6、GTX 1650、Blender 4.5.3 LTS。以下日志相对各自的 `Saved/Verification/I02/`，汇总与回放放在日常工程。
+
+**本轮实际执行**
+
+- I02-01 · T0/T1。用 `git rev-parse HEAD`、`git status --short --branch -uall`、`PlayWoodDoor.cmd --check` 和 `python -B -X utf8 Saved/Verification/I02/Collect.py` 核验范围、入口、脚本、文档链接及哈希。修正主线清单定位后通过。见 Audit2.txt、Before.json（SHA-256 `b55fd07a4da290b712f184abcc07b342ba0ba767a362a2ac5e74ba363cdf986c`）与 Delivery.json（44 个文件，SHA-256 `cc1008988e5e345c34940c470150205de2d97c007a57dfd28c294f61e54f78fe`）。两树原有的 294/296 个受检文件在追加本条前均匹配。
+- I02-02 · T1/T2。Blender 后台 `--factory-startup -t 6 --python-exit-code 17 --python MakeDoor.py -- <新目录>`，重开源文件并用 Cycles 审图，见 Door5.txt。关闭 UE 后两份工程分别运行 `Tests/BuildEditor.ps1` 编译链接通过，见 Build1.txt、Build2.txt、CBuild1.txt。用 `-ExecutePythonScript=<工程>/Tests/Interaction/CreateDoor.py` 导入并回读独立图。修正单位换算和贴图异步读取，补齐走廊碰撞。见 Import01–04.log、Import.json。地图 SHA-256 为 `fee055332e9692af9b0c109a45875fddafd6884b9c7c167085fc9fbb2b0586d0`。
+- I02-03 · T3。用 `UnrealEditor.exe <工程> /Game/Maps/Tests/L_I02_WoodDoor -d3d12 -RenderOffscreen -ResX=1600 -ResY=1000 -NoLiveCoding -ExecCmds="au.DisableAppVolume 1" -ExecutePythonScript=<工程目录>/Tests/Interaction/CheckDoor.py` 验证输入、取消、锁舌、通过和重置。两树各 20 项通过。日常工程见 Play02.log、PIE_20261228_091422/Result.json，主线见 MainPlay01.log、PIE_20261228_092015/Result.json。保留既有 13 条 PIE 之前的启动条件错误及测试走廊的切线警告。
+- I02-04 · T2。Blender `--python CheckContact.py -- <Result.json> <新报告>`。首次 Replay1.json 检出收手干涉，修正后 Replay2.json、MainReplay01.json 各测 398 个手部姿态、144 个后续门扇姿态和 128 个离线点，无检出相交。`python -B Tests/Interaction/CheckDoorMix.py <Result.json> <对应UE日志> <新报告>` 校验实时混音，见 Audio02.json、MainAudio01.json。六个事件均单次触发，短音局部峰值与事件偏差最大 21.05 ms。首轮离线时钟异常的录音未计入。
+
+**历史测试复用**　用户已确认 I01。复用 I01-03 检测组件和 FP09-01 手模及骨架核验，源文件及资产哈希见 Before.json。新动作与声音以本轮实测为准。
+
+**本轮未执行**　T4、打包版、正式关卡、第三人称开门、手柄和物理播放设备延迟。
+
+**待人工验收**　用 PlayWoodDoor.cmd 试玩，对位、转腕、松手、门声和通行感受待确认。

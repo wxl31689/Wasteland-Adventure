@@ -9,6 +9,7 @@ class UTextRenderComponent;
 class UStaticMeshComponent;
 class UInstancedStaticMeshComponent;
 class UWAInteractionHand;
+class USkeletalMesh;
 
 // These two interiors share first-person controls. The existing hospital keeps its own mode.
 UCLASS()
@@ -74,8 +75,17 @@ private:
     TWeakObjectPtr<UStaticMeshComponent> DeskPen;
     TWeakObjectPtr<ACameraActor> PhoneView;
 
-    enum class EAction : uint8 { None, Cup, Slip, Answer, Write };
+    UPROPERTY(Transient) TObjectPtr<USkeletalMesh> HomeHand;
+    UPROPERTY(Transient) TObjectPtr<USkeletalMesh> PaperHand;
+    UPROPERTY(Transient) TObjectPtr<UStaticMeshComponent> HomeFrame;
+    UPROPERTY(Transient) TObjectPtr<UStaticMeshComponent> HomeLeaf;
+    UPROPERTY(Transient) TObjectPtr<UStaticMeshComponent> HomeKnob;
+    TWeakObjectPtr<ACameraActor> DoorView;
+    bool bHomeAnswered = false;
+
+    enum class EAction : uint8 { None, Cup, Slip, Answer, Write, Unlock };
     EAction Action = EAction::None;
+    UPROPERTY(VisibleInstanceOnly, Category="Prologue")
     float ActionTime = 0.f;
     bool bContact = false;
 
@@ -85,6 +95,13 @@ private:
     void AnimateWriting();
     void AnimatePhone();
     void PrepareDesk();
+    void PreparePhone();
+    void PrepareHome();
+    bool CanAnswerAtHome() const;
+    void MoveCup();
+    void ReadSlip();
+    void OpenHomeDoor();
+    void LeaveRoom();
     FVector SignaturePoint() const;
 
     TWeakObjectPtr<AActor> Cup, Slip, Ledger, Phone, Door, Table;

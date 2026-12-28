@@ -155,6 +155,7 @@ void AWAProloguePlayer::BeginPlay()
             SlipRest = Slip->GetActorLocation();
             SlipFacing = Slip->GetActorQuat();
         }
+        PrepareHome();
     }
     else
     {
@@ -243,6 +244,11 @@ void AWAProloguePlayer::Use()
     if (bHeld) return;
     bHeld = true;
     if (IsInteractionBusy()) return;
+    if (CanAnswerAtHome())
+    {
+        BeginAction(EAction::Answer);
+        return;
+    }
     if (!bInspecting && !At(TargetActor(), ReadyToLeave() ? 158. : 190.)) return;
     UseFocusedTarget();
 }
@@ -259,11 +265,8 @@ void AWAProloguePlayer::UseFocusedTarget()
     }
     if (ReadyToLeave())
     {
-        bTravelling = true;
-        LockTime = .55f;
-        GetCharacterMovement()->StopMovementImmediately();
-        if (auto* PC = Cast<APlayerController>(Controller))
-            if (PC->PlayerCameraManager) PC->PlayerCameraManager->StartCameraFade(0, 1, .48f, FLinearColor::Black, false, true);
+        if (bHome && DoorView.IsValid() && Door.IsValid()) BeginAction(EAction::Unlock);
+        else LeaveRoom();
     }
     else if (Step == EWAPrologueStep::Call)
     {
@@ -279,6 +282,15 @@ void AWAProloguePlayer::UseFocusedTarget()
             Slip->SetActorLocation(SlipRest + FVector(17, -15, .12));
         }
     }
+}
+
+void AWAProloguePlayer::LeaveRoom()
+{
+    bTravelling = true;
+    LockTime = .55f;
+    GetCharacterMovement()->StopMovementImmediately();
+    if (auto* PC = Cast<APlayerController>(Controller))
+        if (PC->PlayerCameraManager) PC->PlayerCameraManager->StartCameraFade(0, 1, .48f, FLinearColor::Black, false, true);
 }
 
 void AWAProloguePlayer::AnimateProps()
@@ -306,6 +318,11 @@ void AWAProloguePlayer::PrepareDesk()
             break;
         }
     }
+    PreparePhone();
+}
+
+void AWAProloguePlayer::PreparePhone()
+{
     if (!Phone.IsValid()) return;
     UStaticMeshComponent* Original = Phone->FindComponentByClass<UStaticMeshComponent>();
     if (!Original) return;
@@ -317,13 +334,22 @@ void AWAProloguePlayer::PrepareDesk()
     if (UMaterialInstanceDynamic* Rubber = PhoneCord->CreateDynamicMaterialInstance(0))
         Rubber->SetVectorParameterValue(TEXT("Color"), FLinearColor(.009f, .007f, .006f));
     const FTransform Frame = Phone->GetActorTransform();
-    const FVector Eye = Frame.TransformPosition(FVector(25, -46, 49));
-    const FVector Target = Frame.TransformPosition(FVector(0, 1, 14));
+    const FVector Eye = Frame.TransformPosition(bHome ? FVector(26,-50,52) : FVector(25,-46,49));
+    const FVector Target = Frame.TransformPosition(FVector(0,1,bHome ? 19.75 : 14));
     PhoneView = GetWorld()->SpawnActor<ACameraActor>(Eye, (Target-Eye).Rotation());
     if (PhoneView.IsValid())
     {
         PhoneView->GetCameraComponent()->SetConstraintAspectRatio(false);
         PhoneView->GetCameraComponent()->SetFieldOfView(61.f);
+        if (bHome)
+        {
+            // Render the two pieces even at rest to avoid a jump on pickup.
+            // Leave collision on the original phone, which remains our input target.
+            Phone->SetActorHiddenInGame(true);
+            Cradle->SetVisibility(true);
+            Receiver->SetVisibility(true);
+            AnimatePhone();
+        }
     }
 }
 
@@ -335,6 +361,15 @@ FVector AWAProloguePlayer::SignaturePoint() const
 
 void AWAProloguePlayer::BeginAction(EAction Next)
 {
+    if (bHome)
+    {
+        RightHand->SetSkeletalMesh(Next == EAction::Slip ? PaperHand.Get() : HomeHand.Get());
+        if (Next == EAction::Unlock)
+        {
+            GetCharacterMovement()->StopMovementImmediately();
+            CastChecked<APlayerController>(Controller)->SetViewTargetWithBlend(DoorView.Get(), .43f, VTBlend_Cubic);
+        }
+    }
     if (Next == EAction::Answer)
     {
         if (!Phone.IsValid() || !PhoneView.IsValid()) return;
@@ -361,11 +396,18 @@ void AWAProloguePlayer::FinishAction()
 {
     if (Action == EAction::Answer)
     {
-        if (Phone.IsValid()) Phone->SetActorHiddenInGame(false);
-        Cradle->SetVisibility(false);
-        Receiver->SetVisibility(false);
-        PhoneCord->SetVisibility(false);
-        PhoneCord->ClearInstances();
+        if (bHome)
+        {
+            bHomeAnswered |= bContact;
+        }
+        else
+        {
+            if (Phone.IsValid()) Phone->SetActorHiddenInGame(false);
+            Cradle->SetVisibility(false);
+            Receiver->SetVisibility(false);
+            PhoneCord->SetVisibility(false);
+            PhoneCord->ClearInstances();
+        }
         if (auto* PC = Cast<APlayerController>(Controller))
             PC->SetViewTargetWithBlend(this, .29f, VTBlend_Cubic);
         LockTime = .3f;
@@ -383,26 +425,35 @@ void AWAProloguePlayer::FinishAction()
 void AWAProloguePlayer::AnimatePhone()
 {
     if (!Phone.IsValid()) { FinishAction(); return; }
-    const float T = ActionTime;
+    // Wait for the residential phone close-up, and hold the receiver at
+    // the ear before reversing the reach. Keep the station cue timings.
+    const float T = bHome ? FMath::Clamp((ActionTime-.20f)*.86f
+        - .58f*FMath::SmoothStep(1.52f, 2.72f, ActionTime), 0.f, 2.82f) : ActionTime;
     // Clear the two posts vertically before drawing the receiver towards the ear.
     const float Lift = Prologue::Envelope(T, .692f, 1.17f, 1.76f, 2.197f);
     const float Pull = Prologue::Envelope(T, .79f, 1.27f, 1.64f, 2.08f);
     const float Bank = Prologue::Envelope(T, .822f, 1.32f, 1.60f, 2.065f);
     const FTransform Base = Phone->GetActorTransform();
     const FVector Handle(0, 5.37, 13.15);
-    const FVector Contact = Base.TransformPosition(Handle + FVector(4.5*Pull, -37*Pull, 30.5*Lift));
-    const FQuat Turn = Base.GetRotation() * FRotator(27*Bank, -11*Pull, 6.5*Bank).Quaternion();
+    // In the combined home prop the earpieces intersect the plinth by 4.198 cm.
+    // Keep the ear pose fixed while lifting from the measured support surface.
+    const float SeatHeight = bHome ? 4.23f : 0.f;
+    const FVector Contact = Base.TransformPosition(Handle + FVector(4.5*Pull, -37*Pull,
+        FMath::Lerp(SeatHeight,30.5f,Lift)));
+    const float Settle = bHome ? Prologue::Envelope(T,1.13f,1.46f,1.49f,1.83f) : 0.f;
+    const FQuat Turn = Base.GetRotation() * FRotator(27*Bank + 2.3*Settle, -11*Pull - 3*Settle,
+        6.5*Bank + (bHome ? 13*Bank - 3*Settle : 0)).Quaternion();
     Receiver->SetWorldLocationAndRotation(Contact - Turn.RotateVector(Handle), Turn);
 
     // Continue the baked coil from its cut end to the moving earpiece.
     const FVector Jack(11, 6, 10.2);
     const FVector Start = Base.TransformPosition(Jack);
     const FVector End = Receiver->GetComponentTransform().TransformPosition(Jack);
-    PhoneCord->SetVisibility(Lift > .01f);
-    if (Lift > .01f)
+    PhoneCord->SetVisibility(bHome || Lift > .01f);
+    if (bHome || Lift > .01f)
     {
         constexpr int32 Links = 12;
-        const FVector Bow = Base.TransformVectorNoScale(FVector(7.5, 0, -4.8)) * Lift;
+        const FVector Bow = Base.TransformVectorNoScale(FVector(7.5, 0, -4.8)) * (bHome ? .22f+.78f*Lift : Lift);
         FVector A = Start;
         for (int32 Index = 0; Index < Links; ++Index)
         {
@@ -417,23 +468,32 @@ void AWAProloguePlayer::AnimatePhone()
     }
     if (T >= .155f)
     {
-        const float Back = 1-Prologue::Envelope(T, .155f, .535f, 2.39f, 2.81f);
+        const float Back = 1-Prologue::Envelope(T, .155f, .535f, bHome ? 2.46f : 2.39f, 2.81f);
         const float Rise = 1-Prologue::Envelope(T, .34f, .615f, 2.29f, 2.57f);
         const float Hook = Prologue::Envelope(T, .25f, .508f, 2.445f, 2.75f);
         const float Grip = Prologue::Envelope(T, .521f, .685f, 2.223f, 2.403f);
-        const FQuat Wrist = Turn * FRotator(-6+7*Back, 90-15*Back, 24*Back+6*Rise).Quaternion();
+        const float Palm = bHome ? 69*(1-FMath::SmoothStep(.22f,.46f,T))
+            + 97*FMath::SmoothStep(2.43f,2.65f,T) : 0;
+        const FQuat Wrist = Turn * FRotator(-6+7*Back, 90-15*Back, 24*Back+6*Rise+Palm).Quaternion();
         const FVector Arc(-36*Back, -28*Back, 8.6*Rise+3*FMath::Sin(PI*Back));
         const FVector Centre = Contact + Base.TransformVectorNoScale(Arc);
         RightHand->SetWorldLocationAndRotation(Centre - Wrist.RotateVector(FVector(9.54,0,-3.53)), Wrist);
         RightHand->SetMorphTarget(TEXT("Relax"), 1-Hook);
-        RightHand->SetMorphTarget(TEXT("Hook"), Hook-Grip);
-        RightHand->SetMorphTarget(TEXT("Phone"), Grip);
+        const float First = bHome ? FMath::SmoothStep(.0f,.69f,Grip) : Grip;
+        const float Last = bHome ? FMath::SmoothStep(.31f,1.f,Grip) : Grip;
+        RightHand->SetMorphTarget(TEXT("Hook"), Hook-First);
+        if (bHome)
+        {
+            RightHand->SetMorphTarget(TEXT("Catch"), T < 1.5f ? First-Last : 0);
+            RightHand->SetMorphTarget(TEXT("Loosen"), T < 1.5f ? 0 : First-Last);
+        }
+        RightHand->SetMorphTarget(TEXT("Phone"), Last);
         RightHand->SetVisibility(true);
     }
     if (T >= .692f && !bContact)
     {
         bContact = true;
-        SetStep(EWAPrologueStep::Report);
+        if (!bHome) SetStep(EWAPrologueStep::Report);
     }
     if (T >= 2.81f) FinishAction();
 }
@@ -482,77 +542,11 @@ void AWAProloguePlayer::TickAction(float Dt)
     ActionTime += Dt;
     if (Action == EAction::Answer) { AnimatePhone(); return; }
     if (Action == EAction::Write) { AnimateWriting(); return; }
+    if (Action == EAction::Unlock) { OpenHomeDoor(); return; }
     if (Action == EAction::None) return;
     if (!Cup.IsValid() || !Slip.IsValid()) { FinishAction(); return; }
-
-    const float T = ActionTime;
-    if (Action == EAction::Cup)
-    {
-        const float Lift = Prologue::Envelope(T, .46f, .69f, .95f, 1.14f);
-        const float Sweep = FMath::SmoothStep(.55f, 1.07f, T);
-        // The elbow leads. Open around the outside of the porcelain, then oppose the thumb.
-        const float Side = 1.f-FMath::SmoothStep(.16f, .39f, T)+FMath::SmoothStep(1.21f, 1.50f, T);
-        const float Back = 1.f-FMath::SmoothStep(0.f, .305f, T)+FMath::SmoothStep(1.32f, 1.69f, T);
-        const float Open = Prologue::Envelope(T, .04f, .22f, 1.37f, 1.64f);
-        const float Around = Prologue::Envelope(T, .19f, .35f, 1.265f, 1.48f);
-        const float Grip = Prologue::Envelope(T, .345f, .46f, 1.15f, 1.30f);
-        if (!bContact && T >= .46f)
-        {
-            bContact = true;
-            SetStep(EWAPrologueStep::Eighth);
-        }
-        const FVector AtCup = CupRest + FVector(0, -17*Sweep, 2.2*Lift);
-        const FQuat Turn = FRotator(-1.2*Lift, 6*Lift-3*FMath::Sin(PI*Sweep), 0).Quaternion();
-        Cup->SetActorLocationAndRotation(AtCup, Turn*CupFacing);
-        const FQuat Wrist = Turn*FRotator(-5.8+3*Back, -22-18*Back+6*Side, 90-42*Back-7*Side).Quaternion();
-        const FVector Offset(3*Side-37*Back, 14*Side+48*Back, 4.6*Side+4.8*FMath::Sin(PI*Back)+2*Back);
-        // Anchor the side grip in cup space until the base has settled back on the table.
-        const FVector Origin = AtCup + Turn.RotateVector(FVector(0,0,5.65)) + Offset;
-        RightHand->SetWorldLocationAndRotation(Origin - Wrist.RotateVector(FVector(8.25,0,-6.2)), Wrist);
-        RightHand->SetMorphTarget(TEXT("Relax"), 1-Open);
-        RightHand->SetMorphTarget(TEXT("Fan"), Open-Around);
-        RightHand->SetMorphTarget(TEXT("Cage"), Around-Grip);
-        RightHand->SetMorphTarget(TEXT("Cup"), Grip);
-        RightHand->SetVisibility(true);
-        if (T >= 1.69f) FinishAction();
-        return;
-    }
-
-    // Press the near corner, slide it closer, then tip on the opposite edge before sliding
-    // the thumb underneath. Keep the slip and the grip together until both leave the frame.
-    const float Slide = FMath::SmoothStep(.36f, .59f, T);
-    const float Edge = FMath::SmoothStep(.47f, .685f, T);
-    const float Take = FMath::SmoothStep(.86f, 1.44f, T);
-    const float Reach = 1-FMath::SmoothStep(.025f, .355f, T);
-    const float Press = FMath::SmoothStep(.09f, .353f, T);
-    const float Tuck = FMath::SmoothStep(.49f, .715f, T);
-    const float Pinch = FMath::SmoothStep(.71f, .856f, T);
-    const FVector Hinge(8,0,0);
-    const FQuat Pry = FRotator(-13*Edge, 0, 0).Quaternion();
-    const FQuat Page = SlipFacing*FRotator(-13*Edge-24*Take, 18*Take, -19*Take).Quaternion();
-    const FVector Pull(-4.1*Slide-34*Take, 1.1*Slide+10*Take, 5.6*Take+3.6*FMath::Sin(PI*Take));
-    const FVector AtSlip = SlipRest + Pull + SlipFacing.RotateVector(Hinge-Pry.RotateVector(Hinge));
-    Slip->SetActorLocationAndRotation(AtSlip, Page);
-    const FQuat Wrist = Page*FRotator(-9-8*Reach, 50+12*Reach, 15*Reach).Quaternion();
-    const FVector Hover(-26*Reach, 34*Reach, 3.3*Reach+4.7*FMath::Sin(PI*Reach));
-    const FVector Corner = AtSlip + Page.RotateVector(FVector(-5.1,-.75,.17));
-    RightHand->SetWorldLocationAndRotation(Corner + Hover - Wrist.RotateVector(FVector(14.72,-3.32,-5.44)), Wrist);
-    RightHand->SetMorphTarget(TEXT("Relax"), 1-Press);
-    RightHand->SetMorphTarget(TEXT("Slide"), Press-Tuck);
-    RightHand->SetMorphTarget(TEXT("Tuck"), Tuck-Pinch);
-    RightHand->SetMorphTarget(TEXT("Paper"), Pinch);
-    RightHand->SetVisibility(true);
-    if (!bContact && T >= .86f)
-    {
-        bContact = true;
-        bHasSlip = true;
-        SetStep(EWAPrologueStep::Packed);
-    }
-    if (T >= 1.44f)
-    {
-        Slip->SetActorHiddenInGame(true);
-        FinishAction();
-    }
+    if (Action == EAction::Cup) MoveCup();
+    else ReadSlip();
 }
 
 void AWAProloguePlayer::Tick(float Dt)
@@ -575,7 +569,7 @@ void AWAProloguePlayer::Tick(float Dt)
         return;
     }
     if (Action != EAction::None) TickAction(Dt);
-    if (!bInspecting && Action != EAction::Answer)
+    if (!bInspecting && Action == EAction::None && !bTravelling)
     {
         float DX, DY;
         PC->GetInputMouseDelta(DX, DY);
@@ -667,7 +661,15 @@ void AWAProloguePlayer::UpdateUI()
         Cue = bNear ? TEXT("E　查看出勤簿") : TEXT("走近前臺的出勤簿");
     }
     if (!bInspecting && !bExit && At(Door.Get(), 158.)) Cue = bHome ? TEXT("先回餐桌，女兒在等你。") : TEXT("先在櫃檯辦完出勤。");
-    if (LockTime > 0.f || Action != EAction::None) Cue.Reset();
+    if (CanAnswerAtHome()) Cue = TEXT("E　接聽餐邊櫃上的電話");
+    else if (bHome && Step == EWAPrologueStep::Packed && !bInspecting && !bNear && !bHomeAnswered)
+        Cue = TEXT("左側餐邊櫃有電話可接聽　　或回正門出發");
+    if (bHome && Action == EAction::Answer)
+        Line = bContact ? TEXT("「早安，這裡是默瑟家。」") : TEXT("");
+    if (Action == EAction::Slip && !bContact)
+        Line = ActionTime < 2.63f ? TEXT("明早九點　　領取蛋糕") :
+            (ActionTime < 4.29f ? TEXT("莎拉的筆跡　「明天。」") : TEXT(""));
+    if (LockTime > 0.f || Action != EAction::None || bTravelling) Cue.Reset();
     ShowMessages(Line, Cue);
 }
 
@@ -688,7 +690,9 @@ void AWAProloguePlayer::ShowMessages(const FString& Line, const FString& Cue)
 void AWAProloguePlayer::EndPlay(const EEndPlayReason::Type Reason)
 {
     if (Action != EAction::None) FinishAction();
+    if (bHome && Phone.IsValid()) Phone->SetActorHiddenInGame(false);
     if (PhoneView.IsValid()) PhoneView->Destroy();
+    if (DoorView.IsValid()) DoorView->Destroy();
     if (Viewport.IsValid() && Overlay) Viewport->RemoveViewportWidgetContent(Overlay.ToSharedRef());
     Overlay.Reset();
     Super::EndPlay(Reason);

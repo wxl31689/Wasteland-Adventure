@@ -115,7 +115,12 @@ def connect(room):
     assert row['settings']['r.ShadowQuality']>0 and row['offset']==0.
     cmds=[a for a in G.get_all_actors_of_class(game,u.StaticMeshActor) if a.get_actor_label().startswith('PR02_')]
     assert len(cmds)==(60 if room=='Home' else 77)
+    slip=act('Slip') if room=='Home' else None
     for a in cmds:
+        if a==slip:
+            assert a.static_mesh_component.static_mesh.get_name()=='SM_I03_Receipt'
+            assert a.static_mesh_component.get_material(0).get_name()=='MI_I03_Receipt'
+            continue
         assert '/Finish03/M_PR03_' in a.static_mesh_component.get_material(0).get_path_name(),a
     disk=root/'Content/Maps/Prologue/Rooms02'/(wanted+'.umap')
     row.update(meshes=len(cmds),sha256=digest(disk))
@@ -351,7 +356,7 @@ def hand_play(tray_only):
     if '-phoneonly' in u.SystemLibrary.get_command_line().lower().split():
         yield from connect('Station')
         state('station direct','call')
-        yield from walk(-6750,0.)
+        yield from walk(-6734,0.)
         yield from face(-16.,-23.)
         yield from test_grip('Phone',False)
         state('receiver down','report')
@@ -392,7 +397,7 @@ def hand_play(tray_only):
         yield from walk(-7322,180.)
         yield from end_scene('Station')
         state('new level','call',False,True)
-        yield from walk(-6750,0.)
+        yield from walk(-6734,0.)
         yield from face(-16.,-23.)
         yield from test_grip('Phone',True)
         state('answer','report',False,True)
@@ -464,6 +469,16 @@ def tray_play():
     data['tray_stage']=6
     log('Tray complete')
 
+def use_table_prop():
+    # Wait for the hand to leave the table before sending the next E.
+    yield from press(after=.04)
+    h=hand()
+    assert h and h.is_visible()
+    until=G.get_time_seconds(game)+7
+    while h.is_visible():
+        assert G.get_time_seconds(game)<until,'table gesture stalled'
+        yield
+
 def play():
     if hands:
         yield from hand_play('-trayonly' in u.SystemLibrary.get_command_line().lower().split())
@@ -510,12 +525,12 @@ def play():
     yield from press('Q')
     state('cancel','breakfast')
     yield from press(after=1.2)
-    yield from press(after=1.8)
+    yield from use_table_prop()
     state('cup moved','eighth',True)
     assert abs(vec(act('Cup').get_actor_location())[1]-cup[1]+17)<.05
     yield from shot('Home_Eighth')
     yield from shot('Home_Reading',ui=True)
-    yield from press(after=1.55)
+    yield from use_table_prop()
     state('promise','packed',True,True)
     assert act('Slip').get_editor_property('hidden')
     yield from press()
@@ -527,7 +542,7 @@ def play():
     yield from photo_set('Station')
     yield from press()
     state('far phone blocked','call',False,True)
-    yield from walk(-6750,0.)
+    yield from walk(-6734,0.)
     yield from face(-16.,-23.)
     yield from shot('Station_Standing')
     yield from shot('Station_Player',ui=True)

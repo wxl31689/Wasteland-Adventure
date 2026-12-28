@@ -1,0 +1,289 @@
+"""D3D12 PIE. Launch in L_PR02_MercerHome. Capture actual transforms for Hands11/Scripts/Contact.py."""
+import unreal as u
+import time,json,struct,math,hashlib,traceback
+from pathlib import Path
+root=Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
+out=root/'Saved/Verification/FP11'/time.strftime('PIE_%Y%m%d_%H%M%S')
+out.mkdir(parents=True)
+ed=u.get_editor_subsystem(u.UnrealEditorSubsystem)
+levels=u.get_editor_subsystem(u.LevelEditorSubsystem)
+G=u.GameplayStatics
+V=u.Vector
+clock=time.monotonic
+start=clock()
+data={'version':u.SystemLibrary.get_engine_version(),'checks':[],'pictures':{},'levels':{},'path':[]}
+def log(s):u.log('FP11 '+str(s))
+def save():
+    (out/'Result.json').write_text(json.dumps(data,indent=1,ensure_ascii=False),encoding='utf-8')
+def vec(o):return [round(t,6) for t in (o.x,o.y,o.z)]
+def rot(o):return [round(t,6) for t in (o.pitch,o.yaw,o.roll)]
+def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest().upper()
+def cmd(t):u.SystemLibrary.execute_console_command(game,t,pc)
+def pause(s,n=3):
+    until=clock()+s
+    while clock()<until or n>0:
+        n-=1
+        yield
+def settle(s):
+    t=G.get_time_seconds(game)
+    while G.get_time_seconds(game)-t<s:yield
+def press(k='E',duration=.115,after=.85):
+    cmd('Input.+key '+k)
+    yield from settle(duration)
+    cmd('Input.-key '+k)
+    yield from settle(after)
+def face(y,p=-10.):
+    pc.set_control_rotation(u.Rotator(yaw=y,pitch=p))
+    yield from settle(.2)
+def state(label,step,inside=False,carry=False):
+    sp=pawn.get_editor_property
+    pt=vec(pawn.get_actor_location())
+    observed=[sp('step').name.lower(),sp('inspecting'),sp('has_slip')]
+    data['checks'].append(dict(key=label,state=observed,position=pt,world=game.get_name(),t=G.get_time_seconds(game)))
+    log((label,observed,pt));save()
+    assert observed==[step,inside,carry],(label,observed,step,inside,carry)
+
+def walk(x,yaw,axis=0):
+    yield from face(yaw)
+    pos=vec(pawn.get_actor_location())
+    start_x=pos[axis]
+    sign=1 if x>start_x else -1
+    t=clock()
+    cmd('Input.+key W')
+    try:
+        while True:
+            yield
+            pos=vec(pawn.get_actor_location())
+            if (x-pos[axis])*sign<=12:break
+            assert clock()-t<14 and abs(pos[2]+5909)<20,('blocked',pos,x,start_x)
+    finally:cmd('Input.-key W')
+    yield from settle(.4)
+    pos=vec(pawn.get_actor_location())
+    log('WALK '+str(pos))
+    assert abs(pos[axis]-x)<50,(pos,x)
+    data['path'].append([game.get_name(),start_x,pos])
+
+def shot(key):
+    p=out/(key+'.png')
+    assert not p.exists()
+    mode='Shot -nosuffix'
+    a=G.get_player_camera_manager(game,0)
+    row=dict(world=game.get_name(),mode=mode,pos=vec(a.get_camera_location()),rot=rot(a.get_camera_rotation()),fov=a.get_fov_angle())
+    cmd(mode+' filename='+p.as_posix())
+    t=clock()
+    while clock()-t<36:
+        yield
+        if p.exists() and p.stat().st_size>2048:
+            try:raw=p.read_bytes()
+            except OSError:continue
+            if b'IEND' in raw[-24:]:break
+    else:raise RuntimeError('Screenshot missing '+str(p))
+    row.update(size=struct.unpack('>II',raw[16:24]),sha256=digest(p))
+    row['action']=pawn.get_editor_property('action_time')
+    data['pictures'][key]=row;save()
+    log('PNG '+key+' '+str(row['size']))
+
+
+def connect(room):
+    global game,pc,pawn
+    wanted={'Home':'L_PR02_MercerHome','Station':'L_PR02_CedarHollowPD'}[room]
+    t=clock()
+    while clock()-t<135:
+        yield
+        game=ed.get_game_world()
+        if not game or wanted not in game.get_name():continue
+        pc=G.get_player_controller(game,0)
+        pawn=G.get_player_character(game,0)
+        if pc and pawn and G.get_game_mode(game) and G.get_time_seconds(game)>.5:break
+    else:raise RuntimeError('travel incomplete '+room)
+    assert 'UEDPIE_' in game.get_path_name()
+    row=dict(world=game.get_path_name(),mode=G.get_game_mode(game).get_class().get_name(),pawn=pawn.get_class().get_name(),
+        position=vec(pawn.get_actor_location()))
+    row['settings']={key:u.SystemLibrary.get_console_variable_int_value(key) for key in
+         ['r.ShadowQuality','r.AmbientOcclusionLevels','r.ContactShadows','r.AntiAliasingMethod','r.Shadow.MaxResolution']}
+    row['offset']=u.SystemLibrary.get_console_variable_float_value('r.ExposureOffset')
+    data['levels'][room]=row;save()
+    log('IN '+str(row))
+    assert row['mode']=='WAPrologueMode' and row['pawn']=='WAProloguePlayer'
+    assert row['settings']['r.ShadowQuality']>0
+def act(tag):
+    found=G.get_all_actors_with_tag(game,u.Name('PR03_'+tag))
+    assert len(found)==1,(tag,len(found))
+    return found[0]
+
+def hand():
+    return next((m for m in pawn.get_components_by_class(u.SkeletalMeshComponent)
+                 if m.get_name() =='RightHand'),None)
+def prop(key):
+    return next(m for m in pawn.get_components_by_class(u.StaticMeshComponent) if m.get_name()==key)
+
+
+trace=None
+
+def sample():
+    if trace is None:return
+    name,obj,poses=trace
+    h=hand()
+    if not h.is_visible():return
+    weights=[round(h.get_morph_target(key),6) for key in poses]
+    assert min(weights)>-.001 and abs(sum(weights)-1)<.002,(name,weights)
+    row=[round(pawn.get_editor_property('action_time'),6),vec(h.get_world_location()),rot(h.get_world_rotation()),
+         weights,vec(obj.get_world_location()),rot(obj.get_world_rotation())]
+    if name=='Door':
+        leaf=prop('HomeLeaf')
+        row.extend([vec(leaf.get_world_location()),rot(leaf.get_world_rotation())])
+    frames=data['traces'][name]['frames']
+    if not frames or frames[-1][0]<row[0]:frames.append(row)
+
+def perform(name):
+    global trace
+    h=hand()
+    assert not h.is_visible() and h.get_collision_enabled()==u.CollisionEnabled.NO_COLLISION
+    if name=='Phone':
+        base,=[a for a in G.get_all_actors_of_class(game,u.StaticMeshActor)
+               if a.static_mesh_component.static_mesh and a.static_mesh_component.static_mesh.get_name()=='SM_CH_PR01_DeskPhone']
+        obj=prop('Receiver')
+    else:
+        base=act(name)
+        obj=prop('HomeKnob') if name=='Door' else base.static_mesh_component
+    poses,shots,duration={
+        'Cup':('Relax Fan Cage Wrap Cup Peel',[(.31,'Open'),(.52,'Wrap'),(.99,''),(1.59,'Peel'),(1.85,'Palm')],2.20),
+        'Slip':('Relax Slide Tuck Paper Cradle',[(.40,'Press'),(.77,'Tuck'),(1.77,''),(2.66,'Flip'),(3.36,'Back'),(4.94,'Pocket')],5.23),
+        'Phone':('Relax Hook Catch Phone Loosen',[(.63,'Open'),(.90,'Catch'),(1.23,''),(2.22,'Ear'),(3.58,'Set'),(3.89,'Palm')],4.15),
+        'Door':('Relax KnobReady Seat Knob Free',[(.74,'Open'),(1.12,'Seat'),(1.44,''),(1.67,'Turn'),(2.06,'Pull'),(2.49,'Palm')],2.82)
+    }[name]
+    poses=poses.split()
+    rest=vec(base.get_actor_location())
+    seat=list(rest)
+    if name=='Phone':
+        seat[2]+=4.23
+        assert base.get_editor_property('hidden') and base.get_actor_enable_collision()
+        assert obj.is_visible() and prop('Cradle').is_visible() and prop('PhoneCord').is_visible()
+        assert math.dist(seat,vec(obj.get_world_location()))<.02
+    record=dict(poses=poses,rest=rest,rotation=rot(base.get_actor_rotation()),frames=[])
+    data.setdefault('traces',{})[name]=record
+    cmd('slomo 0.34')
+    yield from settle(.035)
+    t=G.get_time_seconds(game)
+    trace=(name,obj,poses)
+    cmd('Input.+key E')
+    yield from settle(.135)
+    assert math.dist(seat,vec(obj.get_world_location()))<.02,(name,rest,vec(obj.get_world_location()))
+    asset=h.get_editor_property('skeletal_mesh_asset')
+    record['mesh']=asset.get_name()
+    assert record['mesh']==('SK_I03_PaperHand' if name=='Slip' else 'SK_FP11_Home')
+    assert set(poses)<=set(map(str,asset.get_all_morph_target_names()))
+    if name=='Cup':
+        state('before touch','breakfast',True)
+        yield from press('Q',.035,.025)
+        state('locked on reach','breakfast',True)
+    elif name=='Slip':state('before pinch','eighth',True)
+    else:state('before '+name,'packed',False,True)
+    for at,label in shots:
+        yield from settle(at-(G.get_time_seconds(game)-t))
+        assert h.is_visible(),(name,label,record['mesh'])
+        if not label:
+            closed={'Door':'Knob','Slip':'Paper'}.get(name,name)
+            assert h.get_morph_target(closed)>.97,(name,h.get_morph_target(closed))
+            if name=='Cup':assert -17<obj.get_world_location().y<0 and obj.get_world_location().z>rest[2]+1
+            if name=='Slip':assert not base.get_editor_property('hidden') and not pawn.get_editor_property('has_slip')
+            if name=='Phone':
+                assert base.get_editor_property('hidden') and prop('Cradle').is_visible()
+                assert prop('PhoneCord').is_visible() and prop('PhoneCord').get_instance_count()==12
+                assert obj.get_world_location().z>rest[2]+8
+            if name=='Door':
+                assert base.get_editor_property('hidden') and base.get_actor_enable_collision()
+                for k in ['HomeFrame','HomeKnob','HomeLeaf']:
+                    assert prop(k).is_visible() and prop(k).get_collision_enabled()==u.CollisionEnabled.NO_COLLISION
+        yield from shot(name+label)
+    yield from settle(duration+.075-(G.get_time_seconds(game)-t))
+    trace=None
+    cmd('Input.-key E')
+    cmd('slomo 1')
+    if name!='Door':yield from settle(.42)
+    assert not h.is_visible() and all(h.get_morph_target(k)<.001 for k in poses)
+    rows=record['frames']
+    record['max']=[max(v[3][i] for v in rows) for i in range(len(poses))]
+    assert len(rows)>45 and min(record['max'])>.30,(name,len(rows),record['max'])
+    if name=='Door':
+        assert abs(prop('HomeLeaf').get_world_rotation().yaw-record['rotation'][1]-14)<.03
+        assert abs(prop('HomeKnob').get_world_rotation().pitch)<.03
+    if name=='Phone':
+        assert prop('PhoneCord').is_visible() and prop('PhoneCord').get_instance_count()==12
+        assert base.get_editor_property('hidden') and obj.is_visible() and prop('Cradle').is_visible()
+        assert not any(m.get_collision_enabled()!=u.CollisionEnabled.NO_COLLISION
+                       for m in (prop('PhoneCord'),obj,prop('Cradle')))
+        assert math.dist(seat,vec(obj.get_world_location()))<.02
+    log(('stowed',name,len(rows),record['max']))
+    save()
+
+def play():
+    global game,pc,pawn
+    assert not ed.get_game_world() and ed.get_editor_world().get_name()=='L_PR02_MercerHome'
+    u.SystemLibrary.execute_console_command(ed.get_editor_world(),'Editor.AsyncAssetCompilationFinishAll')
+    levels.editor_request_begin_play()
+    yield from connect('Home')
+    cmd('t.MaxFPS 60')
+    yield from press()
+    state('far blocked','breakfast')
+    yield from walk(-6810,0.)
+    yield from face(0.,-24.)
+    yield from press(after=1.12)
+    state('at table','breakfast',True)
+    yield from press('Q')
+    state('cancel','breakfast')
+    yield from press(after=1.12)
+    yield from perform('Cup')
+    state('cup','eighth',True)
+    assert abs(act('Cup').get_actor_location().y+17)<.05
+    yield from perform('Slip')
+    state('packed','packed',True,True)
+    assert act('Slip').get_editor_property('hidden')
+    yield from press()
+    state('stood up','packed',False,True)
+    yield from walk(-269,-90.,1)
+    yield from face(-42.,-29.)
+    yield from perform('Phone')
+    state('home phone optional','packed',False,True)
+    yield from walk(0,90.,1)
+    yield from walk(-7322,180.)
+    yield from perform('Door')
+    game=pc=pawn=None
+    yield from connect('Station')
+    state('travel with slip','call',False,True)
+    yield from walk(-6734,0.)
+    yield from face(-16.,-23.)
+    distance=math.dist(vec(pawn.get_actor_location())[:2],vec(act('Phone').get_actor_location())[:2])
+    log(('station phone distance cm',distance))
+    assert distance<190.,distance
+    yield from press(duration=1.12,after=2.15)
+    state('station report heard','report',False,True)
+    assert not act('Phone').get_editor_property('hidden') and not prop('Receiver').is_visible()
+    yield from face(0.,-24.)
+    yield from press()
+    state('inspect log','report',True,True)
+    yield from press(after=1.2)
+    state('signed','signed',True,True)
+    levels.editor_request_end_play()
+    while ed.get_game_world():yield
+    data['complete']=True
+
+def tick(dt):
+    try:
+        if clock()-start>530:raise TimeoutError('PIE exceeded time limit')
+        sample()
+        next(flow)
+        return
+    except StopIteration:
+        log('PLAY_OK')
+    except Exception:
+        data['error']=traceback.format_exc()
+        u.log_error('FP11 FAILED '+data['error'])
+        if ed.get_game_world():levels.editor_request_end_play()
+    u.unregister_slate_post_tick_callback(handle)
+    save()
+    u.EditorPythonScripting.set_keep_python_script_alive(False)
+log('OUT '+str(out))
+flow=play()
+u.EditorPythonScripting.set_keep_python_script_alive(True)
+handle=u.register_slate_post_tick_callback(tick)

@@ -1,0 +1,68 @@
+{
+ "poses": [
+  "Relax",
+  "Hook",
+  "Phone",
+  "Fan",
+  "Cage",
+  "Cup",
+  "Wrap",
+  "Peel",
+  "Catch",
+  "Loosen",
+  "Knob",
+  "KnobReady",
+  "Seat",
+  "Free"
+ ],
+ "door": {
+  "SM_FP11_Frame": {
+   "lo": [
+    -68.0,
+    -9.17,
+    -1.0
+   ],
+   "hi": [
+    68.0,
+    9.00001,
+    237.5
+   ],
+   "tris": 176
+  },
+  "SM_FP11_Leaf": {
+   "lo": [
+    -50.836,
+    -5.29,
+    3.975
+   ],
+   "hi": [
+    50.836,
+    7.5,
+    225.16
+   ],
+   "tris": 628
+  },
+  "SM_FP11_Knob": {
+   "lo": [
+    -50.77,
+    -11.7,
+    100.67999
+   ],
+   "hi": [
+    -44.13,
+    -2.3,
+    107.32
+   ],
+   "tris": 120
+  }
+ },
+ "source": "b184802d243925c0242219ca866730780ba131b78ebe71e4e415ca3a5610f819",
+ "files": {
+  "HomeDoor.blend": "936bc66632f70cef7e06dfc43523f555abe87b35a650045f355f141906336c32",
+  "HomeHand.blend": "389cbee47f9aa5b7c02b69c01078a631029a76da81476c10da23f223379222f5",
+  "SK_FP11_Home.fbx": "64dc2ce78f34d53bc2b1298f1929c55f013b64747d60e83869cbe00a1d225dfe",
+  "SM_FP11_Frame.fbx": "9deb0b529997e23e2292a234418216192c6c1b82a455f69ea4177721096f6dd0",
+  "SM_FP11_Knob.fbx": "e3fff479e2d08bf04f0919ef44d3518078c626ad0ca98dc7eb451d3c48f43657",
+  "SM_FP11_Leaf.fbx": "f37a8fec45bec78845360e518c919e3a2af4d27316c9883c9efe97d384b2ff87"
+ }
+}

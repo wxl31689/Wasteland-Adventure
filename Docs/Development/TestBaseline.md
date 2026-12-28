@@ -234,3 +234,19 @@
 **本轮未执行**　正式关卡、其他交互、音频复测、打包及 T4。
 
 **待人工验收**　分别运行 PlayReceipt.cmd 和 PlayWoodDoor.cmd，检查掌面可见性、手指托握和收手节奏。
+
+## FP11 · Mercer 住宅四项手部交互
+
+2026-12-29　[操作、实拍、完整命令与边界](FP11_Home.md)　Windows x64，Blender 4.5.3 LTS，UE 5.9.0-61469031，D3D12。日常 HEAD `f81bae236c517919ffe9419e743b48dd5c5990d5`，main HEAD `8c5b7ea8dcb76f37c3f336fd138f2db3405eb024`。验证目录为各工程 `Saved/Verification/FP11/`。原件、变更文件、五个新包与实测轨迹的 SHA-256 见 Before.json、Delivery.json、Import.json 及回放报告，Delivery.json 不含本文件。
+
+**本轮实际执行**
+
+- FP11-01 · T0、T1。读取住宅原件并使用 Blender 后台运行 Home.py、Review.py，UE 执行 ImportUE.py。圆钮手形修正后 63 个皮肤采样通过，Cycles 预览、重开、导入和 14 个形态核对通过。见 Room.json、Make1–3.txt、Set3/Topology.json、Review1.txt、Import01.log、Import.json。六个脚本的语法与旧巡检收手等待局部模拟见 Scripts.json、Scripts2.json。
+- FP11-02 · 编译与 T3。`Tests/BuildEditor.ps1` 首轮 C4458 已修正，Build2、Build3、CBuild1 通过。以 `UnrealEditor.exe <工程> /Game/Maps/Prologue/Rooms02/L_PR02_MercerHome -d3d12 -RenderOffscreen -nosound -ExecutePythonScript=<绝对路径>/Tests/Prologue/CheckHome.py` 定向验证。日常 Play02.log、PIE_20261229_055328/Result.json 和 main MainPlay02.log、PIE_20261229_060224/Result.json 各通过 16 个状态检查，保存各 23 张截图。MainPlay01 停在警局电话范围外，修正巡检输入再测。两版输入见 Synced.json、Synced2.json。启动期的 13 条 LogAutomationTest 错误单列，未计为通过。
+- FP11-03 · T2。Blender 后台执行 `--python Contact.py -- PR01_Game.blend PR02_Game.blend Result.json <新报告>`。Replay01.json 记录手擦门框和听筒支架重叠。修正后日常 Replay02.json 和主线 MainReplay02.json 分别回放 1,973、2,008 帧，检查范围内未检出相交，握点与指距通过。回放文件在日常工程。
+
+**历史测试复用**　I03-01 纸单和托握造型、I02-H01 手模与材质及 FP09-01 基形。日常及 main 的 I03 交付清单各 44 项匹配，未借用旧动作结果。
+
+**本轮未执行**　整条 VisualWalk、音频复测、医院流程、打包与 T4。
+
+**待人工验收**　运行 PlayPrologue.cmd，正常速度检查杯子、取货单、餐边柜电话和入户门的掌心翻转、接触、腕部和收手。

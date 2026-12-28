@@ -1,0 +1,380 @@
+[
+ {
+  "a": "Basis",
+  "b": "Basis",
+  "weight": 0,
+  "hits": 0
+ },
+ {
+  "a": "Relax",
+  "b": "Relax",
+  "weight": 0,
+  "hits": 0
+ },
+ {
+  "a": "Hook",
+  "b": "Hook",
+  "weight": 0,
+  "hits": 0
+ },
+ {
+  "a": "Phone",
+  "b": "Phone",
+  "weight": 0,
+  "hits": 0
+ },
+ {
+  "a": "Fan",
+  "b": "Fan",
+  "weight": 0,
+  "hits": 0
+ },
+ {
+  "a": "Cage",
+  "b": "Cage",
+  "weight": 0,
+  "hits": 0
+ },
+ {
+  "a": "Cup",
+  "b": "Cup",
+  "weight": 0,
+  "hits": 0
+ },
+ {
+  "a": "Wrap",
+  "b": "Wrap",
+  "weight": 0,
+  "hits": 0
+ },
+ {
+  "a": "Peel",
+  "b": "Peel",
+  "weight": 0,
+  "hits": 0
+ },
+ {
+  "a": "Catch",
+  "b": "Catch",
+  "weight": 0,
+  "hits": 0
+ },
+ {
+  "a": "Loosen",
+  "b": "Loosen",
+  "weight": 0,
+  "hits": 0
+ },
+ {
+  "a": "Knob",
+  "b": "Knob",
+  "weight": 0,
+  "hits": 0
+ },
+ {
+  "a": "KnobReady",
+  "b": "KnobReady",
+  "weight": 0,
+  "hits": 0
+ },
+ {
+  "a": "Seat",
+  "b": "Seat",
+  "weight": 0,
+  "hits": 0
+ },
+ {
+  "a": "Free",
+  "b": "Free",
+  "weight": 0,
+  "hits": 0
+ },
+ {
+  "a": "Cage",
+  "b": "Wrap",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "Cage",
+  "b": "Wrap",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "Cage",
+  "b": "Wrap",
+  "weight": 0.75,
+  "hits": 0
+ },
+ {
+  "a": "Catch",
+  "b": "Phone",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "Catch",
+  "b": "Phone",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "Catch",
+  "b": "Phone",
+  "weight": 0.75,
+  "hits": 0
+ },
+ {
+  "a": "Cup",
+  "b": "Peel",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "Cup",
+  "b": "Peel",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "Cup",
+  "b": "Peel",
+  "weight": 0.75,
+  "hits": 0
+ },
+ {
+  "a": "Fan",
+  "b": "Cage",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "Fan",
+  "b": "Cage",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "Fan",
+  "b": "Cage",
+  "weight": 0.75,
+  "hits": 0
+ },
+ {
+  "a": "Free",
+  "b": "KnobReady",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "Free",
+  "b": "KnobReady",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "Free",
+  "b": "KnobReady",
+  "weight": 0.75,
+  "hits": 0
+ },
+ {
+  "a": "Hook",
+  "b": "Catch",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "Hook",
+  "b": "Catch",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "Hook",
+  "b": "Catch",
+  "weight": 0.75,
+  "hits": 0
+ },
+ {
+  "a": "Knob",
+  "b": "Free",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "Knob",
+  "b": "Free",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "Knob",
+  "b": "Free",
+  "weight": 0.75,
+  "hits": 0
+ },
+ {
+  "a": "KnobReady",
+  "b": "Seat",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "KnobReady",
+  "b": "Seat",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "KnobReady",
+  "b": "Seat",
+  "weight": 0.75,
+  "hits": 0
+ },
+ {
+  "a": "Loosen",
+  "b": "Hook",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "Loosen",
+  "b": "Hook",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "Loosen",
+  "b": "Hook",
+  "weight": 0.75,
+  "hits": 0
+ },
+ {
+  "a": "Peel",
+  "b": "Cage",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "Peel",
+  "b": "Cage",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "Peel",
+  "b": "Cage",
+  "weight": 0.75,
+  "hits": 0
+ },
+ {
+  "a": "Phone",
+  "b": "Loosen",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "Phone",
+  "b": "Loosen",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "Phone",
+  "b": "Loosen",
+  "weight": 0.75,
+  "hits": 0
+ },
+ {
+  "a": "Relax",
+  "b": "Fan",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "Relax",
+  "b": "Fan",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "Relax",
+  "b": "Fan",
+  "weight": 0.75,
+  "hits": 0
+ },
+ {
+  "a": "Relax",
+  "b": "Hook",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "Relax",
+  "b": "Hook",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "Relax",
+  "b": "Hook",
+  "weight": 0.75,
+  "hits": 0
+ },
+ {
+  "a": "Relax",
+  "b": "KnobReady",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "Relax",
+  "b": "KnobReady",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "Relax",
+  "b": "KnobReady",
+  "weight": 0.75,
+  "hits": 0
+ },
+ {
+  "a": "Seat",
+  "b": "Knob",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "Seat",
+  "b": "Knob",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "Seat",
+  "b": "Knob",
+  "weight": 0.75,
+  "hits": 0
+ },
+ {
+  "a": "Wrap",
+  "b": "Cup",
+  "weight": 0.25,
+  "hits": 0
+ },
+ {
+  "a": "Wrap",
+  "b": "Cup",
+  "weight": 0.5,
+  "hits": 0
+ },
+ {
+  "a": "Wrap",
+  "b": "Cup",
+  "weight": 0.75,
+  "hits": 0
+ }
+]

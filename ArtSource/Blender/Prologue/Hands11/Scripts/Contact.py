@@ -17,7 +17,8 @@ art=Path(__file__).resolve().parents[1]
 paper=art.parents[1]/'Interaction/I03'
 # FP12 keeps the original door and receipt, with separate hand contact samples.
 home=run['traces']['Cup']['mesh']
-model={'SK_FP11_Home':art, 'SK_FP12_Home':art.parent/'Hands12'}[home]
+model={'SK_FP11_Home':art, 'SK_FP12_Home':art.parent/'Hands12',
+       'SK_FP13_Home':art.parent/'Hands13'}[home]
 paths=[morning,room,model/'HomeHand.blend',art/'HomeDoor.blend',paper/'PaperHand.blend',paper/'Receipt_Game.blend',record]
 report={'sha256':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in paths},'actions':{}}
 b.ops.wm.read_factory_settings(use_empty=True)
@@ -77,7 +78,9 @@ def hand(path,name):
     keys={k.name:data(k.data,'co')*[100,-100,100] for k in m.shape_keys.key_blocks}
     return keys,tris(m),labels(keys['Basis'])
 
-hands={home:hand(paths[2],home),'SK_I03_PaperHand':hand(paths[4],'SK_I03_PaperHand')}
+hands={home:hand(paths[2],home)}
+if home!='SK_FP13_Home':
+    hands['SK_I03_PaperHand']=hand(paths[4],'SK_I03_PaperHand')
 shapes(paths[3],{k:'SM_FP11_'+k for k in ['Frame','Leaf','Knob']},[100,-100,100])
 shapes(paths[5],{'Slip':'SM_I03_Receipt'},[100,-100,100])
 shapes(room,{k:'SM_CH_PR02_H_'+k for k in ['Sideboard','Entry']},[-100,100,100])
@@ -135,10 +138,18 @@ def review(k,tr):
     hits={}
     gaps={}
     errors=[]
+    nails=[]
+    if home=='SK_FP13_Home':
+        # The last nail has 258 vertices. Use its outer contour, not the nail bed.
+        begin=21907+4*258
+        ring=begin+161
+        refnail=np.array([np.linalg.norm(keys['Basis'][ring+i]-keys['Basis'][ring+i+16]) for i in (0,8)])*10
     low=np.array([999.,999.])
     for idx,(t,p,r,w,a,g,*extra) in enumerate(tr['frames']):
         assert abs(sum(w)-1)<.002 and min(w)>=-.0001
         h=sum(keys[key]*weight for key,weight in zip(poses,w) if weight>0)
+        if home=='SK_FP13_Home':
+            nails.append([float(np.linalg.norm(h[ring+i]-h[ring+i+16])*10) for i in (0,8)])
         rel=(np.array(a)-ref)@axes
         world=rot(*g)
         turn=axes.T@world
@@ -154,7 +165,7 @@ def review(k,tr):
         for key,other in others.items():
             check('hand vs '+key,other.check(xyz,faces))
             if k!='Door':check('prop vs '+key,other.check(moving,obj.tri))
-        if w[poses.index(at)]>.9999 or (k=='Slip' and w[-1]+w[-2]>.9999):
+        if w[poses.index(at)]>.9999 or (k=='Slip' and w[poses.index('Cradle')]+w[poses.index('Paper')]>.9999):
             delta=np.linalg.norm(np.array(p)+rot(*r)@grip-a-world@anchor)
             errors.append(float(delta)*10)
             shape=poses[np.argmax(w)]
@@ -170,7 +181,14 @@ def review(k,tr):
     for label,v in hits.items():print(label,len(v),v[0],v[-1],flush=True)
     passed=bool(errors and max(errors)<.25 and min(low)>=-.03 and not hits and
                 all(all(g is not None and g<2.5 for g in d[:2]) for d in gaps.values()))
-    return dict(complete=passed,frames=len(tr['frames']),held_samples=len(errors),
+    nail={}
+    if nails:
+        ratios=np.asarray(nails)/refnail
+        nail=dict(min_mm=np.min(nails,axis=0).round(4).tolist(),max_mm=np.max(nails,axis=0).round(4).tolist(),
+                  max_change=round(float(np.max(abs(ratios-1))),6))
+        print('thumb',k,nail,flush=True)
+        passed=passed and nail['max_change']<.04
+    return dict(complete=passed,nail=nail,frames=len(tr['frames']),held_samples=len(errors),
                 thumb_to_pinky_mm=gaps,max_anchor_mm=max(errors,default=None),lowest_mm=low,hits=hits)
 
 for name,tr in run['traces'].items():

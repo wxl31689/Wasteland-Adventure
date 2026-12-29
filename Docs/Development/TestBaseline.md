@@ -266,3 +266,19 @@
 **本轮未执行**　全量回归、医院动线、打包和音频验收。
 
 **待人工验收**　在正常速度下评价四种手势、手指贴合和放手时机。
+
+## FP13 · 住宅拇指修形与真人采样重定向
+
+[证据、来源、操作和复核命令](FP13_Home.md)　2026-12-29，Windows x64，UE 5.9.0-61469031、D3D12、Blender 4.5.3 LTS。测试前日常工程 HEAD `f81bae236c517919ffe9419e743b48dd5c5990d5`，主线 HEAD `b6863dc79190f8b7c46ce2751c580f2485e44a8e`。日志相对各工程 `Saved/Verification/FP13/`，两次编译的副本、几何回放和制作证据都在日常工程。 逐项 SHA-256 见 Before.json 和 Delivery.json，后者清单自身 SHA-256 为 `25611c2d18a7add346be59bc6353c643cce7ab6c86395e0ebef8f66385525642`。基线单独附加。
+
+**本轮实际执行**
+
+- FP13-01 · T0/T1。Python Capture.py 处理有授权的采集数据，Blender 后台执行 Sculpt.py、Review.py，UE 执行 ImportUE.py。见 Capture1.txt、Bake2.txt、Review1.txt、Import1.log 和 Import.json。修正初版局部折叠后，175 个样本通过，42 个手型，四张 Cycles 图，两个 UE 包。
+- FP13-02 · 编译与 T3。Tests/BuildEditor.ps1 实编 Build1.txt 和 CBuild1.txt 通过。D3D12 -RenderOffscreen -nosound 执行 Tests/Prologue/CheckHome.py。Play1.log、PIE_20261229_125855/Result.json 与 main MainPlay1.log、PIE_20261229_185723/Result.json 各 16 项检查通过、23 张截图。脚本前各有 13 条既有同类启动错误，单列未解决。
+- FP13-03 · T2。Blender 后台 Contact.py 执行 Replay1.json 和 MainReplay1.json，分别 5590 和 5590 帧。拇指甲长宽变化小于 4%，握点与指距通过，所测源网格未检出相交。
+
+**历史测试复用**　FP12-01 旧手模和道具，两份工作树各 32 项输入匹配。旧轨迹仅作对照。
+
+**本轮未执行**　完整四套演员录制、T4、打包和音频测试。本次采用真实移杯与相似动作等数据做分段适配。
+
+**待人工验收**　正常速度检查拇指形状、掌心、接触和收手。

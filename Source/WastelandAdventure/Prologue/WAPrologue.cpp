@@ -363,7 +363,7 @@ void AWAProloguePlayer::BeginAction(EAction Next)
 {
     if (bHome)
     {
-        RightHand->SetSkeletalMesh(Next == EAction::Slip ? PaperHand.Get() : HomeHand.Get());
+        RightHand->SetSkeletalMesh(HomeHand.Get());
         if (Next == EAction::Unlock)
         {
             GetCharacterMovement()->StopMovementImmediately();
@@ -442,8 +442,13 @@ void AWAProloguePlayer::AnimatePhone()
     const FVector Contact = Base.TransformPosition(Handle + FVector(4.5*Pull-2.65*Listen,-37*Pull+1.3*Listen,
         FMath::Lerp(SeatHeight,30.5f,Lift)-1.1*Listen));
     const float Settle = bHome ? Prologue::Envelope(T,1.13f,1.46f,1.49f,1.83f) : 0.f;
-    const FQuat Turn = Base.GetRotation() * FRotator(27*Bank + 2.3*Settle, -11*Pull - 3*Settle,
+    FQuat Turn = Base.GetRotation() * FRotator(27*Bank + 2.3*Settle, -11*Pull - 3*Settle,
         6.5*Bank + (bHome ? 13*Bank - 3*Settle : 0)).Quaternion();
+    if (bHome)
+    {
+        // Apply the captured wrist adjustment to the whole grip once clear of both posts.
+        Turn = Turn*HomeReach::Turn(HomeReach::EProp::Phone,HomeReach::EPart::Work,T,1.04f,1.92f,.61f);
+    }
     Receiver->SetWorldLocationAndRotation(Contact - Turn.RotateVector(Handle), Turn);
 
     // Continue the baked coil from its cut end to the moving earpiece.
@@ -471,7 +476,8 @@ void AWAProloguePlayer::AnimatePhone()
     {
         // Finish the lateral reach above the handle. The last 42 ms of
         // approach are vertical so the curling fingers miss the near rim.
-        const float Back = bHome ? 1-HomeReach::Progress(T,.12f,.535f)+FMath::SmoothStep(2.46f,2.81f,T)
+        const float Back = bHome ? 1-HomeReach::Progress(HomeReach::EProp::Phone,T,.12f,.535f)
+            + HomeReach::Progress(HomeReach::EProp::Phone,T,2.46f,2.81f,HomeReach::EPart::Release)
             : 1-Prologue::Envelope(T,.155f,.535f,2.39f,2.81f);
         const float Rise = bHome ? 1-Prologue::Envelope(T,.292f,.577f,2.384f,2.607f)
             : 1-Prologue::Envelope(T,.34f,.615f,2.29f,2.57f);
@@ -479,8 +485,13 @@ void AWAProloguePlayer::AnimatePhone()
             : Prologue::Envelope(T,.25f,.508f,2.445f,2.75f);
         const float Palm = bHome ? 69*(1-FMath::SmoothStep(.183f,.452f,T))
             + 97*FMath::SmoothStep(2.43f,2.65f,T) : 0;
-        const FQuat Wrist = Turn * FRotator(-6+7*Back,90-15*Back,24*Back+6*Rise+Palm).Quaternion();
-        const float Weight = bHome ? 1-HomeReach::Progress(T,.577f,.747f,true) : 0;
+        FQuat Wrist = Turn * FRotator(-6+7*Back,90-15*Back,24*Back+6*Rise+Palm).Quaternion();
+        if (bHome)
+        {
+            Wrist = Wrist*HomeReach::Turn(HomeReach::EProp::Phone,HomeReach::EPart::Approach,T,.12f,.504f,.55f)
+                *HomeReach::Turn(HomeReach::EProp::Phone,HomeReach::EPart::Release,T,2.46f,2.81f,.62f);
+        }
+        const float Weight = bHome ? 1-HomeReach::Progress(HomeReach::EProp::Phone,T,.577f,.747f,HomeReach::EPart::Seat) : 0;
         const FVector Arc = bHome ? FVector(-32*Back,-26*Back,8.6*Rise+2.4*FMath::Sin(PI*Back)+.72*Weight)
             : FVector(-36*Back,-28*Back,8.6*Rise+3*FMath::Sin(PI*Back));
         const FVector Centre = Contact + Base.TransformVectorNoScale(Arc);
@@ -489,7 +500,8 @@ void AWAProloguePlayer::AnimatePhone()
         if (bHome)
         {
             static const HomeReach::FGrip Pose{TEXT("Hook"), TEXT("PhoneTouch"), TEXT("Catch"), TEXT("PhoneLoad"), TEXT("Phone"), TEXT("Loosen")};
-            HomeReach::Grasp(*RightHand,Pose,Hook,T,.577f,.747f,2.233f,2.418f);
+            HomeReach::Grasp(*RightHand,HomeReach::EProp::Phone,Pose,Hook,T,.577f,.747f,2.233f,2.418f);
+            HomeReach::Arc(*RightHand,TEXT("Relax"),TEXT("Hook"),TEXT("PreHook1"),TEXT("PreHook2"),TEXT("PreHook3"));
         }
         else
         {

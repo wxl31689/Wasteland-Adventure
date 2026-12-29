@@ -76,7 +76,6 @@ private:
     TWeakObjectPtr<ACameraActor> PhoneView;
 
     UPROPERTY(Transient) TObjectPtr<USkeletalMesh> HomeHand;
-    UPROPERTY(Transient) TObjectPtr<USkeletalMesh> PaperHand;
     UPROPERTY(Transient) TObjectPtr<UStaticMeshComponent> HomeFrame;
     UPROPERTY(Transient) TObjectPtr<UStaticMeshComponent> HomeLeaf;
     UPROPERTY(Transient) TObjectPtr<UStaticMeshComponent> HomeKnob;

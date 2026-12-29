@@ -3,7 +3,7 @@ import unreal as u
 import time,json,struct,math,hashlib,traceback
 from pathlib import Path
 root=Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
-out=root/'Saved/Verification/FP12'/time.strftime('PIE_%Y%m%d_%H%M%S')
+out=root/'Saved/Verification/FP13'/time.strftime('PIE_%Y%m%d_%H%M%S')
 out.mkdir(parents=True)
 ed=u.get_editor_subsystem(u.UnrealEditorSubsystem)
 levels=u.get_editor_subsystem(u.LevelEditorSubsystem)
@@ -12,7 +12,7 @@ V=u.Vector
 clock=time.monotonic
 start=clock()
 data={'version':u.SystemLibrary.get_engine_version(),'checks':[],'pictures':{},'levels':{},'path':[]}
-def log(s):u.log('FP12 '+str(s))
+def log(s):u.log('FP13 '+str(s))
 def save():
     (out/'Result.json').write_text(json.dumps(data,indent=1,ensure_ascii=False),encoding='utf-8')
 def vec(o):return [round(t,6) for t in (o.x,o.y,o.z)]
@@ -147,10 +147,10 @@ def perform(name):
         base=act(name)
         obj=prop('HomeKnob') if name=='Door' else base.static_mesh_component
     poses,shots,duration={
-        'Cup':('Relax Fan Cage CupTouch Wrap CupLoad Cup Peel',[(.36,'Open'),(.752,'Wrap'),(1.19,''),(1.74,'Peel'),(2.075,'Palm')],2.45),
-        'Slip':('Relax Slide Tuck Paper Cradle',[(.52,'Press'),(.90,'Tuck'),(1.83,''),(2.66,'Flip'),(3.36,'Back'),(4.94,'Pocket')],5.23),
-        'Phone':('Relax Hook PhoneTouch Catch PhoneLoad Phone Loosen',[(.60,'Open'),(.964,'Catch'),(1.33,''),(2.22,'Ear'),(3.58,'Set'),(3.89,'Palm')],4.15),
-        'Door':('Relax KnobReady KnobTouch Seat KnobLoad Knob Free',[(.713,'Open'),(1.141,'Seat'),(1.41,''),(1.595,'Turn'),(1.966,'Pull'),(2.559,'Palm')],2.95)
+        'Cup':('Relax Unfold1 Unfold2 Unfold3 Fan Oppose1 Oppose2 Oppose3 Cage CupTouch Wrap CupLoad Cup Peel',[(.36,'Open'),(.752,'Wrap'),(1.19,''),(1.74,'Peel'),(2.075,'Palm')],2.45),
+        'Slip':('Relax ReachNote1 ReachNote2 ReachNote3 Slide Below1 Below2 Below3 Tuck Paper Cradle',[(.52,'Press'),(.90,'Tuck'),(1.83,''),(2.66,'Flip'),(3.36,'Back'),(4.94,'Pocket')],5.23),
+        'Phone':('Relax PreHook1 PreHook2 PreHook3 Hook PhoneTouch Catch PhoneLoad Phone Loosen',[(.60,'Open'),(.964,'Catch'),(1.33,''),(2.22,'Ear'),(3.58,'Set'),(3.89,'Palm')],4.15),
+        'Door':('Relax PreKnob1 PreKnob2 PreKnob3 KnobReady KnobTouch Seat KnobLoad Knob Free',[(.713,'Open'),(1.141,'Seat'),(1.41,''),(1.595,'Turn'),(1.966,'Pull'),(2.559,'Palm')],2.95)
     }[name]
     poses=poses.split()
     rest=vec(base.get_actor_location())
@@ -172,7 +172,7 @@ def perform(name):
     assert math.dist(seat,vec(obj.get_world_location()))<.02,(name,rest,vec(obj.get_world_location()))
     asset=h.get_editor_property('skeletal_mesh_asset')
     record['mesh']=asset.get_name()
-    assert record['mesh']==('SK_I03_PaperHand' if name=='Slip' else 'SK_FP12_Home')
+    assert record['mesh']=='SK_FP13_Home' and len(asset.get_all_morph_target_names())==42
     assert set(poses)<=set(map(str,asset.get_all_morph_target_names()))
     if name=='Cup':
         state('before touch','breakfast',True)
@@ -215,13 +215,15 @@ def perform(name):
         assert not any(m.get_collision_enabled()!=u.CollisionEnabled.NO_COLLISION
                        for m in (prop('PhoneCord'),obj,prop('Cradle')))
         assert math.dist(seat,vec(obj.get_world_location()))<.02
-    if name!='Slip':
+    if name=='Slip':
+        keys=['Slide','Below1','Below2','Below3','Tuck','Paper','Cradle']
+    else:
         keys={'Cup':['CupTouch','Wrap','CupLoad','Cup','Peel'],
               'Phone':['PhoneTouch','Catch','PhoneLoad','Phone','Loosen'],
               'Door':['KnobTouch','Seat','KnobLoad','Knob','Free']}[name]
-        times=[max(rows,key=lambda row:row[3][poses.index(key)])[0] for key in keys]
-        assert all(a<b for a,b in zip(times,times[1:])),(name,times)
-        record['sequence']=dict(zip(keys,times))
+    times=[max(rows,key=lambda row:row[3][poses.index(key)])[0] for key in keys]
+    assert all(a<b for a,b in zip(times,times[1:])),(name,times)
+    record['sequence']=dict(zip(keys,times))
     log(('stowed',name,len(rows),record['max']))
     save()
 
@@ -286,7 +288,7 @@ def tick(dt):
         log('PLAY_OK')
     except Exception:
         data['error']=traceback.format_exc()
-        u.log_error('FP12 FAILED '+data['error'])
+        u.log_error('FP13 FAILED '+data['error'])
         if ed.get_game_world():levels.editor_request_end_play()
     u.unregister_slate_post_tick_callback(handle)
     save()

@@ -1,6 +1,6 @@
 #include "Prologue/WAPrologue.h"
 
-#include "Interaction/WAInteractionHand.h"
+#include "Prologue/WAHomeReach.h"
 #include "Camera/CameraActor.h"
 #include "Camera/CameraComponent.h"
 #include "Components/StaticMeshComponent.h"
@@ -22,23 +22,12 @@ namespace HomeGestures
         return FMath::SmoothStep(A,B,T);
     }
 
-    // Adjust the thumb independently from the closing fingers. Opening
-    // follows a different set of intermediate joint angles.
-    void Grasp(UWAInteractionHand& Hand, float Grip, bool bOpening, float Prepared,
-               FName Ready, FName Catch, FName Release, FName Closed)
-    {
-        const float First = Ease(Grip,0,.69f);
-        const float Last = Ease(Grip,.31f,1);
-        Hand.SetMorphTarget(Ready,Prepared-First);
-        Hand.SetMorphTarget(Catch,bOpening ? 0 : First-Last);
-        Hand.SetMorphTarget(Release,bOpening ? First-Last : 0);
-        Hand.SetMorphTarget(Closed,Last);
-    }
+    using HomeReach::Progress;
 }
 
 void AWAProloguePlayer::PrepareHome()
 {
-    HomeHand = LoadObject<USkeletalMesh>(nullptr,TEXT("/Game/BenRenZaiChang/CedarHollow/Prologue/Hands11/SK_FP11_Home.SK_FP11_Home"));
+    HomeHand = LoadObject<USkeletalMesh>(nullptr,TEXT("/Game/BenRenZaiChang/CedarHollow/Prologue/Hands12/SK_FP12_Home.SK_FP12_Home"));
     PaperHand = LoadObject<USkeletalMesh>(nullptr,TEXT("/Game/BenRenZaiChang/CedarHollow/Interaction/I03/SK_I03_PaperHand.SK_I03_PaperHand"));
     if (!ensure(HomeHand && PaperHand)) return;
     RightHand->SetSkeletalMesh(HomeHand);
@@ -96,7 +85,7 @@ void AWAProloguePlayer::PrepareHome()
         DoorView->GetCameraComponent()->SetConstraintAspectRatio(false);
         DoorView->GetCameraComponent()->SetFieldOfView(67.f);
     }
-    UE_LOG(LogTemp,Display,TEXT("FP11 home hand=%s phone=%d door=%d"),*HomeHand->GetName(),PhoneView.IsValid(),DoorView.IsValid());
+    UE_LOG(LogTemp,Display,TEXT("FP12 home hand=%s phone=%d door=%d"),*HomeHand->GetName(),PhoneView.IsValid(),DoorView.IsValid());
 }
 
 bool AWAProloguePlayer::CanAnswerAtHome() const
@@ -107,33 +96,40 @@ bool AWAProloguePlayer::CanAnswerAtHome() const
 void AWAProloguePlayer::MoveCup()
 {
     using namespace HomeGestures;
-    // Give the thumb time to oppose the fingers before the weight comes up.
-    const float T = ActionTime*.77f;
-    const float Lift = Ease(T,.46f,.69f)-Ease(T,.95f,1.14f);
-    const float Sweep = Ease(T,.55f,1.07f);
-    const float Side = 1-Ease(T,.16f,.39f)+Ease(T,1.21f,1.50f);
-    const float Back = 1-Ease(T,0,.305f)+Ease(T,1.32f,1.69f);
-    const float Fan = Ease(T,.04f,.22f)-Ease(T,1.37f,1.64f);
-    const float Around = Ease(T,.19f,.35f)-Ease(T,1.265f,1.48f);
-    const float Grip = Ease(T,.345f,.46f)-Ease(T,1.15f,1.30f);
-    const float Palm = 45*(1-Ease(T,.03f,.226f)) + 76*Ease(T,1.30f,1.54f);
-    if (!bContact && T >= .46f)
+    static const HomeReach::FGrip Pose{TEXT("Cage"), TEXT("CupTouch"), TEXT("Wrap"), TEXT("CupLoad"), TEXT("Cup"), TEXT("Peel")};
+    const float T = ActionTime;
+    constexpr float Touch = .66f;
+    constexpr float Loaded = Touch+.191f;
+    const float Advance = Progress(T,0,Touch);
+    const float Seat = Progress(T,Touch,Loaded,true);
+    const float Lift = Ease(T,Loaded,1.122f)-Ease(T,1.336f,1.596f);
+    const float Sweep = Ease(T,.934f,1.503f);
+    const float Side = 1-Advance*Advance+Ease(T,1.804f,2.151f);
+    const float Back = 1-Advance+Ease(T,1.922f,2.449f);
+    const float Fan = Ease(T,.132f,.423f)-Ease(T,1.994f,2.397f);
+    const float Around = Ease(T,.423f,Touch)-Ease(T,1.859f,2.145f);
+    const float Palm = 47*(1-Ease(T,.07f,.417f))+74*Ease(T,1.86f,2.228f);
+    if (!bContact && T >= Loaded)
     {
         bContact=true;
         SetStep(EWAPrologueStep::Eighth);
     }
-    const FVector AtCup = CupRest + FVector(1.4*FMath::Sin(PI*Sweep),-17*Sweep,3.45*Lift);
-    const FQuat Turn = FRotator(-1.8*Lift,6*Lift-4*FMath::Sin(PI*Sweep),1.4*Lift*(1-2*Sweep)).Quaternion();
+    // Level the rim before the bottom of the cup meets the table.
+    const float Arc = FMath::Sin(PI*Sweep);
+    const float Balance = Ease(T,Loaded,1.068f)-Ease(T,1.328f,1.54f);
+    const FVector AtCup = CupRest + FVector(1.4*Arc,-17*Sweep,3.45*Lift-.38*Arc);
+    const FQuat Turn = FRotator(-1.8*Balance,6*Balance-4*Arc,1.4*Balance*(1-2*Sweep)).Quaternion();
     Cup->SetActorLocationAndRotation(AtCup,Turn*CupFacing);
     const FQuat Wrist = Turn*FRotator(-5.8+3*Back,-22-18*Back+6*Side,90-42*Back-7*Side+Palm).Quaternion();
-    const FVector Offset(3*Side-37*Back,14*Side+48*Back,4.6*Side+4.8*FMath::Sin(PI*Back)+2*Back);
+    const FVector Offset(3*Side-33*Back,14*Side+42*Back,
+        4.6*Side+3.3*FMath::Sin(PI*Back)+2*Back+.54*(1-Seat));
     const FVector Origin = AtCup + Turn.RotateVector(FVector(0,0,5.65)) + Offset;
     RightHand->SetWorldLocationAndRotation(Origin-Wrist.RotateVector(FVector(8.25,0,-6.2)),Wrist);
     RightHand->SetMorphTarget(TEXT("Relax"),1-Fan);
     RightHand->SetMorphTarget(TEXT("Fan"),Fan-Around);
-    Grasp(*RightHand,Grip,T>1.f,Around,TEXT("Cage"),TEXT("Wrap"),TEXT("Peel"),TEXT("Cup"));
+    HomeReach::Grasp(*RightHand,Pose,Around,T,Touch,Loaded,1.644f,1.859f);
     RightHand->SetVisibility(true);
-    if (T>=1.69f) FinishAction();
+    if (T>=2.45f) FinishAction();
 }
 
 void AWAProloguePlayer::ReadSlip()
@@ -141,23 +137,30 @@ void AWAProloguePlayer::ReadSlip()
     using namespace HomeGestures;
     if (!CloseUp.IsValid()) { FinishAction(); return; }
     const float T = ActionTime;
-    const float Slide = Ease(T,.36f,.59f);
-    const float Edge = Ease(T,.47f,.685f);
-    const float Reach = 1-Ease(T,.025f,.355f);
-    const float Press = Ease(T,.09f,.353f);
-    const float Tuck = Ease(T,.49f,.715f);
-    const float Pinch = Ease(T,.71f,.856f);
-    const float Lift = Ease(T,.86f,1.58f);
+    const float Slide = Ease(T,.493f,.728f);
+    const float Edge = Ease(T,.60f,.837f);
+    const float Reach = 1-Progress(T,.01f,.49f);
+    const float Press = Ease(T,.182f,.474f);
+    const float Tuck = Ease(T,.62f,.845f);
+    const float Pinch = Ease(T,.845f,.995f);
+    const float Lift = Ease(T,1.012f,1.68f);
     const float Flip = Ease(T,2.13f,3.04f)-Ease(T,3.91f,4.65f);
     const float Pocket = Ease(T,4.48f,5.23f);
     const float Mid = 4*Flip*(1-Flip);
-    const float Curl = Ease(T,2.33f,2.97f)-Ease(T,3.97f,4.48f);
+    const float Curl = Ease(T,2.33f,3.09f)-Ease(T,3.87f,4.48f);
     const FVector Pivot(8,0,0);
     const FQuat Pry = FRotator(-13*Edge,0,0).Quaternion();
     const FVector Start = SlipRest + SlipFacing.RotateVector(Pivot-Pry.RotateVector(Pivot)) + FVector(-4.1*Slide,1.1*Slide,0);
     const FTransform View = CloseUp->GetCameraComponent()->GetComponentTransform();
-    const FVector Read = View.TransformPosition(FVector(33.5+2.5*Flip+4*Mid,-1.9-2.6*Flip,1.25-1.4*Flip-.86*Mid));
-    const FQuat Facing = View.GetRotation()*FRotator(0,0,-3+20*Flip).Quaternion()*FRotator(0,-90,-83+166*Flip).Quaternion();
+    // Let the palm support the sheet as the eye tracks the writing. The
+    // thumb and index stay anchored to the same corner throughout the turn.
+    const float Focus = Ease(T,1.51f,1.97f)-Ease(T,1.97f,2.55f);
+    const float Support = Ease(T,2.88f,3.48f)-Ease(T,3.48f,4.18f);
+    const float Lead = Ease(T,1.975f,2.91f)-Ease(T,3.775f,4.49f);
+    const FVector Read = View.TransformPosition(FVector(33.5+2.5*Flip+4*Mid-.85*Focus-.74*Support,
+        -1.9-2.6*Lead+.36*Support,1.25-1.4*Flip-.86*Mid+.41*Focus-.48*Support));
+    const FQuat Facing = View.GetRotation()*FRotator(.96*Support,0,-3+20*Lead+1.4*Focus-1.62*Support).Quaternion()
+        *FRotator(0,-90,-83+166*Flip).Quaternion();
     const FVector Away = SlipRest + FVector(-38.1,11.1,5.6) + SlipFacing.RotateVector(Pivot-Pry.RotateVector(Pivot));
     const FQuat Fold = SlipFacing*FRotator(-37,18,-19).Quaternion();
     const FVector Raised = FMath::Lerp(Start,Read,Lift) + FVector(0,0,4.6*FMath::Sin(PI*Lift));
@@ -199,10 +202,13 @@ void AWAProloguePlayer::OpenHomeDoor()
         HomeKnob->SetVisibility(true);
         bContact=true;
     }
-    const float Ready = Ease(T,.09f,.51f)-Ease(T,1.83f,2.26f);
-    const float Grip = Ease(T,.52f,.85f)-Ease(T,1.58f,1.85f);
-    const float Twist = Ease(T,.87f,1.20f)-Ease(T,1.87f,2.14f);
-    const float Pull = Ease(T,1.21f,2.18f);
+    static const HomeReach::FGrip Pose{TEXT("KnobReady"), TEXT("KnobTouch"), TEXT("Seat"), TEXT("KnobLoad"), TEXT("Knob"), TEXT("Free")};
+    const float Ready = Ease(T,.118f,.55f)-Ease(T,1.85f,2.302f);
+    const float Weight = 1-Progress(T,.59f,.82f,true);
+    // Ease off the latch once clear. Let the spring return after release.
+    const float Spring = Ease(T,1.883f,2.206f);
+    const float Twist = Ease(T,.82f,1.145f)-Spring-.087f*(Ease(T,1.145f,1.427f)-Spring);
+    const float Pull = Ease(T,1.165f,2.236f);
     const FTransform Base=Door->GetActorTransform();
     const FQuat Swing = FRotator(0,14*Pull,0).Quaternion();
     const FQuat LeafRotation = Base.GetRotation()*Swing;
@@ -211,22 +217,22 @@ void AWAProloguePlayer::OpenHomeDoor()
     const FVector Centre = LeafOrigin + LeafRotation.RotateVector(Knob);
     HomeLeaf->SetWorldLocationAndRotation(LeafOrigin,LeafRotation);
     HomeKnob->SetWorldLocationAndRotation(Centre-Spin.RotateVector(Knob),Spin);
-    const float Arrive = 1-Ease(T,0,.52f);
+    const float Arrive = 1-Progress(T,0,.59f);
     // Line up across the jamb before moving the fingertips toward the door.
-    const float Across = 1-Ease(T,0,.42f);
-    const float Return = Ease(T,1.85f,2.38f);
-    const float Outward = Ease(T,1.92f,2.38f);
-    const float Clear = 1-Ease(T,.18f,.57f)+Ease(T,1.83f,2.08f);
-    const float Supinate = 1-Ease(T,.09f,.47f)+Ease(T,1.88f,2.16f);
+    const float Across = 1-Progress(T,0,.463f);
+    const float Return = Ease(T,1.85f,2.51f);
+    const float Outward = Ease(T,1.92f,2.51f);
+    const float Clear = 1-Ease(T,.15f,.59f)+Ease(T,1.85f,2.126f);
+    const float Supinate = 1-Ease(T,.052f,.438f)+Ease(T,1.91f,2.235f);
     const FQuat FreeWrist = FQuat::Slerp(Spin,Base.GetRotation(),Ease(T,1.87f,2.16f));
     const FQuat Wrist = FreeWrist*FRotator(-8+9*Clear,90-19*Supinate,-2+116*Supinate).Quaternion();
     const FVector Delta = LeafRotation.RotateVector(FVector(-19*Across-27*Outward,-29*Arrive-16*Return,
-        9*Clear-27*Arrive-31*Return));
+        9*Clear-27*Arrive-31*Return+.62*Weight));
     RightHand->SetWorldLocationAndRotation(Centre+Delta-Wrist.RotateVector(FVector(12.15,.55,-8.5)),Wrist);
     RightHand->SetMorphTarget(TEXT("Relax"),1-Ready);
-    Grasp(*RightHand,Grip,T>1.4f,Ready,TEXT("KnobReady"),TEXT("Seat"),TEXT("Free"),TEXT("Knob"));
+    HomeReach::Grasp(*RightHand,Pose,Ready,T,.59f,.82f,1.582f,1.85f);
     RightHand->SetVisibility(true);
-    if (T>=2.38f)
+    if (T>=2.51f)
     {
         FinishAction();
         LeaveRoom();

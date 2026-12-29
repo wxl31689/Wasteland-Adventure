@@ -1,0 +1,81 @@
+{
+  "source": "https://github.com/Reyhaneh-Sabbagh/Grasp-Dataset",
+  "revision": "83fa3bdcdda37b5f80978fc7f8c17a1de04dfc7b",
+  "credit": "Copyright (c) 2025 Reyhaneh-Sabbagh (MIT)",
+  "inputs": {
+    "Task1_Reaching_User0.csv": "ae7c6d0d55323e998d75bf62cd4f8e01c0d14bdeee054af99e3530313a2d8cfa",
+    "Task1_Reaching_User1.csv": "16b05b34a1ff90353e28d64a004eead478d0d36118097ee0ec185016c1aaf6c3",
+    "Task1_Reaching_User4.csv": "9aba7296e0463fa5d4b8097367c3db306b10aef5e06ce627e23dbbc33a9f647d",
+    "Task1_Reaching_User5.csv": "5a7612e245a9092f414a0d23d3db93c2b466283231164a6ea2de5bb89cc049c9",
+    "Task1_Reaching_User6.csv": "cb67ff1e35df022d32e61c8b0083195650bf8006a6b0dbb30d6141d70c87cf01",
+    "Task1_Grasped_User0.csv": "d5d66d456c16e940dd801c23695cd6174cd346a7cdfeced3e0d058e6ee4400b0",
+    "Task1_Grasped_User1.csv": "192963eec703a44878d55abeb86dc01c242e0b323c39aa7160a31d18c3fb34ee",
+    "Task1_Grasped_User4.csv": "0e298f8be8f0fa1d2efdc32d84ea1185a5f783bcf35632bb1432022275d7f419",
+    "Task1_Grasped_User5.csv": "488eecef16135310d2ab3e5db8e21da4f9cbc3f47d086d73a04bcf830c3da4b4",
+    "Task1_Grasped_User6.csv": "9617f14e65cfe57c2286b31468341cc654906e1938c6ac0347596f7137bd90af"
+  },
+  "selection": "Task 1, cup, move, both target sides",
+  "trials": 20,
+  "reachMs": 762.0646,
+  "loadMs": 190.6183,
+  "peakPhase": 0.35352,
+  "reach": [
+    0.0,
+    0.0755,
+    0.18725,
+    0.32977,
+    0.48792,
+    0.63011,
+    0.76031,
+    0.85023,
+    0.91949,
+    0.96968,
+    1.0
+  ],
+  "settle": [
+    0.0,
+    0.17189,
+    0.32034,
+    0.43738,
+    0.53789,
+    0.60424,
+    0.67054,
+    0.72275,
+    0.78182,
+    0.87539,
+    1.0
+  ],
+  "thumbIndexCm": [
+    8.496,
+    7.813,
+    7.482,
+    7.167,
+    7.982,
+    9.192,
+    10.323,
+    11.233,
+    12.29,
+    12.625,
+    12.292
+  ],
+  "closure25_50_75": [
+    [
+      0.2377,
+      0.4592,
+      0.3284,
+      0.4126
+    ],
+    [
+      0.6358,
+      0.7224,
+      0.6397,
+      0.7009
+    ],
+    [
+      0.9436,
+      0.9161,
+      0.9006,
+      0.9087
+    ]
+  ]
+}

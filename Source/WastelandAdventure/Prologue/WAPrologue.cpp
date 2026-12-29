@@ -1,5 +1,5 @@
 #include "Prologue/WAPrologue.h"
-#include "Interaction/WAInteractionHand.h"
+#include "Prologue/WAHomeReach.h"
 #include "Components/StaticMeshComponent.h"
 #include "Components/InstancedStaticMeshComponent.h"
 #include "Materials/MaterialInstanceDynamic.h"
@@ -430,16 +430,17 @@ void AWAProloguePlayer::AnimatePhone()
     const float T = bHome ? FMath::Clamp((ActionTime-.20f)*.86f
         - .58f*FMath::SmoothStep(1.52f, 2.72f, ActionTime), 0.f, 2.82f) : ActionTime;
     // Clear the two posts vertically before drawing the receiver towards the ear.
-    const float Lift = Prologue::Envelope(T, .692f, 1.17f, 1.76f, 2.197f);
-    const float Pull = Prologue::Envelope(T, .79f, 1.27f, 1.64f, 2.08f);
-    const float Bank = Prologue::Envelope(T, .822f, 1.32f, 1.60f, 2.065f);
+    const float Lift = Prologue::Envelope(T, bHome ? .755f : .692f, bHome ? 1.205f : 1.17f, 1.76f, 2.197f);
+    const float Pull = Prologue::Envelope(T, bHome ? .86f : .79f, bHome ? 1.326f : 1.27f, 1.64f, 2.08f);
+    const float Bank = Prologue::Envelope(T, bHome ? .913f : .822f, bHome ? 1.37f : 1.32f, 1.60f, 2.065f);
     const FTransform Base = Phone->GetActorTransform();
     const FVector Handle(0, 5.37, 13.15);
     // In the combined home prop the earpieces intersect the plinth by 4.198 cm.
     // Keep the ear pose fixed while lifting from the measured support surface.
     const float SeatHeight = bHome ? 4.23f : 0.f;
-    const FVector Contact = Base.TransformPosition(Handle + FVector(4.5*Pull, -37*Pull,
-        FMath::Lerp(SeatHeight,30.5f,Lift)));
+    const float Listen = bHome ? Prologue::Envelope(T,1.19f,1.484f,1.484f,1.76f) : 0.f;
+    const FVector Contact = Base.TransformPosition(Handle + FVector(4.5*Pull-2.65*Listen,-37*Pull+1.3*Listen,
+        FMath::Lerp(SeatHeight,30.5f,Lift)-1.1*Listen));
     const float Settle = bHome ? Prologue::Envelope(T,1.13f,1.46f,1.49f,1.83f) : 0.f;
     const FQuat Turn = Base.GetRotation() * FRotator(27*Bank + 2.3*Settle, -11*Pull - 3*Settle,
         6.5*Bank + (bHome ? 13*Bank - 3*Settle : 0)).Quaternion();
@@ -466,31 +467,39 @@ void AWAProloguePlayer::AnimatePhone()
             A = B;
         }
     }
-    if (T >= .155f)
+    if (T >= (bHome ? .12f : .155f))
     {
-        const float Back = 1-Prologue::Envelope(T, .155f, .535f, bHome ? 2.46f : 2.39f, 2.81f);
-        const float Rise = 1-Prologue::Envelope(T, .34f, .615f, 2.29f, 2.57f);
-        const float Hook = Prologue::Envelope(T, .25f, .508f, 2.445f, 2.75f);
-        const float Grip = Prologue::Envelope(T, .521f, .685f, 2.223f, 2.403f);
-        const float Palm = bHome ? 69*(1-FMath::SmoothStep(.22f,.46f,T))
+        // Finish the lateral reach above the handle. The last 42 ms of
+        // approach are vertical so the curling fingers miss the near rim.
+        const float Back = bHome ? 1-HomeReach::Progress(T,.12f,.535f)+FMath::SmoothStep(2.46f,2.81f,T)
+            : 1-Prologue::Envelope(T,.155f,.535f,2.39f,2.81f);
+        const float Rise = bHome ? 1-Prologue::Envelope(T,.292f,.577f,2.384f,2.607f)
+            : 1-Prologue::Envelope(T,.34f,.615f,2.29f,2.57f);
+        const float Hook = bHome ? Prologue::Envelope(T,.24f,.577f,2.445f,2.75f)
+            : Prologue::Envelope(T,.25f,.508f,2.445f,2.75f);
+        const float Palm = bHome ? 69*(1-FMath::SmoothStep(.183f,.452f,T))
             + 97*FMath::SmoothStep(2.43f,2.65f,T) : 0;
-        const FQuat Wrist = Turn * FRotator(-6+7*Back, 90-15*Back, 24*Back+6*Rise+Palm).Quaternion();
-        const FVector Arc(-36*Back, -28*Back, 8.6*Rise+3*FMath::Sin(PI*Back));
+        const FQuat Wrist = Turn * FRotator(-6+7*Back,90-15*Back,24*Back+6*Rise+Palm).Quaternion();
+        const float Weight = bHome ? 1-HomeReach::Progress(T,.577f,.747f,true) : 0;
+        const FVector Arc = bHome ? FVector(-32*Back,-26*Back,8.6*Rise+2.4*FMath::Sin(PI*Back)+.72*Weight)
+            : FVector(-36*Back,-28*Back,8.6*Rise+3*FMath::Sin(PI*Back));
         const FVector Centre = Contact + Base.TransformVectorNoScale(Arc);
-        RightHand->SetWorldLocationAndRotation(Centre - Wrist.RotateVector(FVector(9.54,0,-3.53)), Wrist);
-        RightHand->SetMorphTarget(TEXT("Relax"), 1-Hook);
-        const float First = bHome ? FMath::SmoothStep(.0f,.69f,Grip) : Grip;
-        const float Last = bHome ? FMath::SmoothStep(.31f,1.f,Grip) : Grip;
-        RightHand->SetMorphTarget(TEXT("Hook"), Hook-First);
+        RightHand->SetWorldLocationAndRotation(Centre-Wrist.RotateVector(FVector(9.54,0,-3.53)),Wrist);
+        RightHand->SetMorphTarget(TEXT("Relax"),1-Hook);
         if (bHome)
         {
-            RightHand->SetMorphTarget(TEXT("Catch"), T < 1.5f ? First-Last : 0);
-            RightHand->SetMorphTarget(TEXT("Loosen"), T < 1.5f ? 0 : First-Last);
+            static const HomeReach::FGrip Pose{TEXT("Hook"), TEXT("PhoneTouch"), TEXT("Catch"), TEXT("PhoneLoad"), TEXT("Phone"), TEXT("Loosen")};
+            HomeReach::Grasp(*RightHand,Pose,Hook,T,.577f,.747f,2.233f,2.418f);
         }
-        RightHand->SetMorphTarget(TEXT("Phone"), Last);
+        else
+        {
+            const float Grip = Prologue::Envelope(T,.521f,.685f,2.223f,2.403f);
+            RightHand->SetMorphTarget(TEXT("Hook"),Hook-Grip);
+            RightHand->SetMorphTarget(TEXT("Phone"),Grip);
+        }
         RightHand->SetVisibility(true);
     }
-    if (T >= .692f && !bContact)
+    if (T >= (bHome ? .755f : .692f) && !bContact)
     {
         bContact = true;
         if (!bHome) SetStep(EWAPrologueStep::Report);

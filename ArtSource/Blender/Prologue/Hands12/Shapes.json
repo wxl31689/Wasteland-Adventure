@@ -1,0 +1,30 @@
+{
+ "poses": [
+  "Relax",
+  "Hook",
+  "Phone",
+  "Fan",
+  "Cage",
+  "Cup",
+  "Wrap",
+  "Peel",
+  "Catch",
+  "Loosen",
+  "Knob",
+  "KnobReady",
+  "Seat",
+  "Free",
+  "CupTouch",
+  "CupLoad",
+  "PhoneTouch",
+  "PhoneLoad",
+  "KnobTouch",
+  "KnobLoad"
+ ],
+ "source": "389cbee47f9aa5b7c02b69c01078a631029a76da81476c10da23f223379222f5",
+ "profile": "9af8130431975a8739e0e0a2ef34ca792f1862f2ecdfa69b97bf41c897bde032",
+ "files": {
+  "HomeHand.blend": "65120d0b91f4cb667d6f923d9d075e5130dc660db52a720cec00ff3a205d8996",
+  "SK_FP12_Home.fbx": "cf982a15cc791ce8861e38a2cd0e6703ebc94f9c1ad895c065b9cc437c7e0fe3"
+ }
+}

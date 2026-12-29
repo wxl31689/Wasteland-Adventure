@@ -15,7 +15,10 @@ run=json.loads(record.read_bytes())
 assert run.get('complete') and set(run['traces'])=={'Cup','Slip','Phone','Door'}
 art=Path(__file__).resolve().parents[1]
 paper=art.parents[1]/'Interaction/I03'
-paths=[morning,room,art/'HomeHand.blend',art/'HomeDoor.blend',paper/'PaperHand.blend',paper/'Receipt_Game.blend',record]
+# FP12 keeps the original door and receipt, with separate hand contact samples.
+home=run['traces']['Cup']['mesh']
+model={'SK_FP11_Home':art, 'SK_FP12_Home':art.parent/'Hands12'}[home]
+paths=[morning,room,model/'HomeHand.blend',art/'HomeDoor.blend',paper/'PaperHand.blend',paper/'Receipt_Game.blend',record]
 report={'sha256':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in paths},'actions':{}}
 b.ops.wm.read_factory_settings(use_empty=True)
 
@@ -74,7 +77,7 @@ def hand(path,name):
     keys={k.name:data(k.data,'co')*[100,-100,100] for k in m.shape_keys.key_blocks}
     return keys,tris(m),labels(keys['Basis'])
 
-hands={'SK_FP11_Home':hand(paths[2],'SK_FP11_Home'),'SK_I03_PaperHand':hand(paths[4],'SK_I03_PaperHand')}
+hands={home:hand(paths[2],home),'SK_I03_PaperHand':hand(paths[4],'SK_I03_PaperHand')}
 shapes(paths[3],{k:'SM_FP11_'+k for k in ['Frame','Leaf','Knob']},[100,-100,100])
 shapes(paths[5],{'Slip':'SM_I03_Receipt'},[100,-100,100])
 shapes(room,{k:'SM_CH_PR02_H_'+k for k in ['Sideboard','Entry']},[-100,100,100])

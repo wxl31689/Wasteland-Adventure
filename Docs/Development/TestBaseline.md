@@ -250,3 +250,19 @@
 **本轮未执行**　整条 VisualWalk、音频复测、医院流程、打包与 T4。
 
 **待人工验收**　运行 PlayPrologue.cmd，正常速度检查杯子、取货单、餐边柜电话和入户门的掌心翻转、接触、腕部和收手。
+
+## FP12 · Mercer 住宅抓握与收手
+
+2026-12-29　[试玩、实机关键帧、测试命令与限制](FP12_Home.md)　测试机为 Windows x64，Blender 4.5.3 LTS，UE 5.9.0-61469031，D3D12。日常工作树测试前 HEAD `f81bae236c517919ffe9419e743b48dd5c5990d5`，主线测试前 HEAD `78e7fa6a2e26f5140e455537366179c252aac95a`。各工程日志目录为 `Saved/Verification/FP12/`。编译副本、导入、建模及两组几何回放日志统一保存在日常工作树。 原件与成品 SHA-256 见 Before.json、Delivery.json，后者清单自身 SHA-256 为 `d5f89b03538d011a31750ed8390a2333de39048ed4dba653b31fcc06178a8e70`。基线按原件附加，不在该清单内。
+
+**本轮实际执行**
+
+- FP12-01 · T0/T1。python Measure.py、Blender 后台 Fingers.py 与 Review.py、UE 的 ImportUE.py。见 Measure.txt、Make1.txt、Review1.txt、Import01.log 和 Import.json。20 次移杯数据汇总，48 组形态检查、3 张 Cycles 检查图，2 个独立 UE 包、20 个形态目标按清单核对。
+- FP12-02 · 编译与 T3。Tests/BuildEditor.ps1 实编，Build1.txt、Build2.txt、CBuild1.txt 成功。UE D3D12 -RenderOffscreen -nosound 执行 Tests/Prologue/CheckHome.py。日常 Play3.log、PIE_20261229_100053/Result.json 和主线 MainPlay1.log、PIE_20261229_100513/Result.json 各 16 项状态检查通过、23 张截图。Play1 的握杯截图采样跳帧已修正。两份最终日志在脚本前各有 13 条既有同类启动错误，单列未解决。
+- FP12-03 · T2。Blender 后台 Contact.py 回放 UE 实测轨迹。Replay2.json 记录接听前 6 帧穿入，调整横移结束时刻并重测。Replay3.json 与 MainReplay1.json 分别为 5577、5548 帧，所查源网格未检出相交，握点和指距达标。
+
+**历史测试复用**　FP11-01 的手模、夹单和分件门资产依据。两树修改前按 FP11 交付清单各匹配 39 项。原有动作记录仅作对照。
+
+**本轮未执行**　全量回归、医院动线、打包和音频验收。
+
+**待人工验收**　在正常速度下评价四种手势、手指贴合和放手时机。

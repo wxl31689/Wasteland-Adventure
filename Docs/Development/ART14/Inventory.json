@@ -1,0 +1,5854 @@
+{
+ "models": {
+  "SK_FP08_Mercer": {
+   "fbx": "ArtSource/Blender/Art14/TrayHand/SK_FP08_Mercer.fbx",
+   "group": "TrayHand",
+   "morphs": [
+    "Cup",
+    "Paper",
+    "Phone",
+    "Relax",
+    "Write"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Hands08/SK_FP08_Mercer",
+   "triangles": 53574,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP08_Mercer",
+   "uv": 1
+  },
+  "SK_FP09_Mercer": {
+   "fbx": "ArtSource/Blender/Art14/PoliceHand/SK_FP09_Mercer.fbx",
+   "group": "PoliceHand",
+   "morphs": [
+    "Cage",
+    "Cup",
+    "Fan",
+    "Hook",
+    "Paper",
+    "Phone",
+    "Relax",
+    "Slide",
+    "Tuck",
+    "Write"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Hands09/SK_FP09_Mercer",
+   "triangles": 53574,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP09_Mercer",
+   "uv": 1
+  },
+  "SK_FP13_Home": {
+   "fbx": "ArtSource/Blender/Art14/HomeHand/SK_FP13_Home.fbx",
+   "group": "HomeHand",
+   "morphs": [
+    "Below1",
+    "Below2",
+    "Below3",
+    "Cage",
+    "Catch",
+    "Cradle",
+    "Cup",
+    "CupLoad",
+    "CupTouch",
+    "Fan",
+    "Free",
+    "Hook",
+    "Knob",
+    "KnobLoad",
+    "KnobReady",
+    "KnobTouch",
+    "Loosen",
+    "Oppose1",
+    "Oppose2",
+    "Oppose3",
+    "Paper",
+    "Peel",
+    "Phone",
+    "PhoneLoad",
+    "PhoneTouch",
+    "PreHook1",
+    "PreHook2",
+    "PreHook3",
+    "PreKnob1",
+    "PreKnob2",
+    "PreKnob3",
+    "ReachNote1",
+    "ReachNote2",
+    "ReachNote3",
+    "Relax",
+    "Seat",
+    "Slide",
+    "Tuck",
+    "Unfold1",
+    "Unfold2",
+    "Unfold3",
+    "Wrap"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Hands13/SK_FP13_Home",
+   "triangles": 67430,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP13_Home",
+   "uv": 1
+  },
+  "SM_CH06_Central": {
+   "bounds_cm": [
+    [
+     -522.0,
+     -120.0,
+     0.0
+    ],
+    [
+     522.0,
+     20.0,
+     2319.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_Central.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Pane.MI_CH06_Pane",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Central",
+   "triangles": 28708,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Central",
+   "uv": 1
+  },
+  "SM_CH06_ClockTower": {
+   "bounds_cm": [
+    [
+     -636.0,
+     -194.0,
+     0.0
+    ],
+    [
+     636.0001,
+     754.5,
+     820.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_ClockTower.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_ClockTower",
+   "triangles": 22368,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_ClockTower",
+   "uv": 1
+  },
+  "SM_CH06_Coping": {
+   "bounds_cm": [
+    [
+     -3602.5002,
+     -1809.5,
+     25.0
+    ],
+    [
+     3602.5002,
+     1702.0001,
+     159.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_Coping.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Coping",
+   "triangles": 396,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Coping",
+   "uv": 1
+  },
+  "SM_CH06_EastGallery": {
+   "bounds_cm": [
+    [
+     -325.0,
+     -8.1,
+     0.0
+    ],
+    [
+     325.0,
+     708.1,
+     409.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_EastGallery.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_EastGallery",
+   "triangles": 3740,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastGallery",
+   "uv": 1
+  },
+  "SM_CH06_EastPortal": {
+   "bounds_cm": [
+    [
+     -48.0,
+     -1236.1,
+     0.0
+    ],
+    [
+     8.0,
+     1236.1,
+     408.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_EastPortal.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Pane.MI_CH06_Pane",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_EastPortal",
+   "triangles": 15308,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastPortal",
+   "uv": 1
+  },
+  "SM_CH06_EastReturn": {
+   "bounds_cm": [
+    [
+     -9.0,
+     -1752.0,
+     0.0
+    ],
+    [
+     74.0,
+     1752.0,
+     2200.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_EastReturn.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Pane.MI_CH06_Pane",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_EastReturn",
+   "triangles": 65420,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastReturn",
+   "uv": 1
+  },
+  "SM_CH06_EastWing": {
+   "bounds_cm": [
+    [
+     -2308.1001,
+     -1254.5,
+     0.0
+    ],
+    [
+     2341.0,
+     1242.0,
+     408.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_EastWing.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Pane.MI_CH06_Pane"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_EastWing",
+   "triangles": 45588,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastWing",
+   "uv": 1
+  },
+  "SM_CH06_Entry": {
+   "bounds_cm": [
+    [
+     -916.0,
+     -140.5,
+     0.0
+    ],
+    [
+     916.0,
+     631.0,
+     424.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_Entry.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Entry",
+   "triangles": 5536,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Entry",
+   "uv": 1
+  },
+  "SM_CH06_NorthReturn": {
+   "bounds_cm": [
+    [
+     -3622.0,
+     -9.0,
+     0.0
+    ],
+    [
+     3622.0002,
+     74.0,
+     2200.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_NorthReturn.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Pane.MI_CH06_Pane",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_NorthReturn",
+   "triangles": 140956,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_NorthReturn",
+   "uv": 1
+  },
+  "SM_CH06_Pavilion1": {
+   "bounds_cm": [
+    [
+     -422.0,
+     -124.0,
+     0.0
+    ],
+    [
+     422.0,
+     20.0,
+     2319.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_Pavilion1.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Pane.MI_CH06_Pane",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Pavilion1",
+   "triangles": 33552,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Pavilion1",
+   "uv": 1
+  },
+  "SM_CH06_Pavilion5": {
+   "bounds_cm": [
+    [
+     -422.0,
+     -124.0,
+     0.0
+    ],
+    [
+     422.0,
+     20.0,
+     2319.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_Pavilion5.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Pane.MI_CH06_Pane",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Pavilion5",
+   "triangles": 33108,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Pavilion5",
+   "uv": 1
+  },
+  "SM_CH06_Ward0": {
+   "bounds_cm": [
+    [
+     -622.0,
+     -74.0,
+     0.0
+    ],
+    [
+     622.0,
+     9.0,
+     2200.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_Ward0.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Pane.MI_CH06_Pane",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Ward0",
+   "triangles": 31536,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward0",
+   "uv": 1
+  },
+  "SM_CH06_Ward2": {
+   "bounds_cm": [
+    [
+     -572.0,
+     -74.0,
+     0.0
+    ],
+    [
+     572.0,
+     9.0,
+     2200.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_Ward2.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Pane.MI_CH06_Pane",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Ward2",
+   "triangles": 30784,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward2",
+   "uv": 1
+  },
+  "SM_CH06_Ward4": {
+   "bounds_cm": [
+    [
+     -572.0,
+     -74.0,
+     0.0
+    ],
+    [
+     572.0,
+     9.0,
+     2200.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_Ward4.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Pane.MI_CH06_Pane",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Ward4",
+   "triangles": 30904,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward4",
+   "uv": 1
+  },
+  "SM_CH06_Ward6": {
+   "bounds_cm": [
+    [
+     -622.0,
+     -74.0,
+     0.0
+    ],
+    [
+     622.0,
+     9.0,
+     2200.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_Ward6.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Pane.MI_CH06_Pane",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Ward6",
+   "triangles": 31740,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward6",
+   "uv": 1
+  },
+  "SM_CH06_WestGallery": {
+   "bounds_cm": [
+    [
+     -325.0,
+     -8.1,
+     0.0
+    ],
+    [
+     325.0,
+     1008.1,
+     409.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_WestGallery.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_WestGallery",
+   "triangles": 4372,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestGallery",
+   "uv": 1
+  },
+  "SM_CH06_WestPortal": {
+   "bounds_cm": [
+    [
+     -8.0,
+     -936.1,
+     0.0
+    ],
+    [
+     48.0,
+     936.1,
+     408.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_WestPortal.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Pane.MI_CH06_Pane",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_WestPortal",
+   "triangles": 12216,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestPortal",
+   "uv": 1
+  },
+  "SM_CH06_WestReturn": {
+   "bounds_cm": [
+    [
+     -74.0,
+     -1752.0,
+     0.0
+    ],
+    [
+     9.0,
+     1752.0,
+     2200.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_WestReturn.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Pane.MI_CH06_Pane",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_WestReturn",
+   "triangles": 65096,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestReturn",
+   "uv": 1
+  },
+  "SM_CH06_WestWing": {
+   "bounds_cm": [
+    [
+     -2141.0,
+     -954.5,
+     0.0
+    ],
+    [
+     2108.1001,
+     942.0,
+     408.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH06_WestWing.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Clay.MI_CH06_Clay",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Pane.MI_CH06_Pane"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_WestWing",
+   "triangles": 41204,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestWing",
+   "uv": 1
+  },
+  "SM_CH14_Breakfast": {
+   "bounds_cm": [
+    [
+     -54.6913,
+     9.0665,
+     77.9464
+    ],
+    [
+     57.3445,
+     51.3445,
+     92.9942
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Dressing/SM_CH14_Breakfast.fbx",
+   "group": "Dressing",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Glaze.M_CH14_Glaze",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Walnut.M_CH14_Walnut",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Steel.M_CH14_Steel",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Leather.M_CH14_Leather",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Canvas.M_CH14_Canvas"
+   ],
+   "original": null,
+   "triangles": 14720,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Breakfast",
+   "uv": 1
+  },
+  "SM_CH14_Clinic": {
+   "bounds_cm": [
+    [
+     -6292.5,
+     -790.9515,
+     0.0
+    ],
+    [
+     -3218.0,
+     226.75,
+     194.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Dressing/SM_CH14_Clinic.fbx",
+   "group": "Dressing",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Steel.M_CH14_Steel",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Leather.M_CH14_Leather",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Canvas.M_CH14_Canvas",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Glaze.M_CH14_Glaze",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Walnut.M_CH14_Walnut"
+   ],
+   "original": null,
+   "triangles": 60804,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Clinic",
+   "uv": 1
+  },
+  "SM_CH14_Desk": {
+   "bounds_cm": [
+    [
+     -378.5,
+     -651.3985,
+     0.0
+    ],
+    [
+     417.5,
+     627.75,
+     216.27
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Dressing/SM_CH14_Desk.fbx",
+   "group": "Dressing",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Glaze.M_CH14_Glaze",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Canvas.M_CH14_Canvas",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Leather.M_CH14_Leather",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Walnut.M_CH14_Walnut",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Steel.M_CH14_Steel",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Granite.M_CH14_Granite"
+   ],
+   "original": null,
+   "triangles": 22376,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Desk",
+   "uv": 1
+  },
+  "SM_CH14_Grounds": {
+   "bounds_cm": [
+    [
+     -1392.0201,
+     -1089.7617,
+     -7.9764
+    ],
+    [
+     1396.3705,
+     1086.8917,
+     224.3613
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH14_Grounds.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast"
+   ],
+   "original": null,
+   "triangles": 29184,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Grounds",
+   "uv": 1
+  },
+  "SM_CH14_House": {
+   "bounds_cm": [
+    [
+     -376.0,
+     -728.3986,
+     0.0
+    ],
+    [
+     352.71,
+     671.7296,
+     198.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Dressing/SM_CH14_House.fbx",
+   "group": "Dressing",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Glaze.M_CH14_Glaze",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Leather.M_CH14_Leather",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Steel.M_CH14_Steel",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Canvas.M_CH14_Canvas",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Walnut.M_CH14_Walnut",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Granite.M_CH14_Granite"
+   ],
+   "original": null,
+   "triangles": 27272,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_House",
+   "uv": 1
+  },
+  "SM_CH14_Infirmary": {
+   "bounds_cm": [
+    [
+     3366.1853,
+     -958.0,
+     -360.0
+    ],
+    [
+     6799.7002,
+     -330.25,
+     194.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Dressing/SM_CH14_Infirmary.fbx",
+   "group": "Dressing",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Steel.M_CH14_Steel",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Leather.M_CH14_Leather",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Canvas.M_CH14_Canvas",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Glaze.M_CH14_Glaze",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Walnut.M_CH14_Walnut"
+   ],
+   "original": null,
+   "triangles": 99294,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Infirmary",
+   "uv": 1
+  },
+  "SM_CH14_Lobby": {
+   "bounds_cm": [
+    [
+     -3264.0,
+     2272.0,
+     0.0
+    ],
+    [
+     3263.9998,
+     4859.9653,
+     465.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Dressing/SM_CH14_Lobby.fbx",
+   "group": "Dressing",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Walnut.M_CH14_Walnut",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Steel.M_CH14_Steel",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Canvas.M_CH14_Canvas",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Leather.M_CH14_Leather",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Glaze.M_CH14_Glaze"
+   ],
+   "original": null,
+   "triangles": 33268,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Lobby",
+   "uv": 1
+  },
+  "SM_CH14_Records": {
+   "bounds_cm": [
+    [
+     -282.0,
+     159.22,
+     0.0
+    ],
+    [
+     -114.0,
+     279.0,
+     125.3307
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Dressing/SM_CH14_Records.fbx",
+   "group": "Dressing",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Walnut.M_CH14_Walnut",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Steel.M_CH14_Steel",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Leather.M_CH14_Leather",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Canvas.M_CH14_Canvas",
+    "/Game/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Glaze.M_CH14_Glaze"
+   ],
+   "original": null,
+   "triangles": 9460,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Records",
+   "uv": 1
+  },
+  "SM_CH14_South": {
+   "bounds_cm": [
+    [
+     -1511.3458,
+     -6246.0708,
+     -5.0
+    ],
+    [
+     1513.0266,
+     -1967.1353,
+     407.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH14_South.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar"
+   ],
+   "original": null,
+   "triangles": 69192,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_South",
+   "uv": 1
+  },
+  "SM_CH14_Ward": {
+   "bounds_cm": [
+    [
+     -6587.8999,
+     -339.5,
+     1.0
+    ],
+    [
+     6981.0,
+     5124.5,
+     323.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Hospital/SM_CH14_Ward.fbx",
+   "group": "Hospital",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Cast.MI_CH06_Cast",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Iron.MI_CH06_Iron",
+    "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/MI_CH06_Ashlar.MI_CH06_Ashlar"
+   ],
+   "original": null,
+   "triangles": 11360,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Ward",
+   "uv": 1
+  },
+  "SM_CH_PR01_BankLamp": {
+   "bounds_cm": [
+    [
+     -16.46,
+     -16.17,
+     0.0
+    ],
+    [
+     16.46,
+     9.27,
+     38.5763
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_BankLamp.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_BankLamp",
+   "triangles": 15348,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_BankLamp",
+   "uv": 1
+  },
+  "SM_CH_PR01_CandleBox": {
+   "bounds_cm": [
+    [
+     -4.09,
+     -5.015,
+     0.0
+    ],
+    [
+     4.09,
+     5.0,
+     1.182
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_CandleBox.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_CandleBox",
+   "triangles": 23300,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_CandleBox",
+   "uv": 1
+  },
+  "SM_CH_PR01_CaseFolders": {
+   "bounds_cm": [
+    [
+     -18.8453,
+     -15.47,
+     0.0
+    ],
+    [
+     18.8453,
+     14.9517,
+     2.5105
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_CaseFolders.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_CaseFolders",
+   "triangles": 3984,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_CaseFolders",
+   "uv": 1
+  },
+  "SM_CH_PR01_CoffeeCup": {
+   "bounds_cm": [
+    [
+     -4.58,
+     -4.58,
+     0.0
+    ],
+    [
+     8.3199,
+     4.58,
+     9.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_CoffeeCup.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_CoffeeCup",
+   "triangles": 14380,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_CoffeeCup",
+   "uv": 2
+  },
+  "SM_CH_PR01_DeskPhone": {
+   "bounds_cm": [
+    [
+     -13.8953,
+     -9.5,
+     0.0
+    ],
+    [
+     18.6069,
+     10.3082,
+     14.9698
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_DeskPhone.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_DeskPhone",
+   "triangles": 11396,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_DeskPhone",
+   "uv": 2
+  },
+  "SM_CH_PR01_DutyDesk": {
+   "bounds_cm": [
+    [
+     -78.0,
+     -52.54,
+     0.0
+    ],
+    [
+     78.0,
+     52.5,
+     83.5
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       55.5,
+       1.0,
+       38.25
+      ],
+      [
+       39.0,
+       94.0,
+       76.5
+      ]
+     ],
+     [
+      [
+       -55.5,
+       1.0,
+       38.25
+      ],
+      [
+       39.0,
+       94.0,
+       76.5
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.0,
+       80.0
+      ],
+      [
+       156.0,
+       105.0,
+       7.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.0,
+       70.0
+      ],
+      [
+       70.0,
+       92.0,
+       13.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       40.0,
+       40.0
+      ],
+      [
+       71.0,
+       10.0,
+       57.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 5
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_DutyDesk.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_DutyDesk",
+   "triangles": 14796,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_DutyDesk",
+   "uv": 1
+  },
+  "SM_CH_PR01_DutyLedger": {
+   "bounds_cm": [
+    [
+     -23.5,
+     -18.2283,
+     0.0
+    ],
+    [
+     23.5,
+     15.5,
+     2.4047
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_DutyLedger.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_DutyLedger",
+   "triangles": 13384,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_DutyLedger",
+   "uv": 1
+  },
+  "SM_CH_PR01_EighthCandle": {
+   "bounds_cm": [
+    [
+     -0.3648,
+     -3.975,
+     0.0056
+    ],
+    [
+     0.3648,
+     4.4733,
+     0.7346
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_EighthCandle.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_EighthCandle",
+   "triangles": 3220,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_EighthCandle",
+   "uv": 1
+  },
+  "SM_CH_PR01_FountainPen": {
+   "bounds_cm": [
+    [
+     -0.602,
+     -7.34,
+     -0.009
+    ],
+    [
+     0.602,
+     6.61,
+     1.284
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_FountainPen.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_FountainPen",
+   "triangles": 2484,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_FountainPen",
+   "uv": 1
+  },
+  "SM_CH_PR01_PickupSlip": {
+   "bounds_cm": [
+    [
+     -8.0,
+     -4.2,
+     0.0197
+    ],
+    [
+     8.0,
+     4.2,
+     0.4169
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_PickupSlip.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_PickupSlip",
+   "triangles": 1032,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_PickupSlip",
+   "uv": 1
+  },
+  "SM_CH_PR01_PlaceSetting": {
+   "bounds_cm": [
+    [
+     -17.2683,
+     -11.61,
+     -0.0044
+    ],
+    [
+     14.75,
+     11.61,
+     2.1621
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_PlaceSetting.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_PlaceSetting",
+   "triangles": 14500,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_PlaceSetting",
+   "uv": 1
+  },
+  "SM_CH_PR01_RoundTable": {
+   "bounds_cm": [
+    [
+     -85.0,
+     -85.0,
+     0.0
+    ],
+    [
+     85.0,
+     85.0,
+     78.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       75.0,
+       0.0,
+       71.0
+      ],
+      [
+       15.0,
+       57.446,
+       14.0
+      ]
+     ],
+     [
+      [
+       60.0,
+       0.0,
+       71.0
+      ],
+      [
+       15.0,
+       109.545,
+       14.0
+      ]
+     ],
+     [
+      [
+       45.0,
+       0.0,
+       71.0
+      ],
+      [
+       15.0,
+       137.477,
+       14.0
+      ]
+     ],
+     [
+      [
+       30.0,
+       0.0,
+       71.0
+      ],
+      [
+       15.0,
+       154.919,
+       14.0
+      ]
+     ],
+     [
+      [
+       15.0,
+       0.0,
+       71.0
+      ],
+      [
+       15.0,
+       165.227,
+       14.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.0,
+       71.0
+      ],
+      [
+       15.0,
+       169.706,
+       14.0
+      ]
+     ],
+     [
+      [
+       -15.0,
+       0.0,
+       71.0
+      ],
+      [
+       15.0,
+       165.227,
+       14.0
+      ]
+     ],
+     [
+      [
+       -30.0,
+       0.0,
+       71.0
+      ],
+      [
+       15.0,
+       154.919,
+       14.0
+      ]
+     ],
+     [
+      [
+       -45.0,
+       0.0,
+       71.0
+      ],
+      [
+       15.0,
+       137.477,
+       14.0
+      ]
+     ],
+     [
+      [
+       -60.0,
+       0.0,
+       71.0
+      ],
+      [
+       15.0,
+       109.545,
+       14.0
+      ]
+     ],
+     [
+      [
+       -75.0,
+       0.0,
+       71.0
+      ],
+      [
+       15.0,
+       57.446,
+       14.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.0,
+       6.0
+      ],
+      [
+       48.0,
+       48.0,
+       12.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.0,
+       36.0
+      ],
+      [
+       23.0,
+       23.0,
+       59.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 13
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_RoundTable.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_RoundTable",
+   "triangles": 39220,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_RoundTable",
+   "uv": 1
+  },
+  "SM_CH_PR01_SpindleChair": {
+   "bounds_cm": [
+    [
+     -22.5,
+     -23.2744,
+     0.0
+    ],
+    [
+     22.5,
+     26.45,
+     96.6
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       23.5
+      ],
+      [
+       42.0,
+       43.0,
+       47.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       21.0,
+       70.0
+      ],
+      [
+       36.0,
+       6.0,
+       44.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 2
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_SpindleChair.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_SpindleChair",
+   "triangles": 15928,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_SpindleChair",
+   "uv": 1
+  },
+  "SM_CH_PR01_ThreadAndCloth": {
+   "bounds_cm": [
+    [
+     -10.6793,
+     -8.6128,
+     0.0053
+    ],
+    [
+     10.68,
+     8.6192,
+     6.8125
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_ThreadAndCloth.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_ThreadAndCloth",
+   "triangles": 31660,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_ThreadAndCloth",
+   "uv": 1
+  },
+  "SM_CH_PR01_Toast": {
+   "bounds_cm": [
+    [
+     -5.3178,
+     -5.6689,
+     -0.01
+    ],
+    [
+     5.308,
+     6.4889,
+     2.3197
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_Toast.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_Toast",
+   "triangles": 5906,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_Toast",
+   "uv": 1
+  },
+  "SM_CH_PR01_WritingPad": {
+   "bounds_cm": [
+    [
+     -40.5,
+     -27.0,
+     0.0
+    ],
+    [
+     40.5,
+     27.0,
+     1.2165
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_CH_PR01_WritingPad.fbx",
+   "group": "Props",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/MI_CH_PR01.MI_CH_PR01"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_WritingPad",
+   "triangles": 4740,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_WritingPad",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Ceiling": {
+   "bounds_cm": [
+    [
+     -439.0,
+     -782.0,
+     294.0
+    ],
+    [
+     439.0,
+     712.0,
+     334.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       -35.0,
+       327.0
+      ],
+      [
+       860.0,
+       1470.0,
+       14.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Ceiling.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Ceiling",
+   "triangles": 2300,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Ceiling",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_ChildCorner": {
+   "bounds_cm": [
+    [
+     -88.0,
+     -28.4,
+     0.0
+    ],
+    [
+     88.0,
+     23.0,
+     95.4262
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       33.5
+      ],
+      [
+       176.0,
+       46.0,
+       67.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_ChildCorner.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_ChildCorner",
+   "triangles": 14284,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_ChildCorner",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_CoatTree": {
+   "bounds_cm": [
+    [
+     -41.7984,
+     -28.1481,
+     0.0
+    ],
+    [
+     41.7984,
+     28.1481,
+     189.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       86.0
+      ],
+      [
+       51.0,
+       45.0,
+       172.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_CoatTree.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_CoatTree",
+   "triangles": 9116,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_CoatTree",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_CoffeeTable": {
+   "bounds_cm": [
+    [
+     -69.0,
+     -32.0,
+     0.0
+    ],
+    [
+     69.0,
+     32.0,
+     69.2721
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       22.0
+      ],
+      [
+       137.0,
+       64.0,
+       44.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_CoffeeTable.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_CoffeeTable",
+   "triangles": 6796,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_CoffeeTable",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Cookware": {
+   "bounds_cm": [
+    [
+     -78.0,
+     -14.0,
+     119.0
+    ],
+    [
+     78.0,
+     8.0,
+     205.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Cookware.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Cookware",
+   "triangles": 8864,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Cookware",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_DiningBulb": {
+   "bounds_cm": [
+    [
+     -7.0,
+     -7.0,
+     209.32
+    ],
+    [
+     7.0,
+     7.0,
+     226.68
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_DiningBulb.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/M_CH_PR02_Lit.M_CH_PR02_Lit"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_DiningBulb",
+   "triangles": 528,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_DiningBulb",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_DiningLamp": {
+   "bounds_cm": [
+    [
+     -25.56,
+     -25.56,
+     201.0
+    ],
+    [
+     25.56,
+     25.56,
+     320.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_DiningLamp.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_DiningLamp",
+   "triangles": 7144,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_DiningLamp",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_DiningWindow": {
+   "bounds_cm": [
+    [
+     -141.0,
+     -29.6662,
+     62.5055
+    ],
+    [
+     141.0,
+     8.5,
+     272.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       4.0,
+       173.0
+      ],
+      [
+       212.0,
+       6.0,
+       158.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_DiningWindow.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_DiningWindow",
+   "triangles": 20850,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_DiningWindow",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_DiningWindowView": {
+   "bounds_cm": [
+    [
+     -113.0,
+     10.7,
+     86.5
+    ],
+    [
+     113.0,
+     17.5,
+     259.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_DiningWindowView.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/M_CH_PR02_Lit.M_CH_PR02_Lit"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_DiningWindowView",
+   "triangles": 5092,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_DiningWindowView",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_East": {
+   "bounds_cm": [
+    [
+     -430.0,
+     -5.0,
+     0.0
+    ],
+    [
+     430.0,
+     12.0,
+     320.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       307.75,
+       6.0,
+       160.0
+      ],
+      [
+       244.5,
+       12.0,
+       320.0
+      ]
+     ],
+     [
+      [
+       30.0,
+       6.0,
+       44.5
+      ],
+      [
+       311.0,
+       12.0,
+       89.0
+      ]
+     ],
+     [
+      [
+       30.0,
+       6.0,
+       283.5
+      ],
+      [
+       311.0,
+       12.0,
+       73.0
+      ]
+     ],
+     [
+      [
+       -277.75,
+       6.0,
+       160.0
+      ],
+      [
+       304.5,
+       12.0,
+       320.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 4
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_East.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_East",
+   "triangles": 10168,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_East",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Entry": {
+   "bounds_cm": [
+    [
+     -430.0,
+     -5.0,
+     0.0
+    ],
+    [
+     430.0,
+     12.0,
+     320.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       243.5,
+       6.0,
+       160.0
+      ],
+      [
+       373.0,
+       12.0,
+       320.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       6.0,
+       276.0
+      ],
+      [
+       114.0,
+       12.0,
+       88.0
+      ]
+     ],
+     [
+      [
+       -243.5,
+       6.0,
+       160.0
+      ],
+      [
+       373.0,
+       12.0,
+       320.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 3
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Entry.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Entry",
+   "triangles": 9008,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Entry",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_EntryRug": {
+   "bounds_cm": [
+    [
+     -93.5,
+     -132.5,
+     0.0
+    ],
+    [
+     93.5,
+     132.5,
+     1.2517
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_EntryRug.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_EntryRug",
+   "triangles": 188,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_EntryRug",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_EntryShelf": {
+   "bounds_cm": [
+    [
+     -91.0,
+     -27.9,
+     0.0
+    ],
+    [
+     91.0,
+     38.0,
+     202.5
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       41.0
+      ],
+      [
+       182.0,
+       45.0,
+       82.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_EntryShelf.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_EntryShelf",
+   "triangles": 14368,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_EntryShelf",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_FamilyWall": {
+   "bounds_cm": [
+    [
+     -114.5,
+     -14.56,
+     123.0
+    ],
+    [
+     114.5,
+     2.5,
+     232.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_FamilyWall.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_FamilyWall",
+   "triangles": 7668,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_FamilyWall",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Floor": {
+   "bounds_cm": [
+    [
+     -430.0,
+     -770.0,
+     -11.25
+    ],
+    [
+     430.0,
+     700.0,
+     0.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       -35.0,
+       -6.0
+      ],
+      [
+       860.0,
+       1470.0,
+       12.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Floor.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Floor",
+   "triangles": 53940,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Floor",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_FloorLamp": {
+   "bounds_cm": [
+    [
+     -28.7,
+     -28.7,
+     0.0
+    ],
+    [
+     28.7,
+     28.7,
+     167.6894
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_FloorLamp.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_FloorLamp",
+   "triangles": 3268,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_FloorLamp",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_FloorLight": {
+   "bounds_cm": [
+    [
+     -6.0,
+     -6.0,
+     136.56
+    ],
+    [
+     6.0,
+     6.0,
+     151.44
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_FloorLight.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/M_CH_PR02_Lit.M_CH_PR02_Lit"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_FloorLight",
+   "triangles": 528,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_FloorLight",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Fridge": {
+   "bounds_cm": [
+    [
+     -48.0,
+     -53.39,
+     0.0
+    ],
+    [
+     48.0,
+     43.0,
+     184.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       92.0
+      ],
+      [
+       94.0,
+       87.0,
+       184.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Fridge.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Fridge",
+   "triangles": 912,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Fridge",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_FrontDoor": {
+   "bounds_cm": [
+    [
+     -68.0,
+     -11.7,
+     -1.0
+    ],
+    [
+     68.0,
+     9.0,
+     237.5
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       4.0,
+       116.0
+      ],
+      [
+       114.0,
+       9.0,
+       232.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_FrontDoor.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_FrontDoor",
+   "triangles": 3924,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_FrontDoor",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Gallery": {
+   "bounds_cm": [
+    [
+     -345.5,
+     -25.5379,
+     0.01
+    ],
+    [
+     371.0,
+     1.0,
+     235.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Gallery.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Gallery",
+   "triangles": 9212,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Gallery",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Hamper": {
+   "bounds_cm": [
+    [
+     -30.6245,
+     -30.3128,
+     0.0
+    ],
+    [
+     30.6245,
+     30.7294,
+     57.5
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       22.0
+      ],
+      [
+       47.0,
+       48.0,
+       44.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Hamper.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Hamper",
+   "triangles": 15574,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Hamper",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Hutch": {
+   "bounds_cm": [
+    [
+     -109.0,
+     -33.9,
+     0.0
+    ],
+    [
+     109.0,
+     28.5,
+     208.5
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       43.0
+      ],
+      [
+       218.0,
+       57.0,
+       86.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       5.0,
+       149.0
+      ],
+      [
+       214.0,
+       43.0,
+       119.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 2
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Hutch.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Hutch",
+   "triangles": 23548,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Hutch",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Joinery": {
+   "bounds_cm": [
+    [
+     -124.0,
+     -10.5,
+     0.0
+    ],
+    [
+     124.0,
+     110.0,
+     253.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       -113.0,
+       55.0,
+       121.0
+      ],
+      [
+       6.0,
+       110.0,
+       241.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Joinery.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Joinery",
+   "triangles": 2032,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Joinery",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_KitchenGlobe": {
+   "bounds_cm": [
+    [
+     -23.0,
+     -23.0,
+     295.0
+    ],
+    [
+     23.0,
+     23.0,
+     319.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_KitchenGlobe.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/M_CH_PR02_Lit.M_CH_PR02_Lit"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_KitchenGlobe",
+   "triangles": 2208,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenGlobe",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_KitchenLamp": {
+   "bounds_cm": [
+    [
+     -25.0,
+     -25.0,
+     310.0
+    ],
+    [
+     25.0,
+     25.0,
+     320.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_KitchenLamp.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_KitchenLamp",
+   "triangles": 444,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenLamp",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_KitchenMat": {
+   "bounds_cm": [
+    [
+     -81.0,
+     -33.0,
+     0.0
+    ],
+    [
+     81.0,
+     33.0,
+     1.3092
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_KitchenMat.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_KitchenMat",
+   "triangles": 188,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenMat",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_KitchenOpening": {
+   "bounds_cm": [
+    [
+     -430.0,
+     -5.0,
+     0.0
+    ],
+    [
+     430.0,
+     17.0,
+     320.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       273.25,
+       6.0,
+       160.0
+      ],
+      [
+       313.5,
+       12.0,
+       320.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       6.0,
+       283.5
+      ],
+      [
+       233.0,
+       12.0,
+       73.0
+      ]
+     ],
+     [
+      [
+       -273.25,
+       6.0,
+       160.0
+      ],
+      [
+       313.5,
+       12.0,
+       320.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 3
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_KitchenOpening.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_KitchenOpening",
+   "triangles": 15516,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenOpening",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_KitchenWindow": {
+   "bounds_cm": [
+    [
+     -190.5,
+     -24.0146,
+     57.5055
+    ],
+    [
+     190.5,
+     8.5,
+     267.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       4.0,
+       168.0
+      ],
+      [
+       311.0,
+       6.0,
+       158.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_KitchenWindow.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_KitchenWindow",
+   "triangles": 20902,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenWindow",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_KitchenWindowView": {
+   "bounds_cm": [
+    [
+     -162.5,
+     10.7,
+     81.5
+    ],
+    [
+     162.5,
+     17.5,
+     254.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_KitchenWindowView.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/M_CH_PR02_Lit.M_CH_PR02_Lit"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_KitchenWindowView",
+   "triangles": 5092,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenWindowView",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Landscape": {
+   "bounds_cm": [
+    [
+     -74.5,
+     -2.1,
+     140.0
+    ],
+    [
+     74.5,
+     1.0,
+     230.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Landscape.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Landscape",
+   "triangles": 964,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Landscape",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Left": {
+   "bounds_cm": [
+    [
+     -735.0,
+     -5.0,
+     0.0
+    ],
+    [
+     735.0,
+     12.0,
+     320.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       625.0,
+       6.0,
+       160.0
+      ],
+      [
+       220.0,
+       12.0,
+       320.0
+      ]
+     ],
+     [
+      [
+       403.0,
+       6.0,
+       43.5
+      ],
+      [
+       224.0,
+       12.0,
+       87.0
+      ]
+     ],
+     [
+      [
+       403.0,
+       6.0,
+       286.5
+      ],
+      [
+       224.0,
+       12.0,
+       67.0
+      ]
+     ],
+     [
+      [
+       -222.0,
+       6.0,
+       160.0
+      ],
+      [
+       1026.0,
+       12.0,
+       320.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 4
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Left.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Left",
+   "triangles": 15732,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Left",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_LivingWindow": {
+   "bounds_cm": [
+    [
+     -147.0,
+     -23.6703,
+     55.5055
+    ],
+    [
+     147.0,
+     8.5,
+     273.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       4.0,
+       170.0
+      ],
+      [
+       224.0,
+       6.0,
+       166.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_LivingWindow.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_LivingWindow",
+   "triangles": 20878,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_LivingWindow",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_LivingWindowView": {
+   "bounds_cm": [
+    [
+     -119.0,
+     10.7,
+     79.5
+    ],
+    [
+     119.0,
+     17.5,
+     260.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_LivingWindowView.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/M_CH_PR02_Lit.M_CH_PR02_Lit"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_LivingWindowView",
+   "triangles": 5092,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_LivingWindowView",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_QuiltRack": {
+   "bounds_cm": [
+    [
+     -68.0,
+     -18.5,
+     0.0
+    ],
+    [
+     68.0,
+     18.5,
+     198.45
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       88.0
+      ],
+      [
+       136.0,
+       36.0,
+       176.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_QuiltRack.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_QuiltRack",
+   "triangles": 15068,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_QuiltRack",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Radio": {
+   "bounds_cm": [
+    [
+     -34.3488,
+     -16.0,
+     0.0
+    ],
+    [
+     30.0,
+     10.5,
+     66.1744
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Radio.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Radio",
+   "triangles": 1468,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Radio",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Range": {
+   "bounds_cm": [
+    [
+     -120.0,
+     -45.0,
+     0.0
+    ],
+    [
+     120.0,
+     38.0,
+     247.5
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       82.0,
+       0.0,
+       42.0
+      ],
+      [
+       76.0,
+       76.0,
+       84.0
+      ]
+     ],
+     [
+      [
+       -82.0,
+       0.0,
+       42.0
+      ],
+      [
+       76.0,
+       76.0,
+       84.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.0,
+       42.0
+      ],
+      [
+       85.0,
+       75.0,
+       84.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 3
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Range.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Range",
+   "triangles": 26656,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Range",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Right": {
+   "bounds_cm": [
+    [
+     -735.0,
+     -5.0,
+     0.0
+    ],
+    [
+     735.0,
+     12.0,
+     320.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       358.0,
+       6.0,
+       160.0
+      ],
+      [
+       754.0,
+       12.0,
+       320.0
+      ]
+     ],
+     [
+      [
+       -125.0,
+       6.0,
+       47.0
+      ],
+      [
+       212.0,
+       12.0,
+       94.0
+      ]
+     ],
+     [
+      [
+       -125.0,
+       6.0,
+       286.0
+      ],
+      [
+       212.0,
+       12.0,
+       68.0
+      ]
+     ],
+     [
+      [
+       -483.0,
+       6.0,
+       160.0
+      ],
+      [
+       504.0,
+       12.0,
+       320.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 4
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Right.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Right",
+   "triangles": 15920,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Right",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Runner": {
+   "bounds_cm": [
+    [
+     -91.0,
+     -189.043,
+     0.0
+    ],
+    [
+     91.0,
+     189.043,
+     1.4366
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Runner.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Runner",
+   "triangles": 12220,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Runner",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Sewing": {
+   "bounds_cm": [
+    [
+     -99.5,
+     -38.9767,
+     0.0
+    ],
+    [
+     99.5,
+     34.0,
+     127.5
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       40.0
+      ],
+      [
+       198.0,
+       68.0,
+       80.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Sewing.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Sewing",
+   "triangles": 7312,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Sewing",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Sideboard": {
+   "bounds_cm": [
+    [
+     -169.0,
+     -39.9,
+     0.0
+    ],
+    [
+     169.0,
+     34.5,
+     114.5
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       41.75
+      ],
+      [
+       338.0,
+       69.0,
+       83.5
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Sideboard.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Sideboard",
+   "triangles": 15976,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Sideboard",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Sink": {
+   "bounds_cm": [
+    [
+     -169.0,
+     -40.9,
+     0.0
+    ],
+    [
+     169.0,
+     35.5,
+     114.6431
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       42.5
+      ],
+      [
+       338.0,
+       71.0,
+       85.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Sink.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Sink",
+   "triangles": 19780,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Sink",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Sofa": {
+   "bounds_cm": [
+    [
+     -151.0,
+     -43.5,
+     0.0
+    ],
+    [
+     151.0,
+     43.8168,
+     103.1672
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       25.0
+      ],
+      [
+       301.0,
+       82.0,
+       50.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       30.0,
+       75.0
+      ],
+      [
+       278.0,
+       23.0,
+       50.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 2
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Sofa.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Sofa",
+   "triangles": 5880,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Sofa",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Stool": {
+   "bounds_cm": [
+    [
+     -22.0,
+     -22.0,
+     0.3437
+    ],
+    [
+     22.0,
+     22.0,
+     50.5
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       25.0
+      ],
+      [
+       34.0,
+       34.0,
+       50.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Stool.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Stool",
+   "triangles": 912,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Stool",
+   "uv": 1
+  },
+  "SM_CH_PR02_H_Towel": {
+   "bounds_cm": [
+    [
+     -29.4,
+     -5.0997,
+     25.6463
+    ],
+    [
+     29.4,
+     4.0,
+     78.3586
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Towel.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Towel",
+   "triangles": 1568,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Towel",
+   "uv": 1
+  },
+  "SM_CH_PR02_IronRadiator": {
+   "bounds_cm": [
+    [
+     -73.0,
+     -11.22,
+     0.0
+    ],
+    [
+     77.85,
+     18.0,
+     79.8371
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       37.0
+      ],
+      [
+       138.0,
+       23.0,
+       74.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_IronRadiator.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_IronRadiator",
+   "triangles": 8644,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_IronRadiator",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_ArchiveBox": {
+   "bounds_cm": [
+    [
+     -29.5,
+     -21.5,
+     0.0
+    ],
+    [
+     29.5,
+     20.5,
+     34.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_ArchiveBox.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_ArchiveBox",
+   "triangles": 872,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_ArchiveBox",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Bell": {
+   "bounds_cm": [
+    [
+     -63.0,
+     -10.5,
+     0.0
+    ],
+    [
+     9.17,
+     10.5,
+     21.9855
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Bell.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Bell",
+   "triangles": 3976,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Bell",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Bench": {
+   "bounds_cm": [
+    [
+     -158.5,
+     -28.5,
+     0.0
+    ],
+    [
+     158.5,
+     42.3552,
+     94.7103
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       24.0
+      ],
+      [
+       317.0,
+       54.0,
+       48.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       29.0,
+       71.0
+      ],
+      [
+       317.0,
+       13.0,
+       46.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 2
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Bench.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Bench",
+   "triangles": 4860,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Bench",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_BenchWindow": {
+   "bounds_cm": [
+    [
+     -146.0,
+     -23.0,
+     90.0
+    ],
+    [
+     146.0,
+     8.5,
+     266.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       4.0,
+       175.0
+      ],
+      [
+       264.0,
+       6.0,
+       158.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_BenchWindow.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_BenchWindow",
+   "triangles": 6048,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_BenchWindow",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_BenchWindowView": {
+   "bounds_cm": [
+    [
+     -139.0,
+     10.7,
+     88.5
+    ],
+    [
+     139.0,
+     17.5,
+     261.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_BenchWindowView.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/M_CH_PR02_Lit.M_CH_PR02_Lit"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_BenchWindowView",
+   "triangles": 5092,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_BenchWindowView",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Ceiling": {
+   "bounds_cm": [
+    [
+     -451.0,
+     -842.0001,
+     318.0
+    ],
+    [
+     451.0,
+     652.0,
+     334.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       -95.0,
+       327.0
+      ],
+      [
+       884.0,
+       1470.0,
+       14.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Ceiling.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Ceiling",
+   "triangles": 1804,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Ceiling",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Clock": {
+   "bounds_cm": [
+    [
+     -20.0,
+     -4.36,
+     211.0
+    ],
+    [
+     20.0,
+     2.5,
+     251.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Clock.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Clock",
+   "triangles": 4992,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Clock",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Cooler": {
+   "bounds_cm": [
+    [
+     -26.0,
+     -34.5,
+     0.0
+    ],
+    [
+     26.0,
+     24.5,
+     150.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       74.0
+      ],
+      [
+       50.0,
+       47.0,
+       148.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Cooler.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Cooler",
+   "triangles": 4456,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Cooler",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_CounterFiles": {
+   "bounds_cm": [
+    [
+     -72.2211,
+     -17.2987,
+     0.0
+    ],
+    [
+     31.0,
+     17.0,
+     27.3634
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_CounterFiles.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_CounterFiles",
+   "triangles": 3064,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_CounterFiles",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Dispatch": {
+   "bounds_cm": [
+    [
+     -167.75,
+     -43.4,
+     0.0
+    ],
+    [
+     112.5,
+     38.0,
+     181.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       42.0
+      ],
+      [
+       225.0,
+       76.0,
+       84.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.0,
+       106.0
+      ],
+      [
+       201.0,
+       48.0,
+       43.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 2
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Dispatch.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Dispatch",
+   "triangles": 14644,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Dispatch",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_East": {
+   "bounds_cm": [
+    [
+     -442.0,
+     -5.0,
+     0.0
+    ],
+    [
+     442.0,
+     12.0,
+     320.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       298.75,
+       6.0,
+       160.0
+      ],
+      [
+       286.5,
+       12.0,
+       320.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       6.0,
+       44.5
+      ],
+      [
+       311.0,
+       12.0,
+       89.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       6.0,
+       283.5
+      ],
+      [
+       311.0,
+       12.0,
+       73.0
+      ]
+     ],
+     [
+      [
+       -298.75,
+       6.0,
+       160.0
+      ],
+      [
+       286.5,
+       12.0,
+       320.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 4
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_East.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_East",
+   "triangles": 5280,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_East",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Entry": {
+   "bounds_cm": [
+    [
+     -442.0,
+     -5.0,
+     0.0
+    ],
+    [
+     442.0,
+     12.0,
+     320.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       266.5,
+       6.0,
+       160.0
+      ],
+      [
+       351.0,
+       12.0,
+       320.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       6.0,
+       279.5
+      ],
+      [
+       182.0,
+       12.0,
+       81.0
+      ]
+     ],
+     [
+      [
+       -266.5,
+       6.0,
+       160.0
+      ],
+      [
+       351.0,
+       12.0,
+       320.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 3
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Entry.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Entry",
+   "triangles": 4496,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Entry",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Equipment": {
+   "bounds_cm": [
+    [
+     -76.0,
+     -36.4,
+     0.0
+    ],
+    [
+     76.0,
+     31.0,
+     143.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       42.5
+      ],
+      [
+       152.0,
+       62.0,
+       85.0
+      ]
+     ],
+     [
+      [
+       32.0,
+       0.0,
+       110.0
+      ],
+      [
+       34.0,
+       34.0,
+       50.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 2
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Equipment.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Equipment",
+   "triangles": 15316,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Equipment",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Extinguisher": {
+   "bounds_cm": [
+    [
+     -21.5,
+     -26.14,
+     79.0
+    ],
+    [
+     21.5,
+     3.5,
+     167.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Extinguisher.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Extinguisher",
+   "triangles": 1224,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Extinguisher",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Filing": {
+   "bounds_cm": [
+    [
+     -36.3,
+     -27.4,
+     0.0
+    ],
+    [
+     36.3,
+     22.5,
+     187.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       93.5
+      ],
+      [
+       72.0,
+       45.0,
+       187.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Filing.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Filing",
+   "triangles": 4420,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Filing",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Floor": {
+   "bounds_cm": [
+    [
+     -442.0,
+     -830.0001,
+     -11.25
+    ],
+    [
+     442.0,
+     640.0,
+     0.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       -95.0,
+       -6.0
+      ],
+      [
+       884.0,
+       1470.0,
+       12.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Floor.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Floor",
+   "triangles": 16536,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Floor",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Fluorescent": {
+   "bounds_cm": [
+    [
+     -101.0,
+     -25.0,
+     270.5
+    ],
+    [
+     101.0,
+     25.0,
+     319.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Fluorescent.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Fluorescent",
+   "triangles": 1296,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Fluorescent",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_FrontDoor": {
+   "bounds_cm": [
+    [
+     -102.0,
+     -11.7,
+     -1.0
+    ],
+    [
+     102.0,
+     9.0,
+     244.5
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       4.0,
+       119.5
+      ],
+      [
+       182.0,
+       9.0,
+       239.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_FrontDoor.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_FrontDoor",
+   "triangles": 7096,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_FrontDoor",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Keycase": {
+   "bounds_cm": [
+    [
+     -66.0,
+     -7.64,
+     103.5
+    ],
+    [
+     66.0,
+     4.0,
+     208.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Keycase.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Keycase",
+   "triangles": 8708,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Keycase",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Left": {
+   "bounds_cm": [
+    [
+     -735.0,
+     -5.0,
+     0.0
+    ],
+    [
+     735.0,
+     12.0,
+     320.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       6.0,
+       160.0
+      ],
+      [
+       1470.0,
+       12.0,
+       320.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Left.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Left",
+   "triangles": 5736,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Left",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Locker": {
+   "bounds_cm": [
+    [
+     -36.0,
+     -33.0,
+     0.0
+    ],
+    [
+     36.0,
+     27.5,
+     188.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       94.0
+      ],
+      [
+       72.0,
+       58.0,
+       188.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Locker.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Locker",
+   "triangles": 1652,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Locker",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Maps": {
+   "bounds_cm": [
+    [
+     -67.0,
+     -2.1,
+     99.0
+    ],
+    [
+     67.0,
+     1.0,
+     247.0
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Maps.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Maps",
+   "triangles": 964,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Maps",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Notice": {
+   "bounds_cm": [
+    [
+     -151.0,
+     -9.44,
+     95.5
+    ],
+    [
+     151.0,
+     3.5,
+     242.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Notice.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Notice",
+   "triangles": 2932,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Notice",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_NoticeEast": {
+   "bounds_cm": [
+    [
+     -71.5,
+     -2.1,
+     106.5
+    ],
+    [
+     71.5,
+     1.0,
+     235.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_NoticeEast.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_NoticeEast",
+   "triangles": 964,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_NoticeEast",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Palm": {
+   "bounds_cm": [
+    [
+     -52.0148,
+     -56.4575,
+     0.0
+    ],
+    [
+     63.2327,
+     57.0957,
+     102.635
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Palm.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Palm",
+   "triangles": 9084,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Palm",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_PublicDesk": {
+   "bounds_cm": [
+    [
+     -118.0,
+     -32.9,
+     0.0
+    ],
+    [
+     118.0,
+     27.5,
+     132.1272
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       52.0
+      ],
+      [
+       236.0,
+       55.0,
+       104.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_PublicDesk.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_PublicDesk",
+   "triangles": 8272,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_PublicDesk",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Queue": {
+   "bounds_cm": [
+    [
+     -175.0,
+     -340.0,
+     0.0
+    ],
+    [
+     175.0,
+     -121.0,
+     101.9
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       158.0,
+       -230.0,
+       47.0
+      ],
+      [
+       7.0,
+       187.0,
+       94.0
+      ]
+     ],
+     [
+      [
+       -158.0,
+       -230.0,
+       47.0
+      ],
+      [
+       7.0,
+       187.0,
+       94.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 2
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Queue.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Queue",
+   "triangles": 5016,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Queue",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_ReceptionMat": {
+   "bounds_cm": [
+    [
+     -123.0,
+     -69.5,
+     0.0
+    ],
+    [
+     123.0,
+     69.5,
+     1.9369
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_ReceptionMat.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_ReceptionMat",
+   "triangles": 500,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_ReceptionMat",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_RecordsWindow": {
+   "bounds_cm": [
+    [
+     -169.5,
+     -23.0,
+     83.0
+    ],
+    [
+     169.5,
+     8.5,
+     259.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       4.0,
+       168.0
+      ],
+      [
+       311.0,
+       6.0,
+       158.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_RecordsWindow.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_RecordsWindow",
+   "triangles": 6048,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_RecordsWindow",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_RecordsWindowView": {
+   "bounds_cm": [
+    [
+     -162.5,
+     10.7,
+     81.5
+    ],
+    [
+     162.5,
+     17.5,
+     254.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_RecordsWindowView.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/M_CH_PR02_Lit.M_CH_PR02_Lit"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_RecordsWindowView",
+   "triangles": 5092,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_RecordsWindowView",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Right": {
+   "bounds_cm": [
+    [
+     -735.0,
+     -5.0,
+     0.0
+    ],
+    [
+     735.0,
+     12.0,
+     320.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       572.0,
+       6.0,
+       160.0
+      ],
+      [
+       326.0,
+       12.0,
+       320.0
+      ]
+     ],
+     [
+      [
+       309.0,
+       6.0,
+       48.0
+      ],
+      [
+       200.0,
+       12.0,
+       96.0
+      ]
+     ],
+     [
+      [
+       309.0,
+       6.0,
+       287.0
+      ],
+      [
+       200.0,
+       12.0,
+       66.0
+      ]
+     ],
+     [
+      [
+       25.5,
+       6.0,
+       160.0
+      ],
+      [
+       367.0,
+       12.0,
+       320.0
+      ]
+     ],
+     [
+      [
+       -290.0,
+       6.0,
+       48.0
+      ],
+      [
+       264.0,
+       12.0,
+       96.0
+      ]
+     ],
+     [
+      [
+       -290.0,
+       6.0,
+       287.0
+      ],
+      [
+       264.0,
+       12.0,
+       66.0
+      ]
+     ],
+     [
+      [
+       -578.5,
+       6.0,
+       160.0
+      ],
+      [
+       313.0,
+       12.0,
+       320.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 7
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Right.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Right",
+   "triangles": 8996,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Right",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Roster": {
+   "bounds_cm": [
+    [
+     -97.5,
+     -2.1,
+     122.5
+    ],
+    [
+     97.5,
+     1.0,
+     235.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Roster.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Roster",
+   "triangles": 1928,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Roster",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_SquadWindow": {
+   "bounds_cm": [
+    [
+     -114.0,
+     -23.0,
+     90.0
+    ],
+    [
+     114.0,
+     8.5,
+     266.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       4.0,
+       175.0
+      ],
+      [
+       200.0,
+       6.0,
+       158.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_SquadWindow.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_SquadWindow",
+   "triangles": 6048,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_SquadWindow",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_SquadWindowView": {
+   "bounds_cm": [
+    [
+     -107.0,
+     10.7,
+     88.5
+    ],
+    [
+     107.0,
+     17.5,
+     261.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_SquadWindowView.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/M_CH_PR02_Lit.M_CH_PR02_Lit"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_SquadWindowView",
+   "triangles": 5092,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_SquadWindowView",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_StationSupplies": {
+   "bounds_cm": [
+    [
+     -25.35,
+     -25.35,
+     0.0
+    ],
+    [
+     25.35,
+     25.35,
+     62.0351
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       28.0
+      ],
+      [
+       44.0,
+       44.0,
+       56.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_StationSupplies.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_StationSupplies",
+   "triangles": 2696,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_StationSupplies",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Swivel": {
+   "bounds_cm": [
+    [
+     -35.0,
+     -33.4827,
+     0.0
+    ],
+    [
+     29.0795,
+     33.4827,
+     98.0789
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       26.0
+      ],
+      [
+       54.0,
+       54.0,
+       52.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       25.0,
+       78.0
+      ],
+      [
+       54.0,
+       12.0,
+       40.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 2
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Swivel.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Swivel",
+   "triangles": 2076,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Swivel",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Transom": {
+   "bounds_cm": [
+    [
+     -240.0,
+     -8.0,
+     83.5
+    ],
+    [
+     240.0,
+     8.0,
+     334.0
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       157.0,
+       0.0,
+       139.0
+      ],
+      [
+       155.0,
+       7.0,
+       110.0
+      ]
+     ],
+     [
+      [
+       -157.0,
+       0.0,
+       139.0
+      ],
+      [
+       155.0,
+       7.0,
+       110.0
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.0,
+       196.0
+      ],
+      [
+       473.0,
+       11.0,
+       11.0
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 3
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Transom.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Transom",
+   "triangles": 10044,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Transom",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Tubes": {
+   "bounds_cm": [
+    [
+     -98.0,
+     -16.7,
+     273.3
+    ],
+    [
+     98.0,
+     16.7,
+     278.7
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Tubes.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/M_CH_PR02_Lit.M_CH_PR02_Lit"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Tubes",
+   "triangles": 276,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Tubes",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_Typewriter": {
+   "bounds_cm": [
+    [
+     -31.5,
+     -22.25,
+     0.0
+    ],
+    [
+     31.5,
+     22.0,
+     39.9103
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Typewriter.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Typewriter",
+   "triangles": 7236,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Typewriter",
+   "uv": 1
+  },
+  "SM_CH_PR02_P_WorkDesk": {
+   "bounds_cm": [
+    [
+     -105.5,
+     -43.4,
+     0.0
+    ],
+    [
+     105.5,
+     38.0,
+     125.2996
+    ]
+   ],
+   "collision": {
+    "boxes": [
+     [
+      [
+       0.0,
+       0.0,
+       41.75
+      ],
+      [
+       211.0,
+       76.0,
+       83.5
+      ]
+     ]
+    ],
+    "complexity": "<CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX: 1>",
+    "convex": 0,
+    "simple": 1
+   },
+   "fbx": "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_WorkDesk.fbx",
+   "group": "Rooms",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/MI_CH_PR02.MI_CH_PR02"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_WorkDesk",
+   "triangles": 13516,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_WorkDesk",
+   "uv": 1
+  },
+  "SM_CH_Type": {
+   "bounds_cm": [
+    [
+     -275.65,
+     -19.9,
+     -11.6
+    ],
+    [
+     275.65,
+     19.9,
+     12.2
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Header/SM_CH_Type.fbx",
+   "group": "Header",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Gate/Materials/MI_CH_Dull_gilt.MI_CH_Dull_gilt"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_Type",
+   "triangles": 13920,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_Type",
+   "uv": 2
+  },
+  "SM_FP08_Cradle": {
+   "bounds_cm": [
+    [
+     -13.0,
+     -9.5,
+     0.0
+    ],
+    [
+     18.6069,
+     10.3082,
+     13.35
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_FP08_Cradle.fbx",
+   "group": "Props",
+   "materials": [
+    "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Hands08/SM_FP08_Cradle",
+   "triangles": 8180,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP08_Cradle",
+   "uv": 2
+  },
+  "SM_FP08_Receiver": {
+   "bounds_cm": [
+    [
+     -13.8953,
+     1.882,
+     5.5222
+    ],
+    [
+     13.8953,
+     9.118,
+     14.9698
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Props/SM_FP08_Receiver.fbx",
+   "group": "Props",
+   "materials": [
+    "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Hands08/SM_FP08_Receiver",
+   "triangles": 3216,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP08_Receiver",
+   "uv": 2
+  },
+  "SM_FP11_Frame": {
+   "bounds_cm": [
+    [
+     -68.0,
+     -9.75,
+     -1.0
+    ],
+    [
+     68.0,
+     9.0,
+     237.5
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Door/SM_FP11_Frame.fbx",
+   "group": "Door",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Finish03/M_PR03_Fixtures.M_PR03_Fixtures"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Hands11/SM_FP11_Frame",
+   "triangles": 248,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP11_Frame",
+   "uv": 2
+  },
+  "SM_FP11_Knob": {
+   "bounds_cm": [
+    [
+     -50.77,
+     -11.7,
+     100.68
+    ],
+    [
+     -44.13,
+     -2.3,
+     107.32
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Door/SM_FP11_Knob.fbx",
+   "group": "Door",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Finish03/M_PR03_Fixtures.M_PR03_Fixtures"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Hands11/SM_FP11_Knob",
+   "triangles": 480,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP11_Knob",
+   "uv": 2
+  },
+  "SM_FP11_Leaf": {
+   "bounds_cm": [
+    [
+     -50.836,
+     -5.29,
+     3.975
+    ],
+    [
+     50.836,
+     7.5,
+     225.16
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Door/SM_FP11_Leaf.fbx",
+   "group": "Door",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Prologue/Finish03/M_PR03_Fixtures.M_PR03_Fixtures"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Hands11/SM_FP11_Leaf",
+   "triangles": 812,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP11_Leaf",
+   "uv": 2
+  },
+  "SM_I03_Receipt": {
+   "bounds_cm": [
+    [
+     -8.0,
+     -4.2,
+     0.0218
+    ],
+    [
+     8.0,
+     4.2,
+     0.445
+    ]
+   ],
+   "collision": {
+    "boxes": [],
+    "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+    "convex": 0,
+    "simple": 0
+   },
+   "fbx": "ArtSource/Blender/Art14/Paper/SM_I03_Receipt.fbx",
+   "group": "Paper",
+   "materials": [
+    "/Game/BenRenZaiChang/CedarHollow/Interaction/I03/MI_I03_Receipt.MI_I03_Receipt"
+   ],
+   "original": "/Game/BenRenZaiChang/CedarHollow/Interaction/I03/SM_I03_Receipt",
+   "triangles": 416,
+   "unreal": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_I03_Receipt",
+   "uv": 1
+  }
+ },
+ "sha256": {
+  "ArtSource/Blender/Art14/Design.md": "9c9b9cd0059302b1817c5ef2b844ca7db5f5d97c34143fd32c84df853e1926eb",
+  "ArtSource/Blender/Art14/Door/Door_Game.blend": "fcb1fb23a248359e7ab54af68f212b876a8c58c46ca2b78e9c54b151d5740304",
+  "ArtSource/Blender/Art14/Door/Door_High.blend": "a507bdec8b827eca304aa2ce7a25ed77e6be8de01786cde01301aa7d9389b0e8",
+  "ArtSource/Blender/Art14/Door/Manifest.json": "2f1a4d09ddc58568aa729a362e2b015e00918e0f6ee32d87a1f5e4818c6f630a",
+  "ArtSource/Blender/Art14/Door/SM_FP11_Frame.fbx": "29659edc338c5e3a5e468a6ac7ee999a8813cbb3e0e5b24faffa270493e395e3",
+  "ArtSource/Blender/Art14/Door/SM_FP11_Knob.fbx": "b1de8f595a5de76f0925e8f6e6c3dd6a11e538951e2663f56b21cc7471ebee18",
+  "ArtSource/Blender/Art14/Door/SM_FP11_Leaf.fbx": "08b584765945bb89fb42af91806bcf4b92905f0f2e72d290ef964d5498d2bbec",
+  "ArtSource/Blender/Art14/Dressing/Dressing_Game.blend": "3738c9a6e5f9de4d1b8db75fb18c2ccec1127740121e2ce2a7337044c1604bf0",
+  "ArtSource/Blender/Art14/Dressing/Dressing_High.blend": "d1365ab588c29868d679ddcbdc61149ae7a2b13c9f7103944b0bb5c8a469b4d3",
+  "ArtSource/Blender/Art14/Dressing/Manifest.json": "7db74422665e623cbf735fe391b18b1337087a456a280ad6534817a6bbd8b8f4",
+  "ArtSource/Blender/Art14/Dressing/SM_CH14_Breakfast.fbx": "7e646c7ff08c21634bcf29f5da13b18389a270921c0357fd9407fa78e65ede36",
+  "ArtSource/Blender/Art14/Dressing/SM_CH14_Clinic.fbx": "134b4d0464b379f3170df6481073f0cf25a5deb22dea685a6fd6dab083c1827d",
+  "ArtSource/Blender/Art14/Dressing/SM_CH14_Desk.fbx": "d09257c4458de81d950804fbd92bf477e5bdd06da180a7a31e46cd7b5567be82",
+  "ArtSource/Blender/Art14/Dressing/SM_CH14_House.fbx": "98a5c44a785fb386c50344e3d3e870a58b77de5b828075bac8945bdd1411d8e0",
+  "ArtSource/Blender/Art14/Dressing/SM_CH14_Infirmary.fbx": "0618953714ab88ef471b07f288aa1687597d41e2c592cca9f7aa4d9ce9771ac2",
+  "ArtSource/Blender/Art14/Dressing/SM_CH14_Lobby.fbx": "7ab7e315e4c984a9668a60f3e998fc1fb1f80791bca236361e16dec7419fe231",
+  "ArtSource/Blender/Art14/Dressing/SM_CH14_Records.fbx": "21fcab906e725948f9117b7b8ddd13f4bb8a120c6d5719a1b0af851ce023dc95",
+  "ArtSource/Blender/Art14/Header/Header_Game.blend": "4a10fd76a6c4ca75aad731928a4faaf8b74b4da83b475cad124b0c0988ece053",
+  "ArtSource/Blender/Art14/Header/Header_High.blend": "11b14209c80d22b0ac68a501ca4c67d528971fcaf1d3a8499f000c874c6d5e7d",
+  "ArtSource/Blender/Art14/Header/Manifest.json": "71bc404fca146d663db334dbde4185e4e41dec4ddf449dc6367a652fac6cd293",
+  "ArtSource/Blender/Art14/Header/SM_CH_Type.fbx": "145b1ecfac6feb4f17a61c10a2e28a2c571fe1917c90533612c1d314aa1f6c0d",
+  "ArtSource/Blender/Art14/HomeHand/HomeHand_Game.blend": "0ad734040afd1ae9c6e94fffb7b394437689e561567d7a59b9db97307eb98fc1",
+  "ArtSource/Blender/Art14/HomeHand/HomeHand_High.blend": "94880760db016426ce5164cc6e542632dcdd0dc29436af04ebc1f021b05b9f48",
+  "ArtSource/Blender/Art14/HomeHand/Manifest.json": "ecfd495cd4074fb1b477ce4f90928fd296031c2d96abdb7cf625b6337e633a6f",
+  "ArtSource/Blender/Art14/HomeHand/SK_FP13_Home.fbx": "b852e7d6f06522ae140624a3450e4d3fc6d1e7eb6689aa04b7dfffd38b6c9cd3",
+  "ArtSource/Blender/Art14/Hospital/Hospital_Game.blend": "d4c3dbe395bf2f9f31b534b77ba5cf3eaa73c5dda22651b9561aaeee4701b63d",
+  "ArtSource/Blender/Art14/Hospital/Hospital_High.blend": "bb3cc76cca4e3b20d19f42321e4950c3ad04697cafe91ecc0c1fbf573066b6d9",
+  "ArtSource/Blender/Art14/Hospital/Manifest.json": "b5357a396e2b06282fa903f8a63d0b043ccbf32a1168e72e48eed7c88125d686",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_Central.fbx": "61d0c527fe23eeed3057f157fca4eddac82e442989cce5ddbf6469cc9a62850e",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_ClockTower.fbx": "e0a824ecc8266eff971110b15e4170b7af01333d26d26fecaae925d59ef459a0",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_Coping.fbx": "72e99a206bc8bfbfbf0bcea0a73736be15eb8d688ea83cacdb77a57e4d8f6156",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_EastGallery.fbx": "4f7166a98ed4cf21c1d42da87bbb998aba455a6aa097e1fc8e860ff40c3fd960",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_EastPortal.fbx": "6820d21010571b8f95192fe4577ea8aad05df92ccdc93d7a71fa3b8a9b2b37eb",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_EastReturn.fbx": "5627be7f5a6d395378a577c391be0e3f3957c56a3c08b074d69ddf39543944b7",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_EastWing.fbx": "5e12f11e1abf9b6731ec97728c55c5fde3990dd62f37516d6550e59afd795173",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_Entry.fbx": "57d68e75745e2f17f2a23e794c0d6ebe46830cff44419f1f9f9b64ead16baf42",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_NorthReturn.fbx": "40e55996d4de2bce34997faf73d4d8cbef994cd01a2230ace67f573487db62e8",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_Pavilion1.fbx": "f471dcf1a5d0f6d9b5df8b8c79eb4392dd51881dc8501316b89495588c12d2d9",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_Pavilion5.fbx": "13890c83307d0ee0eb84e8cf1e8dd61edc8367b0b9e228f66e6a901ed0daf640",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_Ward0.fbx": "f9c1e423d29759bf537d5e366497b9f822ca4f5749f7a70490b4331c084c8a9a",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_Ward2.fbx": "a25f0590154d1b3e05a2726df201844bfce734fb59c9aba2b448f45314c8c2cf",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_Ward4.fbx": "b89c0c11eb18ac1ccad6c8b077a730e4db9f4f15bcb2dcf7acb735e4fc1e4e2e",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_Ward6.fbx": "ef39b0ffb9ee8927d7cb6e471eb9043f2ecea6b7cc4a8c8883f9d70b944a27f4",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_WestGallery.fbx": "73090381f05970a23920eee7b8dd0feb38e4c15d79dde70200b969ef8518a80e",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_WestPortal.fbx": "4803c5a9b8539c23e809f4c6d3a191e944572fcb89f785beb79f71fae25ef99b",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_WestReturn.fbx": "55a7165497dc25aabcd0188dd6b5506ad8c79ea2723c41518c820bce10b87a1f",
+  "ArtSource/Blender/Art14/Hospital/SM_CH06_WestWing.fbx": "251138b92db91194cef902a5d9546fe7047f514d9b19f10735de93c1324a2665",
+  "ArtSource/Blender/Art14/Hospital/SM_CH14_Grounds.fbx": "74e935ef23921b7b70b4d7dda1508c457078586ebceccf95eb8ed419817fca26",
+  "ArtSource/Blender/Art14/Hospital/SM_CH14_South.fbx": "00007dc83ddcca0f5eda15f5489c74c45bec2d30b73ef22f5b06cebc42f2a9bf",
+  "ArtSource/Blender/Art14/Hospital/SM_CH14_Ward.fbx": "0b4f35656848e691fb568deac653fa7426534daa8a572182d7c945061e0a24f7",
+  "ArtSource/Blender/Art14/Paper/Manifest.json": "ab4b0bcd5117751b9b4cc5f4715afa4d4aca6e40097cd1d474a462a92e7d0df9",
+  "ArtSource/Blender/Art14/Paper/Paper_Game.blend": "0ea25ab38be4e16002320dcdd2e7abab84cb3a2212b00d3db11228b59bfbbebf",
+  "ArtSource/Blender/Art14/Paper/Paper_High.blend": "73cc50517051ca7ac8cfcc296e75633a8411fbe88dd05dd34472ebe713d3b8cd",
+  "ArtSource/Blender/Art14/Paper/SM_I03_Receipt.fbx": "b2fd10c5da0d9824108085b582dfe240dd53d9984d04f33e4713508e3092ba21",
+  "ArtSource/Blender/Art14/PoliceHand/Manifest.json": "5ff6be89019b9daaab3d074329a1a7b1fa948bfbc8a015fa89a82f5d95438719",
+  "ArtSource/Blender/Art14/PoliceHand/PoliceHand_Game.blend": "fbd04ff9512330c85c9a880842b71c32343825ffbd9925b477c060cb7a5b290b",
+  "ArtSource/Blender/Art14/PoliceHand/PoliceHand_High.blend": "52ab3cdfdf725f318a4385dc037b90d8e411652388d29f01401ae74a28ac9558",
+  "ArtSource/Blender/Art14/PoliceHand/SK_FP09_Mercer.fbx": "8a2fa28c4a4b740cb41ec8a12055e3023c917c21de8775febcf4bc685d47dd90",
+  "ArtSource/Blender/Art14/Props/Manifest.json": "3eb9e6934df084139dc6d9cc0e391062247721db510a82007389e27de4e98dfb",
+  "ArtSource/Blender/Art14/Props/Props_Game.blend": "391e9588d6d49a92e2dc47e82576a3b1f6a9eebaa302e8bafa77948df4b95c70",
+  "ArtSource/Blender/Art14/Props/Props_High.blend": "b37ce202027312d8ec2cda28f8f89fe9f6e1a1da20de41aaaf50f998222b8120",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_BankLamp.fbx": "87d04e601458757fd5c07e64a4cfc87ca6ee906b8f68e1ee3806712378c8838a",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_CandleBox.fbx": "244b0beb3aea3370e8bea676c0ba0642398ffea42110292027a65ad664f61c1f",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_CaseFolders.fbx": "66e1c73350737f4134424dc72311f547b24e22a1b9d8fab7cdb41403e2cf12bb",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_CoffeeCup.fbx": "a42560c4da0bf1e3ae56c0ccd7cd497c810a741d0d8cc403adb3586e88f073a2",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_DeskPhone.fbx": "d1438b28448f8d6145a133afaf90ed4c9645387c5dcf1a567317f029b32ee086",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_DutyDesk.fbx": "cdf04aaab1b305adcc874f5f62346d0fed5eb5a221d3d578fe403c2de4d08c5c",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_DutyLedger.fbx": "da22f0299e9f593dbb30c99c318e6ff440038eddd7bc45c7d7335c7b48880d28",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_EighthCandle.fbx": "e9d21ff917b9497bb7a8d0627215965c7a31287f3228fa3d8406a4098b0763b5",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_FountainPen.fbx": "6ed631be8014cedc879f4a5909c7c660036aa6601c939f2f7db84a16ca0dc7bf",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_PickupSlip.fbx": "6fb73848abeb2d360ff59292e238bc95cc6036cd819ae69a0de522eae2e3f33e",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_PlaceSetting.fbx": "507f7ab566b958c31d5a101dc12a00ced5889bc947ad704bf2237b7053a31fd6",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_RoundTable.fbx": "dc0f2bddcee40cb392102600c1975b7bff07f5ba1bf83bd147885f02fb17140f",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_SpindleChair.fbx": "dda909c774e57ed613f737388534a137bcea82b92c4566a8f2f011727a804609",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_ThreadAndCloth.fbx": "5d3f4caba3e30cc090f64e09c8b1e6878019ce2e1db6be53befaa0b0fdf7672c",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_Toast.fbx": "406df13047a62bacf989da5a933326af72e179312821c975a599da456e607169",
+  "ArtSource/Blender/Art14/Props/SM_CH_PR01_WritingPad.fbx": "3c0974eed9d100b1600fbbe8ef53af8c86ff3d9b39ff0e4c1be5a7ac27975cf2",
+  "ArtSource/Blender/Art14/Props/SM_FP08_Cradle.fbx": "f77a5d4d53a6745f4e0e465a712d2378f075a1bbc5cf23f3eadf05f824da856c",
+  "ArtSource/Blender/Art14/Props/SM_FP08_Receiver.fbx": "6314e3f9151e280c5b6d36e65f76f12fca960ece2c1b966ebb7d340154b07159",
+  "ArtSource/Blender/Art14/Rooms/Manifest.json": "1552d2cf9ab7481edf1e95d1c9dfeee1f34249e3667f400650417184ceaf847a",
+  "ArtSource/Blender/Art14/Rooms/Rooms_Game.blend": "b05d8bbf8c5b935ec39c3c0b21d8d56e907443b7e0b7fad62afac6582b30ccd2",
+  "ArtSource/Blender/Art14/Rooms/Rooms_High.blend": "2b87c334f42fcdd374456dd6d2b2fe2e3a7c8d483f3e051701ae7b359f74569e",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Ceiling.fbx": "6afa7f5285979c8c40c0ac2fcd9b6f412efb8725aad41359724c2281bd604422",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_ChildCorner.fbx": "75cbbed71cf4d842addfdc3d2682c3e268a7364bbc9bbad04bef0181fa115417",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_CoatTree.fbx": "0994c8aa0e87cc8bbe41236c101b95a8f216e38a761f73a30c68dedf98303e73",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_CoffeeTable.fbx": "7669bf8b04ad2b6ba610384c52978585441732955b2da9650d92b5369ac5e35b",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Cookware.fbx": "38150eca1deb49e76d8718db6bf75e5c133b86790f50da0bc68c571f4a1b9228",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_DiningBulb.fbx": "1eed9e4c14eff372451e673a074d2de840f9ad71946868f0ed11cadda5b54645",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_DiningLamp.fbx": "e9dab2c30a91eef03438c180421e51aa9c792f1f5f819c52aae7f8d8641af390",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_DiningWindow.fbx": "6ee24a65d43eefa36438557f7e2682b36c9b47e2c11a647c497579ce6c6ccb3d",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_DiningWindowView.fbx": "1fb4663386c71b4cc6d494161bd12ba83b4d1a9252a98384395b16e2e04746a5",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_East.fbx": "3f1aa64ad0ceed74652f2ce2b4216a60629ef6ae965a1f22cc6abe40f1d96f91",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Entry.fbx": "44c0091928a66b204486198da1c8cb221dbd1fd8655da6c95da56131bf0ba991",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_EntryRug.fbx": "09de0e3b55ec2b301971fe503f6e145a573846dff0e39e90c356491d19102ed6",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_EntryShelf.fbx": "5f67996200ba6ca8bcc8cb16e00f80dd5128bb1ce90d419bc0ffdcbd18327edb",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_FamilyWall.fbx": "ca9572bc24460fadd46c0c6e05d72bd47f7994e00dd7a6a762c562d1ac24fd2a",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Floor.fbx": "89b5f2cb434740bc3b41c09c343b6e46a13d8784373879a4fb1f3ee3f0dcf21f",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_FloorLamp.fbx": "ae9e7a819fc5b168197e0878e9f26b9ff12ae7346ba9e3b813fb00c35b84c44e",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_FloorLight.fbx": "f7160cbe92c8e9e0974d1a3866171313107d88d8348ae893e9087367b2da1b3b",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Fridge.fbx": "c4e4d25e3c45af0bdb08aa4b6a95ff3c8c328dc3adc009535fac053f1cef6201",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_FrontDoor.fbx": "de4b2aa2af4ff4391ff55f03617e68de9e3320ea31efed33411cfe9e56ca64f4",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Gallery.fbx": "c7b6fbf22a989853175ec3da1929bc0f587aea44ec0976f3138aea5fb7a7c99b",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Hamper.fbx": "73ccf2556d7e64c805e268daa70692c65e28b41fa9c7db05fc354812668307a6",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Hutch.fbx": "f7a225eaa0f58290b01877b8a6acc226377cbcfd1949bcbd57d0c3248da023a1",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Joinery.fbx": "b68843349cfc831ad1f0669c1c30c75913d1485778a8f0231fa6ceb102dd0e64",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_KitchenGlobe.fbx": "bbe4aaad160d6d6b8e74df22dac4f284b508aa5fcc44ad97a1eaef37103873fe",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_KitchenLamp.fbx": "008f8984a52c36e2daadf787b6840e55d09b624c7976179beb531ccdd2fd414a",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_KitchenMat.fbx": "fee1cda33e3bbd1cc9f2bf8568dc5f9589ab8c2337c30d59a33c363a8a963678",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_KitchenOpening.fbx": "c8c1d5522efa2b2b02587b6aa392cbd5062ce9427855c6ff9543fe0dade62be0",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_KitchenWindow.fbx": "146fb8f4a430f3ad749dc022080a110f077d5314ba4663aba9325bc0d4be07a5",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_KitchenWindowView.fbx": "779c7769877709b9956044e83c42edd155abcff863f158fd6493c78aaad05116",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Landscape.fbx": "bed2da7440caf7ff2d72a64fc92f1cb120170a42d384b5b5b585920b16564890",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Left.fbx": "84b89b287abd1ad8b2930774e55643513a7ceeff02b778467f2434e2c8ca3cb5",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_LivingWindow.fbx": "4115d089000ed3542666f4bb28f76da8905279733a838278f39d75c362e8e612",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_LivingWindowView.fbx": "79c71a264296da021c708e368145a11a8053446574f783a88c873d142dc4acaf",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_QuiltRack.fbx": "3b4ee6141c31904618762eecf9c12c7bea8ffb2342f404a95bb694e44c2dcde2",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Radio.fbx": "16258675f8e935bc5e3f7222f6d6dc93375bb6632b465a9e7ddab64d2b8512e8",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Range.fbx": "660136638e3f96950c9f395a00b43d00c69d5365040238da404753ea06cb701e",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Right.fbx": "781112716798d8e2247648bfa1ff7f2fd66cb8c04eba6710d73c8747a5dc01d4",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Runner.fbx": "fe0467ac8e0f0aa84a4776b6ceb5eee131df7ee383e7de753b814a6493faa7b8",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Sewing.fbx": "a37a698a3e504aed76ecd45b6a5ee93c2573e26fb29cc48b36cba7265e86a08d",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Sideboard.fbx": "e31aef47f8cd00e61cbaa5d5a81c2c40849652343b09b9f66295c156b67d5d61",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Sink.fbx": "35d5558da9ca95918169540bd82bd26e47dbac428860dd8627d34ba262f0c882",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Sofa.fbx": "dc071b457f292e81b7a924b174f240824834fb34583168881856752a74dcd88e",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Stool.fbx": "98184ee98dac13c42179dd8f936332acb7fcb9605fe32fde3204c57c6fe94cfa",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_H_Towel.fbx": "5e627c1baedcb81d71cac8d4dc623543c3bc6267bd52bdb13ef3081d3cfd8ee9",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_IronRadiator.fbx": "b5093fd406f244272b2e4d1e56ef4721fe5f48583e5d88938bbead357d71670c",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_ArchiveBox.fbx": "0ca9e5da2b9500b3c9eac80dffd19762e96637f5266fd2dc06326f0f1def1701",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Bell.fbx": "3a89b34639bfb0f003f45bce693273e73ef7e5e8af04874828a0516f032e3039",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Bench.fbx": "4ca0af6e8d4a8cb83e6a3247fd0be932cf8e9ee7d095138c9b540bd94c6c5120",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_BenchWindow.fbx": "047086b96e01dd5cc7e5c282728796c7344258b83c243e3504f192f6378fa9e0",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_BenchWindowView.fbx": "d5d49a7ad8e4e5fb69f773871c64125a923570d8d22f6f4485cdb8309ce1cff7",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Ceiling.fbx": "a12509d529e824e2c9a1d510b1e31f0eaf2b3c3cc321c2c9c6b53dc2afd04e53",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Clock.fbx": "d636b35330929e13164a44e65ba8215f23f505e123f9b852d0e9305d1f65b861",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Cooler.fbx": "5838ce6afd8ec4010a96715a44b18da89df60be1f63d0bd021d6ce5d3ca845e0",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_CounterFiles.fbx": "aafdaf52a9ce3746cabf6a7fb428b1845affd65e779d6b1d6beae039304790d8",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Dispatch.fbx": "8c78a3df07302189fba344b6fa6712a95177ffaeb8bb1237b2924a21b8d6044d",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_East.fbx": "01a9a8fbe93eb29ac205f336f867c9efb5095be9aa6883576dc7694c3c0b5ba5",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Entry.fbx": "4e792a7a239ab737feadb993322ed9397c09ab9168068e77709fa46ae9a9ccfa",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Equipment.fbx": "2d23b4bf69fa8c81ed9266d754f0b21834f9858e63d4cf6632a8cfe32b4a6599",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Extinguisher.fbx": "b4d90b40322e22f98fce265e9f1e16e787d8dab5e710b4481721df4e15966105",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Filing.fbx": "eccda21bb6b8189daa4b067692bd3d94b73ace53384fc85e0c843f9e69b45e8b",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Floor.fbx": "a9b9c7cc3105d2590f61949fe53300cbca730b26551ac4f65e66c8bfaf748d76",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Fluorescent.fbx": "defd8085a5a620f1aa700bcab44e0f1911bc6ce7ac61576552e5a1fa6ef27bbf",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_FrontDoor.fbx": "540b48911f84edd243db862ebdd6f23158782534dcbab799fe6849f731a3543a",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Keycase.fbx": "de884a61ade85c7a23ba8065fc6b3c39be2b3400511091a734cdc26b1da6b559",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Left.fbx": "f7552107407709c784c55198e036ce09e5095e23bb34eeaf6c3495efc9582f1c",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Locker.fbx": "3584f24c0b219c03c93a3a6103aa11b73facf6046e1b3189ab481fc3c3bca5fd",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Maps.fbx": "45ed604eef0ba898b1d6a8c0419192afb12e0e80b0ff226cd23417d1eb3d1216",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Notice.fbx": "26b6ea6ce377d4d30146272094145a6f4f61827f33510edadcf9575b82cefd8b",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_NoticeEast.fbx": "210e5be1cb23b36b4f3ab52074f81264e3f412b414d3f298da24931d55e5ed2b",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Palm.fbx": "b447783b7ffb4412cb54d96f178ca13c345a0225babfc7df9c539245707548aa",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_PublicDesk.fbx": "61b0dd5e730e470bafecd6d62e559496c46e8fc394fd32c9e145e6fde59381db",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Queue.fbx": "5946f015001afe94de2d8d69c4cbf67285c07e49a6719a3d00a7fee51561e152",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_ReceptionMat.fbx": "a05bc12dc9a60015ad21db97aa8e24251e636453d81e0601d51175d8b20a7ad7",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_RecordsWindow.fbx": "b5e76bfd7c4e2b35c906ff202ce31c307ada793264d83792627e20b192c5e22b",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_RecordsWindowView.fbx": "8ad6399776fef344c87de7c07aee2429284d9ae5993ace9f2d7355618e371e3a",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Right.fbx": "088fadc1af8e76550f242778938c43ef654b032a145b73674d865dd798c94c44",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Roster.fbx": "03cda8e012dfc42b5faccef8d682ee14531422915d3ceb23b79914c8f919eab1",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_SquadWindow.fbx": "8c9d76b7e00c98090311763b7ead249b6a1adfa9f266905ae7ba797b7aadacdb",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_SquadWindowView.fbx": "e4ff4429cade7fc214d9060620d8e199e8a8500c1c27b2a9d09bba877b8154d4",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_StationSupplies.fbx": "d0a1c0a8c8da8d6a2b53f53e7a987b80cd0a342122136e44173c03395633b3ee",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Swivel.fbx": "867f344721290922dc46b0a9389730f2da796e2dce28d4f11b8be7bca7127804",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Transom.fbx": "077c26952e5d06f20c768be06bd4db951e16a3b782f6394dac0f62ad7d135024",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Tubes.fbx": "270c4c9af69ea7d99dfb2852ce888a17546c1d8c3d6bbbcca1979218e465825e",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_Typewriter.fbx": "5c2cb743ea8de90f91f256f315a2ab0a739d0952e91c495d2778c321fb9c0579",
+  "ArtSource/Blender/Art14/Rooms/SM_CH_PR02_P_WorkDesk.fbx": "6948f466e986e6e81c032d9d7179f388aceeb19bbe3e81d0e2c463e644644764",
+  "ArtSource/Blender/Art14/Scripts/Campus.py": "034be982a7c23c3926522604d84bbd363efc8f1714badb27fb50086cde53591d",
+  "ArtSource/Blender/Art14/Scripts/Craft.py": "ad694fe289a84e923feb59e4dfea9b518c435ae888fa9166c352f44bc39e6bc9",
+  "ArtSource/Blender/Art14/Scripts/FitReference.py": "6640cd6631de477838ac8143e5675b07f2246e3de3513b3684710f2b2c7907ea",
+  "ArtSource/Blender/Art14/Scripts/Forge.py": "495821da8173813dca750dd2a6c563bb52419be6aad008477fb100dbbcdd2601",
+  "ArtSource/Blender/Art14/Scripts/Furnish.py": "91c6784887cacd912ceeb1c43856399fda837e109840dde402f37681d81d3b97",
+  "ArtSource/Blender/Art14/Scripts/Hands.py": "8ddea14fe11057c7c5d63199f71d31a960ea0cb89165d629bd76b538866daf1e",
+  "ArtSource/Blender/Art14/Scripts/Header.py": "52f124d35f3cee6f8a51a932e2a6d352db833d13120ccf6b6ef46fb9849b4ba6",
+  "ArtSource/Blender/Art14/Scripts/ImportUE.py": "243828cc0ee56d977083c16b0a2c49a35a85d9c599703846b20445bb8e6b23df",
+  "ArtSource/Blender/Art14/Scripts/Install.py": "8c4cc7853b17fd79498b9ef8f2127ff1b8a2e941dfeb24d7cd6bb1b2ead1f393",
+  "ArtSource/Blender/Art14/Scripts/Plates.py": "6810b5061f4cd0a5684ea8335a0eae8fcc32d60957862e46ade75b232a2a20d3",
+  "ArtSource/Blender/Art14/Scripts/Prepare.py": "da5116b90b7c38e0efc38be259ddeeec29b1542f8654ff4a639373e9a8b1f1f8",
+  "ArtSource/Blender/Art14/Scripts/Roundtrip.py": "3c03ff2541a6ee6026e8066911250f0fd2940e4987d48bafd789ab3f4b81f9d1",
+  "ArtSource/Blender/Art14/Scripts/Surface.py": "8b857d4331d5c707f67061526855f574e17a1e1567087ac7df0ee16990cf634d",
+  "ArtSource/Blender/Art14/Scripts/Survey.py": "7f0cfa8fddd2e57cc34e8ad75bbbede04687e67b539712af030b2e6928cb9395",
+  "ArtSource/Blender/Art14/Scripts/SurveyBlender.py": "7146f50662a7867da40805a8117a3941952266d2e6c85855ed60d55f45691540",
+  "ArtSource/Blender/Art14/Scripts/Tailor.py": "e11b7e3ab382bbc757b41e3007bff6af308746f3cf84743b0c43fe66efea1c83",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Canvas_Color.png": "f7959ad0c5c61bc807c61b8437bf817f219236d101a25ae37f0a4c03deaa8385",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Canvas_DX.png": "186d17257c490322af45aff5ff7565c3271076b22d69959bc69355af72d642f8",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Canvas_ORM.png": "c023b79d705b7d0d53544e965586550cd977de807661e3cee4cc720b86d3a0e1",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Glaze_Color.png": "fbf232a8d9c41b4bef5180548102490d084d6fae30ef423577ab40f698a6a676",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Glaze_DX.png": "c4a467b0744de73c9774085772d9958989aa737247204ee7e1ec9542bdbfa201",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Glaze_ORM.png": "82ddaf26d23c5b8c4d30584d57b571fb5f5dbfda60e0fe70fdaf625e14db6023",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Granite_Color.png": "f03bea0c75f2c0565f5cfba3c888b9bab9b1cac23f8ada88a3d9a353f2f24f87",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Granite_DX.png": "55b63a24bf63c678a77417fa0b0380c961d97db6a4dd61586c76aa9295d23db5",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Granite_ORM.png": "e1a8b3329bff7f24de27eabf75143ea71b195875b168e977d467300df6381410",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Leather_Color.png": "d1f17e0411c1a05a1b6415f379ad0e6070e44f2aab8bc816b6855aab162a957e",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Leather_DX.png": "c40ef94e17bcd0091930496c933171a48f0a30a76805706563d29daed28c3e76",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Leather_ORM.png": "9f05826c61bfaf9d01cbcba872d07c1e72ea15e39257fff24a54e89d91be3057",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Steel_Color.png": "4adf0b9c4a819ee2cce93fc0c4c8160c0e54a919a6327f0b3fb71fc51609fa41",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Steel_DX.png": "692d01d0444e31a7e2e61a7e688bd879e660f93a18f7b0b252795d8d9468d67f",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Steel_ORM.png": "b3299fd9e6f36e06b3fc90581170d5bc4948d432a388a2f5e42b2358fc4b1027",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Walnut_Color.png": "88dcf4400afd8ba47966bacc5fda17496bf717055919cb7717889c9dcbd2a4f4",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Walnut_DX.png": "6c3be911aa164d1844eac735f7863737ee3394f24388b8991706f25d94368a92",
+  "ArtSource/Blender/Art14/Textures/T_CH14_Walnut_ORM.png": "3544257b1f6e019a6fcfa8ec8a07ac647b3cee165544bf0e8eaea047e4f5c644",
+  "ArtSource/Blender/Art14/Textures/Textures.json": "884bcd7d55b5b817505cb85b3d333da8e6d7587b5a55ccce43f6a1b74e90250b",
+  "ArtSource/Blender/Art14/TrayHand/Manifest.json": "d5977de3234056d55ced5af8b2216c2f696a8bff290c6af02c8f3ff90d64113c",
+  "ArtSource/Blender/Art14/TrayHand/SK_FP08_Mercer.fbx": "2e008bb83cbbe20c526ea434161ce261cb5ad46e0252721879d5773cc1243fd2",
+  "ArtSource/Blender/Art14/TrayHand/TrayHand_Game.blend": "63ce19a4391ce64665bdd2b20e7a1f6ea33b7784f025bad32c214214f4516651",
+  "ArtSource/Blender/Art14/TrayHand/TrayHand_High.blend": "d7ad674bb422422ec73b068656dd6841cd06ac6a0df3e1b0875ef7033fcd863f",
+  "ArtSource/Blender/Prologue/Hands11/Scripts/Contact.py": "5372564e8ec6f2c3144d776864d2852e052eac402cd0217e78b78731a9d4b599",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SK_FP08_Mercer.uasset": "18faaae3a42a4f257fe74b325582dee22e1f4f4beaa8179d72a7f9bb1629fae2",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SK_FP08_Mercer_Skeleton.uasset": "39c89af69f70c52b9a079276ba839e0d84d559dc65134a5eb7182f61fcdc9623",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SK_FP09_Mercer.uasset": "71d2af707cae4ff58935b90782c6017f4117d86ecd0bd0810fce1ed470bbffc4",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SK_FP09_Mercer_Skeleton.uasset": "1afb4af188e9a9e86d0466b52267b50cc9d1a76feff0f52ee9bd7354790b4a60",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SK_FP13_Home.uasset": "b7953dfdc4edb9338066280915d08a1f359720a643a0e31ff72cb1632cce0001",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SK_FP13_Home_Skeleton.uasset": "b5cb8347c8e2ae5712c1af288112a0d01fd93fb59d8f4c9065a5384903830b2e",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Central.uasset": "85d9009aa174a0ace64b0b079bbd428408799dba16e7badcdf0172c7f9d9f15b",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_ClockTower.uasset": "c98c5ddd5e7970a811219870c880a711a578412e8acf5e4fe3b6f43626f5ee81",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Coping.uasset": "62ffcd9f160ccaaa3f3a3d40ca60892adccf8262b6b2969431d6c9106ae84dc1",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastGallery.uasset": "f2524717f780c3f479d089debea81a6a23223bf977151e8894738e845ef5f7c8",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastPortal.uasset": "4fe2bbdfe203ad64b13ba797fe648df5eeabd16d6d60eed1ba60cd5d2e658308",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastReturn.uasset": "d0b9dd03dd8d7439f278ed00f4b76da2de40321d4584dcf5b9433848a7969668",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastWing.uasset": "aaa1f36eef9f01a3b046b283a4d4529ad26745797d1056af4fdcdea182e597a9",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Entry.uasset": "38e8e4377fc72fbaa6a1236a29b8e55aec022bc2d74b1634ba32ad2c46163d18",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_NorthReturn.uasset": "42756734372b1e590ce36622910bc4f2400cd6078893e567e30f9013e3cd5386",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Pavilion1.uasset": "09c95e8c4f7733873a38d98d10d91e5d3b450f12bb42e5e80d965409c6f6bb43",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Pavilion5.uasset": "3272c8231768655bdb74273982a18fcb5c60f1e6aef3accecc30c92bbe302c2e",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward0.uasset": "01e7eb3efb8c5c074ecebc7086a249ac19983d01307a747f26e3ba366461f4f8",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward2.uasset": "28e7fff50cb7624ad141194aa13fb74a8e74225ce87a2f4f791e1a801385604e",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward4.uasset": "60fd876b75ff5e587649936198554ac7fa2dddc3d8a6569d6d7643fc7af3f349",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward6.uasset": "a486e16888113c2ddd06ba5255cb436607332411ebdf73aa97c1c2b24d1cf666",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestGallery.uasset": "9c763f0848f8652051fa641a9a3028b7a6883a8e146643934e12970275823b33",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestPortal.uasset": "cfbe859c522e8a2ef2babc79757f1068a01fae4e53e30da1ee2d49198d450f78",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestReturn.uasset": "df699bb2cbdaa0d454a102f30a2d05a1a2567116dd71529891b6939a61e30f73",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestWing.uasset": "ddb9cc4912a635a281e78e6a7a023c413c82b182708cc4c82e130463702891d8",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Breakfast.uasset": "b0f8cb30de14fb5b81c9fed5754ec753a30a8ee4adea5bb1b2badc34070b471f",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Clinic.uasset": "c99842fbf4aeb284266c3f58d28b382d115b152c18bbb53435fcef2bfad7294a",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Desk.uasset": "f83de43a9a4fbfde78f930bb08d1ba6249017b1532ed15ada64704ed67626921",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Grounds.uasset": "83a139011428ef652e8af8eb1309c2a0918998bb81cf6c6c7b945c25cb0cbc91",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH14_House.uasset": "cf83d446b649b4d3a5e2f468a70b701c35a78643c8c3e44359fe08d566091a03",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Infirmary.uasset": "33fb0528cf4ffa29710b4ad07621f5c3cfaaec18440947741b401f0570b16865",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Lobby.uasset": "0a13a9158dc376f0ddff94ef4ba1831bfb1fe676e5c2cd8aaf6e528259b667fb",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Records.uasset": "2ab1bd0ee88366170bb83d9d9a54ff1ed68ce5677466f903f076e27d61744f25",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH14_South.uasset": "b1dceb3b988d55b97c32b87ac46a35a5f8aa40bbdb6a0ef16f9ed1f0085a25f6",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Ward.uasset": "24118fd3314bb83ee1d2ed8544176d105d17d8355347dee161ce33f8b2730b49",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_BankLamp.uasset": "c487fe1c238413c7afe6da0658c92087cd734e90765951efa0b36f3f569bed54",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_CandleBox.uasset": "da7c06ca0a8be0eb8c91927cb140866e7ead85d31e0a9b675d8d16517bdcc654",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_CaseFolders.uasset": "ecc69d7908433120387e332b2a900206e002c3f51b999359ee07e9ddf0a087e3",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_CoffeeCup.uasset": "a410bbde4d232de309476795430fe42945b96ed16845085d40610c77cd0bb645",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_DeskPhone.uasset": "4192f0afa37a50a1a237d69660d87e8d522df252cfb4878b83409ae8822d7fcd",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_DutyDesk.uasset": "1ec263340e3626c52a9c940c417e12f8b16d7b5087f080390c35dd460dd0b0de",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_DutyLedger.uasset": "bc0014c5736f0426a6a9cb96f0e10515be36f42df5acd3de5d2e52c0941b0898",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_EighthCandle.uasset": "bc5c6cdcd1b36a4728f6004ea0f38bc329ad2b17bee93e2739e3c9baef140a50",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_FountainPen.uasset": "dbcef92b1671048cb67c54e940b7672352aece3c6dfd772c31521ca2b92bedeb",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_PickupSlip.uasset": "65c3675a1cdd160743053aaecf1c4b2f237b23b15727324df8117367976d11be",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_PlaceSetting.uasset": "2213a97f0c8007b401f13e3ffa215f6090eaaa7d281bffb879321270616834b6",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_RoundTable.uasset": "111ccb86005105c952e3d733e3b08fdeb4156252afc5566c90ece0c5fcf89d62",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_SpindleChair.uasset": "0977efe87df243d75cbe1d0dbb860422e4318e749291fc020c37a1e9d1bce588",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_ThreadAndCloth.uasset": "58869c7cb5095252623645de47947928784f3a3d78471f2ad29d3740138ab808",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_Toast.uasset": "3450f0e5a16e10de82ee60fe33276320f38d46f4fc660052902e01667ace865e",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_WritingPad.uasset": "993472942d7285354efb572c64ecb60b0bcd5d02a237238c2f2105c9609a6901",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Ceiling.uasset": "9ba8bd21f19dfdeab2b0cd0a0a6c012d9e481739ce6e0cc000dd3b039f987b6f",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_ChildCorner.uasset": "146e681d6532fa9e71d874a57e9f563dcbc7f36335970a41e7c1ab0da810b220",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_CoatTree.uasset": "b2ef4bc89ee06f307463df9de8fafe600f876774df3f8825932762de6cc8d957",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_CoffeeTable.uasset": "7f014eeeaa0064849b647ba238e537e7cf84201dd99c8693463554252144e244",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Cookware.uasset": "87d80770c736db45f0eb908006678aeca36552547475bd34e2be5c8a8d5ac49d",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_DiningBulb.uasset": "cc50271c02e8e3265922f77278d158a576e1d40176ff2b339aa559f04f7a64c3",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_DiningLamp.uasset": "b8e572c6abc1bc6d3bb755099f2914eb417e2f140c5c7fbf8f9c364718d2c7e2",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_DiningWindow.uasset": "9cf330ae29b10ea659e491e3317b315e5a411a6a386a6cbec653f1b39b359b47",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_DiningWindowView.uasset": "422bec14007fc6086667f273b26a99116fe877524fbcb1fba2be095f50d9d5cf",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_East.uasset": "c5d4258a8d7b61134f19d7c4a8899a5aca2219e474425c7fc6953fe7aa650d27",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Entry.uasset": "091099e9da33be1d8dae9065f9f0d458ddab72df42c42b773c9339a7acfa216b",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_EntryRug.uasset": "b66c19ffc8e0f6b915208e27bc00a709e48c333fec4e57979cc28f9f48edee69",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_EntryShelf.uasset": "8a67bc23f98902cd6416933e17493d7a4c1775d72aeca76fcdc39b84ddd2f017",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_FamilyWall.uasset": "e0cbb2308fff7838b123aa045c5ef18554447fa8c4011f091259b4a52b33b290",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Floor.uasset": "ceb67a6adeb680ad0035f89d88652e109633fb3b26d61f472124c9acc2e4771e",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_FloorLamp.uasset": "554b990d901bd7b65c6421c219922416fe64321a5f88bf8f92eabec7e5325a94",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_FloorLight.uasset": "2401390c5147d10b9576c894c02165031eb1d705ccf575608530eaa361e85a2f",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Fridge.uasset": "df8ec94b9959d1af623e86e765467c7b9c5fc85f549c01588d460c0c7fc7c8ea",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_FrontDoor.uasset": "5ab16ae263335eaca8d85429191cf905c9d8714eb9ffd92d511fb63c74d60cf7",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Gallery.uasset": "685c72e6f19b960743ab685790f423993ea80fa1866e0372e657c0f8fd316a12",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Hamper.uasset": "500652907148ff70447d17530a45f945b4695396b31cfad801d22b2c8844b3af",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Hutch.uasset": "7575afc8da519090c860095e610b49c761c3bd50420f9ea684c96b90e0f9b681",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Joinery.uasset": "7167d03820432d96887efff109f56c1fe3ec43979aced3c568aefd21834d9b5d",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenGlobe.uasset": "53e9defca97f28c6ae92815cf852324154cfd6a586801f8783665500dca8950c",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenLamp.uasset": "98dfdbb3bc0286038a98efe3a89e51cc6c5884cd779810908a531683e1fd74e0",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenMat.uasset": "6717b6c7bc13eec4045d78f9369548ce5f5abda90ec586daa602211ac9168d3a",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenOpening.uasset": "e02d50499d8cca6e109752ac2ece3c63ce72ba2e1237b487d20278355750c407",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenWindow.uasset": "1c999b99cf7db02e4c1beb49db304b9dfa6a9fd2e055f377f8f8b8ac58003e8f",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenWindowView.uasset": "34e85e9ad5be88a5daa71e90c6eb9a63f72331f3c4e90523474d55521505879a",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Landscape.uasset": "24379938079ea2fd648fffc898451603695dc9d8ecc15b075e47195d789c2a48",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Left.uasset": "a346807a9754b672114c3632d297328fe76ddd427b417fac9cd9429dfa02c1ca",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_LivingWindow.uasset": "f8ead3edda387166e71f859744bd1882c1672482b09c9cf4c13b8247b64db0e9",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_LivingWindowView.uasset": "5ffdadb8894ece791fe95d79b95c44b499f13398de76bcca7b3375dea2ecaa0c",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_QuiltRack.uasset": "f3f7d054ec039be5fd462c0490e507d4cefa00fc2c7bdfe5a5fb0d34b4b4d113",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Radio.uasset": "d8ed10bbe13bce47ea842f78c53138bc1d77adf8410b83f135079010e9b08171",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Range.uasset": "ba510c9e68bd482a8ff634f280f6f3209f2304b74a1fc989e7529b2e37d51558",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Right.uasset": "deb31d473daa978fd44f2263b435257ce5de19829b8cfbd7c441943a416be5ce",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Runner.uasset": "dd065e559d523fc38c05ceea5b94aff3f37205b8f0627061c47db8db2fe9dad0",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Sewing.uasset": "8976d1ba725a5dab69ba4b8c08b0c94b8b8471af4e28e5f65d7d91b0901eaec4",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Sideboard.uasset": "b7f386222f24c7dddc0eed1afe2d33994965070be26b6460e80c6eb3f7d66c8c",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Sink.uasset": "c7ed44a0fc4538c6471f92e5d41d37a188043355b6ec6d163aa76c9b023dfbec",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Sofa.uasset": "387228892d9461462ec60e7615846a4656ba551e233e231ec27cef87ec9e6178",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Stool.uasset": "ba51dc8c1fb627b814ed54df608e9199e043d1fed742e13dd4046df70e181bf1",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Towel.uasset": "e02d6a124af9d60f3e56dc5703e7fdc6f8921f8334c90cbe05136b4b2767da25",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_IronRadiator.uasset": "4102f6857c684641112fe0629b0b53ee48887f48369c12deb06613689011c0dd",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_ArchiveBox.uasset": "80f0cedfe80a08277c426d65a27c5113a2918bfdeac6432ee3e3f8b99c2ed663",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Bell.uasset": "ed69335854afd81eb2f6a7fc51000159498a70fcfc21bb7b9c305a4b211418ea",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Bench.uasset": "e58bdf559d4d2e4b21bdb1ab6f630c94ae84258811f463e28d9ac8ca6723b36b",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_BenchWindow.uasset": "816bd098aab1f55b2673f8bb91c23d99949187fdc668d0b6a2660d8502d4336e",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_BenchWindowView.uasset": "14c78bfa4744c2907a90e06db919d6829007a48451fad4ba03da82b7ce306ae4",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Ceiling.uasset": "46f9d0fdf4c566c74a196a0ea2c233f2e2c6edf74c9ac4a543d1b6a4dc3cb4e3",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Clock.uasset": "1e21bd1e0f30c421539e5cdf8d4df5c9896ad6ab29231c2f191cd2ec14b59604",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Cooler.uasset": "821e8ad4c70cc91096124177186561d78306490140677cbd2b7a03ae26db2d4e",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_CounterFiles.uasset": "8d98ffa59c512037ae21248afe838738c6c330f7494c13999cbf528e8f9544bd",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Dispatch.uasset": "9b8ba2d60ee1a2a61dea0b208a9c588c6be1b2cc929ebed290f57369b00a0d0f",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_East.uasset": "eab6b87781bac288fa9ed60bbc30a27e1ab47cad8f9a3b70931b47a70eff98df",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Entry.uasset": "de8bf4fbc94600276ff8df4ff58d25d6fdb00ea9435e1a333d79a0c1125fdd12",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Equipment.uasset": "c880482cc7dbf466e2080c2afe91d840ae706c058676fc9cec46a3ecaee7abaa",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Extinguisher.uasset": "55b7273ac68a905160eacb8e5a36a98418838db29d796171bb2b83bfb259b39b",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Filing.uasset": "77ecb64c8d9e35ca87a524f7f0dda7337349b1b11107077457677bd0ed72cdc3",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Floor.uasset": "2b30db443f1ec0d421347304cdf61fadbd1737ace9d824ccabc337190cff1ee6",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Fluorescent.uasset": "55263dc5554624d070bd38552cc96e37c7fda58643566dfc554863cad04251bb",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_FrontDoor.uasset": "8928deca074c9e6884e54b98fd9e733725cff2ad5c2d62a5f7f4424289fce60c",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Keycase.uasset": "b63084ed347a5b24b9540d39544a35b271c1d1f12678901b4b686881d61adc65",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Left.uasset": "bc03eba37a63435275d39a65694b7d325033a8d2ac00c7fb59310c89233702ea",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Locker.uasset": "de0ad08636d96500e02916ba4141fa55e911e83c5f25e887abe010629855e558",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Maps.uasset": "38a7d7beae1663d747730dd4c2f772297525ffcf7f59935cd9f38c0d363c3732",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Notice.uasset": "5970c43d0ec5f49592d5a1ff9e53db780b8a9faf34a88bf5ce829352773b367e",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_NoticeEast.uasset": "72551ccd3ac78cab2886276a026115f8fc76b588076f67e581918d1761f65942",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Palm.uasset": "0dca5d45506e50674b77d5cac92fb3d4b36cac36c36854d46ae3b50193f49c9a",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_PublicDesk.uasset": "eede353c26d7ade8aaae3ada07c7b93b9bce6d6cb7516c740a55b9a946204e6d",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Queue.uasset": "45f7fd0d76b8cf151d00175b1c765187a0ad0d7195a168ff92ee0fd4543fe72d",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_ReceptionMat.uasset": "db1594392bc901fcd9391754b156c591f59556f84d8ea7c30a56964d216dec17",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_RecordsWindow.uasset": "58868cb0ebc6ac885dba90a7b7bf772b44c1f82902eb3da08ae79ba6af3e959b",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_RecordsWindowView.uasset": "9913a259010610e714792e015025b1ea518950fcbe9c67e61b878181ca8fefff",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Right.uasset": "9773ac2a0262f3f5b9197b0b26eb01823d941362004e229ab8572f4920384775",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Roster.uasset": "1f76ff95afbcd9c6e69897523442af8ee792bb778d0a41bf1c2eaa892e4c5fe4",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_SquadWindow.uasset": "4e129529759d63133827c9ec7be7bccd140f7eaeff12acb73164d834bfa5afe4",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_SquadWindowView.uasset": "c4751ffc61f64d3770744923bd8f559b74f1d766dc5ba6dff28448464b1eb3d5",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_StationSupplies.uasset": "544e242781674e4238fbd75d888c1279a52758aeb0b3c2f35a350c3473da0251",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Swivel.uasset": "aa772fe023832c2c207199ae0a3b7704f59d09411a87775fc3f8a3b74ecf05d2",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Transom.uasset": "e84cbdebc92c007fbed641c6489315c3b25252a9e89abd6bbe31155e87a8172a",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Tubes.uasset": "e3b69d2dfa20ccdf8a09b6d21b139c2e1aa0d617cb8b44ce7342a40eba00ddab",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Typewriter.uasset": "befcf4bedb2b8f3db5da0ba36072ffe986164764dac8eacc7aff5a52f27f7f4d",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_WorkDesk.uasset": "6a16fe4756f0786d13da130c331eba1d459afa53d90c06230c2ff0d7eabf151a",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_CH_Type.uasset": "e064a6dde542e9cfd4994d959ec412ec1a44958b342a99c48e84cc93fff8aae8",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_FP08_Cradle.uasset": "306474a4192afee4ff1b105167b2176a893034db39e6164b1fa0a5e509708b62",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_FP08_Receiver.uasset": "ec9181c810ea3b68d08fc21e819d7625a705fd0d590730618d336f4f8f6d09cf",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_FP11_Frame.uasset": "ab63a0879c597ec572f0089e2dd78e1bd6c24f3b964f19665ab8efc53c66c330",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_FP11_Knob.uasset": "137abc792214b5c0ffbb6759cf6acc3ef25859a96b32d0ea609501b47ee218bd",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_FP11_Leaf.uasset": "79e15e1ab457edc3618bb10216c11d3ee9fa9d7cc8f8d79981d9d9053c683f1b",
+  "Content/BenRenZaiChang/CedarHollow/Art14/SM_I03_Receipt.uasset": "84def40b750c3edaf86c01d003681b2a6e974c742c5ec7c2890fbc5b85cb301e",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Canvas.uasset": "d9f62dc8b99d15f4d06bd8154e4c0a29f9d0a0dd6b226b9a78a5a5a765cac120",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Glaze.uasset": "9c4cb9a5fef59f1c337eeddd39d15d1fd1cb05035eb2be1fb81349687f3fab59",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Granite.uasset": "386c7238e3de9f94c888fbc481c25a6a1fc4d3736897459f4124bf218d87e6db",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Leather.uasset": "c5681e9be1654e8efe96669a905f82e7fb3775ab84eec5ab39c17ea394f94165",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Steel.uasset": "33e727a83fc6571bac1d48e3a81265337804d0a04b43b44769fd18762275037d",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/M_CH14_Walnut.uasset": "7bafa87d647b641d8cb0a98f63f199701be5f753338a4485c3f0aca8a9c9ea99",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Canvas_Color.uasset": "b9a7d4ff32af57ae5fb36da4933b88d375bbcfa15e9c1bdfea976e7eb662fe92",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Canvas_DX.uasset": "8119ff553196e11189059f0d67d970103d727e08323fcdf703abca1339c8a0d1",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Canvas_ORM.uasset": "4296a975080f3e97a77aa3d4d03b66889f544e06664dcbe25ada38bd0420b4ce",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Glaze_Color.uasset": "32e5f85c0573a0b8641447b33e9ab9856bc22cce04c2102678cbc3a617bcb2f0",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Glaze_DX.uasset": "472fb16231cfecfc90615c285372e50c48a0ea8befce7484061fb2a81aca9749",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Glaze_ORM.uasset": "62f7bb9ff9bc0d5d232ce9013ddc8156b3501d41fa005bf02401c1dc000fd543",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Granite_Color.uasset": "f08fac942c5c8483654b5c3ea54772440b03a2d0918f4262c5bfa60a5b215526",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Granite_DX.uasset": "3cd6fac41c9926dcad7fd25a2d8d3b50a803d4df4aba141160e948302fb8c0a1",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Granite_ORM.uasset": "f027ab1d4d87597be77cd8fde3463dc0b65768ee648c5b1ece9de51935772c51",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Leather_Color.uasset": "ad6417806fd8700d07d122d66ea86dfa4223a7e997f0f15ad1e7a428be4fc7d3",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Leather_DX.uasset": "6575389eda017888ae0365d73b2a6404090e7db0728b8023dca5ea00d461ef1c",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Leather_ORM.uasset": "bc99ca0934372f400522e67f62ce087c1f70ab062d594b01edef970cf88e36a5",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Steel_Color.uasset": "f7256d2015a813e229149b376cf4c7106668ba4fc66d7ccacb74598a2b41143e",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Steel_DX.uasset": "2a98c8bd69a5dca47f21fc20e8675210e4645a1a8b6b2962eaba8fb85ca7e2c8",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Steel_ORM.uasset": "1995e3aedc9efb28d38b51b93562ea5b84a5f7df8ecbb386c5abebad91b9e1d6",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Walnut_Color.uasset": "ce2097408056a76f63a70f57dd8bc77c7e9a6f426a46cae0036dd8d37104638a",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Walnut_DX.uasset": "6670b60bcd369e95b07c8c17ef250a0aed20b9301cc2553f824fbfbba838e0ce",
+  "Content/BenRenZaiChang/CedarHollow/Art14/Surfaces/T_CH14_Walnut_ORM.uasset": "bbc91c9e93cc0f665ca49e44595da05fa37cb624cca69a3f47d7970354b5e4d4",
+  "Content/Maps/Asylum/L_Asylum_Arrival_01.umap": "4454ef1ffb96827b0e991b692d2dab46f4ca654458982bc98b1dd3106b79ca85",
+  "Content/Maps/Prologue/Rooms02/L_PR02_CedarHollowPD.umap": "b16805217bd66fbf4b24e0e9b8c5b980fa9b042450bdec29e6db95660d6f3ad8",
+  "Content/Maps/Prologue/Rooms02/L_PR02_MercerHome.umap": "b5282bd2ae5caa17a26281d6e74466c45b6b6effc9561477be7933e2f76ac1c0",
+  "Source/WastelandAdventure/Interaction/WAInteractionHand.cpp": "9d90802bc468a1b4ec202afe4bef6ee1bb47a97418d387d7e189eccbed0d2b5e",
+  "Source/WastelandAdventure/Prologue/WAHomeGestures.cpp": "286fab8c3c230d34ec2cc0d3c93967fe1df6835a53ddaa7ea8f9ebcb2e94c19b",
+  "Source/WastelandAdventure/Prologue/WAPrologue.cpp": "3e257534b445702c6a750ab8063bb50aaab56921cca5c5d5bd5de35414146c8f",
+  "Source/WastelandAdventure/RainNight/WARainNight.cpp": "56102394344aded2a0215134e560b036e4c8398fccbe60ff5faed191054ca443",
+  "Tests/Prologue/Art14Maps.json": "2b1bcbec4d342931bb0b46f7e5ae70e4550110f567e38b0a76f2dd02c91d3a63",
+  "Tests/Prologue/AuditArt14.py": "574bc9e5ec3fccc8e308c2ce1bf5b46ee142fedf3f35aaf033de7dd2d43256cd",
+  "Tests/Prologue/CheckHome.py": "9b395885b8c65cfcc4fac5efaf0eb13ec967a3b9b9e420e15d024e49179951d5",
+  "Tests/Prologue/VisualWalk.py": "e2a558868ce3f82c043282447b9f13359b66c77b976ef7a6ee4adba4e3da3533"
+ }
+}

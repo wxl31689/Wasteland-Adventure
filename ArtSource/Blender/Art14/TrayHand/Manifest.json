@@ -1,0 +1,19 @@
+{
+ "SK_FP08_Mercer": {
+  "tris": 53574,
+  "uv": 1,
+  "flat": 0,
+  "verts": 26819,
+  "poses": [
+   "Relax",
+   "Cup",
+   "Paper",
+   "Phone",
+   "Write"
+  ],
+  "sha": "2e008bb83cbbe20c526ea434161ce261cb5ad46e0252721879d5773cc1243fd2",
+  "altered": 3468,
+  "maxMM": 3.9782967567443848,
+  "group": "TrayHand"
+ }
+}

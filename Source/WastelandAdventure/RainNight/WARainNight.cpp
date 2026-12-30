@@ -105,7 +105,7 @@ AWARainMode::AWARainMode()
 namespace RainNight
 {
 // Scope to these offline maps. A tagged override can be removed at PIE shutdown.
-static void SetClarity(bool bEnable)
+static void SetClarity(bool bEnable, const UWorld* World)
 {
     const FName Tag(TEXT("RainNight.Clarity"));
     const auto Set = [bEnable, Tag](const TCHAR* Name, const TCHAR* Value)
@@ -125,18 +125,32 @@ static void SetClarity(bool bEnable)
     Set(TEXT("r.Tonemapper.Sharpen"), TEXT("0.4"));
     Set(TEXT("r.MaxAnisotropy"), TEXT("8"));
     Set(TEXT("r.Streaming.MipBias"), TEXT("0"));
+    // The lowest texture preset requests only 30% of the on-screen texel density.
+    // Keep the streaming budget and higher quality choices intact.
+    const FString Map = World->GetMapName();
+    if (Map.EndsWith(TEXT("L_PR02_MercerHome")) || Map.EndsWith(TEXT("L_PR02_CedarHollowPD"))
+        || Map.EndsWith(TEXT("L_Asylum_Arrival_01")))
+    {
+        const TCHAR* Key = TEXT("r.Streaming.Boost");
+        IConsoleVariable* Density = IConsoleManager::Get().FindConsoleVariable(Key);
+        if (Density && (!bEnable || (Density->GetFloat() < 1.f
+            && (Density->GetFlags() & ECVF_SetByMask) <= ECVF_SetByScalability)))
+        {
+            Set(Key, TEXT("1"));
+        }
+    }
 }
 }
 
 void AWARainMode::BeginPlay()
 {
     Super::BeginPlay();
-    RainNight::SetClarity(true);
+    RainNight::SetClarity(true, GetWorld());
 }
 
 void AWARainMode::EndPlay(const EEndPlayReason::Type Reason)
 {
-    RainNight::SetClarity(false);
+    RainNight::SetClarity(false, GetWorld());
     Super::EndPlay(Reason);
 }
 

@@ -5,7 +5,7 @@
 UWAInteractionHand::UWAInteractionHand()
 {
     static ConstructorHelpers::FObjectFinder<USkeletalMesh> Mesh(
-        TEXT("/Game/BenRenZaiChang/CedarHollow/Prologue/Hands08/SK_FP08_Mercer.SK_FP08_Mercer"));
+        TEXT("/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP08_Mercer.SK_FP08_Mercer"));
     SetSkeletalMesh(Mesh.Object);
     SetAbsolute(true, true, true);
     SetCollisionEnabled(ECollisionEnabled::NoCollision);

@@ -1,0 +1,29 @@
+{
+ "SM_CH_Type": {
+  "tris": 13920,
+  "uv": 2,
+  "flat": 0,
+  "verts": 7024,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_Type",
+  "before": 69360,
+  "boundsChange": 0.24000073080062734,
+  "group": "Header",
+  "box": [
+   [
+    -275.6500005722046,
+    -19.90002542734146,
+    -11.600000411272049
+   ],
+   [
+    275.6500005722046,
+    19.90004926919937,
+    12.200000137090683
+   ]
+  ],
+  "sha": "145b1ecfac6feb4f17a61c10a2e28a2c571fe1917c90533612c1d314aa1f6c0d",
+  "slots": [
+   "Dull_gilt"
+  ],
+  "detail": 7024
+ }
+}

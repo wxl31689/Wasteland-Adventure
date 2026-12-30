@@ -84,15 +84,15 @@ AWAProloguePlayer::AWAProloguePlayer()
     RightHand = CreateDefaultSubobject<UWAInteractionHand>(TEXT("RightHand"));
     RightHand->SetupAttachment(GetCapsuleComponent());
     static ConstructorHelpers::FObjectFinder<USkeletalMesh> PrologueHand(
-        TEXT("/Game/BenRenZaiChang/CedarHollow/Prologue/Hands09/SK_FP09_Mercer.SK_FP09_Mercer"));
+        TEXT("/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP09_Mercer.SK_FP09_Mercer"));
     RightHand->SetSkeletalMesh(PrologueHand.Object);
     Receiver = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("Receiver"));
     Cradle = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("Cradle"));
     PenInHand = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("PenInHand"));
     static ConstructorHelpers::FObjectFinder<UStaticMesh> Handset(
-        TEXT("/Game/BenRenZaiChang/CedarHollow/Prologue/Hands08/SM_FP08_Receiver.SM_FP08_Receiver"));
+        TEXT("/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP08_Receiver.SM_FP08_Receiver"));
     static ConstructorHelpers::FObjectFinder<UStaticMesh> Base(
-        TEXT("/Game/BenRenZaiChang/CedarHollow/Prologue/Hands08/SM_FP08_Cradle.SM_FP08_Cradle"));
+        TEXT("/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP08_Cradle.SM_FP08_Cradle"));
     Receiver->SetStaticMesh(Handset.Object);
     Cradle->SetStaticMesh(Base.Object);
     PhoneCord = CreateDefaultSubobject<UInstancedStaticMeshComponent>(TEXT("PhoneCord"));

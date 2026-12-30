@@ -1,0 +1,26 @@
+{
+ "Content/Maps/Asylum/L_Asylum_Arrival_01.umap": {
+  "before": "4454ef1ffb96827b0e991b692d2dab46f4ca654458982bc98b1dd3106b79ca85",
+  "after": "874de0e08572866018fc2d9070085e96512d8f6f089d5f41e182928b3c6fa25e"
+ },
+ "Content/Maps/Prologue/Rooms02/L_PR02_CedarHollowPD.umap": {
+  "before": "b16805217bd66fbf4b24e0e9b8c5b980fa9b042450bdec29e6db95660d6f3ad8",
+  "after": "0eda48d35158ff8380c23fbf1ba77634f2d381b7e9171045f6b4428cf2d05792"
+ },
+ "Content/Maps/Prologue/Rooms02/L_PR02_MercerHome.umap": {
+  "before": "b5282bd2ae5caa17a26281d6e74466c45b6b6effc9561477be7933e2f76ac1c0",
+  "after": "bd21da7463e01427282cbc94d9cdadf3f5fde5eccfdccfa10fa09991425906ce"
+ },
+ "Tests/Prologue/AuditArt14.py": {
+  "before": "574bc9e5ec3fccc8e308c2ce1bf5b46ee142fedf3f35aaf033de7dd2d43256cd",
+  "after": "5f99c673bd1cfef6aa714e012f0165ac9c4c561a8628c094f5e72e7e5a31dc1f"
+ },
+ "Tests/Prologue/CheckHome.py": {
+  "before": "9b395885b8c65cfcc4fac5efaf0eb13ec967a3b9b9e420e15d024e49179951d5",
+  "after": "f1f13f47d705b8967b26b9fd57f62ffe8f22095f89fd06f734c3404e9fd7707b"
+ },
+ "Tests/Prologue/VisualWalk.py": {
+  "before": "e2a558868ce3f82c043282447b9f13359b66c77b976ef7a6ee4adba4e3da3533",
+  "after": "56ce15823b6db2fef0de5b3fbb8cd453808598c392f5f4e92578d0456044050c"
+ }
+}

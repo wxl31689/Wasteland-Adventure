@@ -20,6 +20,12 @@ home=run['traces']['Cup']['mesh']
 model={'SK_FP11_Home':art, 'SK_FP12_Home':art.parent/'Hands12',
        'SK_FP13_Home':art.parent/'Hands13'}[home]
 paths=[morning,room,model/'HomeHand.blend',art/'HomeDoor.blend',paper/'PaperHand.blend',paper/'Receipt_Game.blend',record]
+edition=art.parents[1]/'Art14'
+art14=morning.resolve()==(edition/'Props/Props_Game.blend').resolve()
+if art14:
+    assert home=='SK_FP13_Home' and room.resolve()==(edition/'Rooms/Rooms_Game.blend').resolve()
+    paths[2:4]=[edition/'HomeHand/HomeHand_Game.blend',edition/'Door/Door_Game.blend']
+    paths[5]=edition/'Paper/Paper_Game.blend'
 report={'sha256':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in paths},'actions':{}}
 b.ops.wm.read_factory_settings(use_empty=True)
 
@@ -86,10 +92,13 @@ shapes(paths[5],{'Slip':'SM_I03_Receipt'},[100,-100,100])
 shapes(room,{k:'SM_CH_PR02_H_'+k for k in ['Sideboard','Entry']},[-100,100,100])
 shapes(morning,{'Cup':'SM_CH_PR01_CoffeeCup','Phone':'SM_CH_PR01_DeskPhone',
                 'Candle':'SM_CH_PR01_EighthCandle','Box':'SM_CH_PR01_CandleBox','Place':'SM_CH_PR01_PlaceSetting'},[-100,100,100])
-v,tri=models['Phone']
-receiver,cradle=phone_parts(v,tri)
-models['Phone']=(v,receiver)
-models['Cradle']=(v,cradle)
+if art14:
+    shapes(morning,{'Phone':'SM_FP08_Receiver','Cradle':'SM_FP08_Cradle'},[-100,100,100])
+else:
+    v,tri=models['Phone']
+    receiver,cradle=phone_parts(v,tri)
+    models['Phone']=(v,receiver)
+    models['Cradle']=(v,cradle)
 
 class Target:
     def __init__(self,name,p=(0,0,0),yaw=0):

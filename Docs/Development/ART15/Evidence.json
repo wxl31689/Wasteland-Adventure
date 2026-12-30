@@ -1,0 +1,968 @@
+{
+ "dailyHEAD": "f81bae236c517919ffe9419e743b48dd5c5990d5",
+ "mainHEAD": "018669c483e5e91f419b2491b77b099df7eb4861",
+ "environment": "Windows x64, Unreal Engine 5.9.0-61469031, D3D12, GeForce GTX 1650, Blender 4.5.3 LTS / Cycles",
+ "timezone": "UTC+08:00",
+ "files": {
+  "Docs/Development/ART14/Inventory.json": "230715ca9e9e8c9845fbcbd2bbb74875cdf4a375c16875a6db8e5be28a8c4446",
+  "Docs/Development/ART15/Release.json": "787282fd9743700809cebfc210272c4457651fb55e65c6a569b7647d5200f147",
+  "Docs/Development/ART15/Transition.json": "46aaeb68cbe05c43e4b82743cc0bbcecb89bce18f0103dae184fd1214d5dec34",
+  "Tests/Prologue/Art15Maps.json": "369d3372f9a8a2807cc95fea19b82bcd8d8684cce9232cd3876196000d714768",
+  "Tests/Prologue/CheckHome.py": "f1f13f47d705b8967b26b9fd57f62ffe8f22095f89fd06f734c3404e9fd7707b",
+  "ArtSource/Blender/Art15/Models/Ledger.json": "885de69479d0525411f3b4594d6a4f49336848291ef64c49c7ae25e75bee09b7",
+  "ArtSource/Blender/Art15/Close/Fittings.json": "70142f22e9cfedf3b1912737ca299d2fb30a61e9c02806e13cef8e6a4d61bc41",
+  "Tests/BuildEditor.ps1": "f7a66eeb67d75b4ad654063f20abbc1094180aef0f826f300b1782b36c8d6f86",
+  "WastelandAdventure.uproject": "728b9c092b38071c24c1ac0db037dc44b0a6bacf3eb34e4356654b174e86be0e",
+  "Docs/Development/ART15/WorldAssets.md": "fdbeabb9d9bb2a27a610b5fa92b7456d78d20f483f2d08ffdc19ec229c5687a0"
+ },
+ "logs": {
+  "Saved/Verification/Art14/MainBuild1.txt": "f49d5eea850b6cbf91ed05841ed28a0ad52338c8044129306fadc4f889978eec",
+  "Saved/Verification/Art14/MainBuild2.txt": "fd6265f6dde211f15b8b82c6b9fb5cfa060d120af6ff2adc53a379db28f95bbc",
+  "Saved/Verification/Art14/MainBuild3.txt": "17aee39104168ab98caae24f1167c5912d0ee39229d25ddd7eb7f8db957aef33",
+  "Saved/Verification/Art15/Applied.json": "0fbf89fa8f0423e96e2aa8710c681977fa4b2d29d2ae5eb9d266a44537e069ac",
+  "Saved/Verification/Art15/Apply1.log": "5307383e3cca3852da5e5e3c65f3eb9dd52d59c6e6a55659554666230e87d8a6",
+  "Saved/Verification/Art15/Apply2.log": "08a087907dc815a7732072f64be5c56fcd197fd12959e1adcfec152887d2cb7c",
+  "Saved/Verification/Art15/Basin1.log": "a0258781f931e00f2193d2252dab681a4136a8133291a61124dfce6c1c8f5222",
+  "Saved/Verification/Art15/Basis.json": "71668119723aa7b495eeac9b78e6cc075381a2db8be01621885ea8da11e1359b",
+  "Saved/Verification/Art15/Basis1.log": "f3998ccf06fb28283b2646bad83a9de577942fc96e057efd35acbbe9457027af",
+  "Saved/Verification/Art15/BeforeClose_Campus.json": "fd8bfed4f7afe5655c98c78737b83c36bb29356ee7ef1e4880b1ba76015f138f",
+  "Saved/Verification/Art15/BeforeClose_Home.json": "5a9e7ea7a3eadfe7137ef1c92949ad4b2f63e078b32abbdf237757a90e03bf9b",
+  "Saved/Verification/Art15/BeforeClose_Station.json": "26c7a3522fc06b90f57e20f0d06cda1c1a4e1a8ab6e6ebea98bcf12de1bf0f99",
+  "Saved/Verification/Art15/Campus.json": "328380aaa66f76d6a558105c921449a048036c7de230d5dcb00d7e50e9cd21c5",
+  "Saved/Verification/Art15/Census.json": "57fa071b75291fc7b6c2dfa5373bcb9170c9486e091034c06695be01222ee0a4",
+  "Saved/Verification/Art15/Close1.log": "7bb76cdbd17e3e329a18598532e9ee02478e41d5455789ff284f606ac38c7600",
+  "Saved/Verification/Art15/CloseMeasurements.json": "81e4a2f9e75fe8ca5e35b96a73883e89f4c39ffe270d35784d687fe23084ab58",
+  "Saved/Verification/Art15/CloseProbe.txt": "6f6e8046f392f9ffaaf34fe0b1bcb500b6989ef30a452d1710e2a6ab0facffa3",
+  "Saved/Verification/Art15/Cut1.txt": "9a4febec3ea11a2435a2f11907fa7ad20fa6624a4b843a67277cca0ccf70d10b",
+  "Saved/Verification/Art15/Cut2.txt": "054e50973cd768511038d804926c59dea68694c3ae7f4839952c082d4efd5891",
+  "Saved/Verification/Art15/Cut3.txt": "4305b113dfabfb1242edd9fbcbb9bc7de96c4ba105bc622a1031916d09b26f38",
+  "Saved/Verification/Art15/Cut4.txt": "7a56b91948b1f1026084ff913dd66a0039cbb6e8c1298fe8da1bd53c0566318e",
+  "Saved/Verification/Art15/Cut5.txt": "b3bf14953b1d2c98c13b903dee0309b97a1ba53009de79fd7a5b700479463355",
+  "Saved/Verification/Art15/Echo1.txt": "4277ee231a630851644726b64ac331a7d62f3cdf9bdfb9ccc10fbf89cb7c6d62",
+  "Saved/Verification/Art15/Echo2.txt": "2f310822151e784728448a51da60795523f23bfc7d14c18500c82d6da990318a",
+  "Saved/Verification/Art15/Finish.json": "67d86d98b956d4c186dd13e72906589ccf071f11970804f85db2b545d9514c77",
+  "Saved/Verification/Art15/Fit1.txt": "70bdd4a76f58dec6ec2c4af543cc1a490b0ef09860520845a3914df441b986ff",
+  "Saved/Verification/Art15/Fit2.txt": "9c6bc6e8b39913852af8093675d1863955b3800324ebf362e8eca85c3d972133",
+  "Saved/Verification/Art15/FitPlates2.txt": "3453ba0efc39f72b0c6affc9370c37734d284d7efbeaa68b396514a422cea13c",
+  "Saved/Verification/Art15/FitPlates3.txt": "671e174da69df099aae85e6e41d531a52be014e7904ac0663acaa0434fb243fd",
+  "Saved/Verification/Art15/Fitted.json": "36c7d7c17ffaee47ce16b99c1aeb9c15689f383b4db540e7badfbe78c17153e4",
+  "Saved/Verification/Art15/FittingsUE.json": "985e07b1c7ead82ecafe2119f0d4cd2e5e3ad387f99c308ab543f542fe4a559a",
+  "Saved/Verification/Art15/Frames1.txt": "1ed35d74d891335b2d6bd866009b98fedfcd2d3cf6d355ed8bd5e3106bde1f2c",
+  "Saved/Verification/Art15/Frames2.txt": "6d4bdd94d37be863323ae6650f759722420a7c96027302d4fc33ebe49f5dd686",
+  "Saved/Verification/Art15/Frames3.txt": "1d35cc8e0daf487abee5e716f7106a4a17f1a8020f307c6451bdb033ca292f28",
+  "Saved/Verification/Art15/Frames4.txt": "0da26f76b10676c61fd1bad0319d7ae13256a008b74bbc59d0280a53472df4de",
+  "Saved/Verification/Art15/Frames5.txt": "5c1b1ee152a305a7983be137e49a68e2918ebfda0c5f3d70e73424ce53663da4",
+  "Saved/Verification/Art15/Frames6.txt": "d02980423c8feb4ff38b8e81cdbf3ef70f38f4b235f89cfc95da161ccf9a18a7",
+  "Saved/Verification/Art15/Frames7.txt": "1d6433704a8e6991d6682b636da9415f6cb5da5871aaa1f9e7a451b8ab43ed83",
+  "Saved/Verification/Art15/Frames8.txt": "f79ad578ebd8b397dc63a036a9939ebfd2fd6610fa2d9d9a149b481c0934d959",
+  "Saved/Verification/Art15/Frames9.txt": "cb7463d64257f787a5ba0d5daa19c5e7b0637f5f142ed8d5471fc534848388c6",
+  "Saved/Verification/Art15/Galley1.txt": "776dc653909ef16c7ae72d6c296c7e4ceaa12776e774495c62d06d7bb991f781",
+  "Saved/Verification/Art15/Galley2.txt": "9d4f92bd7b3b3d6ab2977fc5b02ee92eb8bda8df040a94d98e8c55dad258828c",
+  "Saved/Verification/Art15/Galley3.txt": "10d5efd0f5ec2ab618d95d8880b37be6af6df30f55a61e79b14315260a22ebb1",
+  "Saved/Verification/Art15/Galley4.txt": "225fc826b5bdca494e1823e34466cfde7fc952e89af80ffebc3522a13d129161",
+  "Saved/Verification/Art15/GalleyCheck2.json": "64e8b3bcd4924984e7c8138b72b92e0e764e6db03b040a7dd4c3d62118da9a4b",
+  "Saved/Verification/Art15/GalleyCheck2.txt": "f71d196a54e9a1c530bf9cbe1ea731aa90c258d18f43dae30fe18608cf76f172",
+  "Saved/Verification/Art15/GalleyCheck3.json": "f6b8193c81120859206bedea4f55a64574eafb8d6414ab50ff35e2a551fc7ee6",
+  "Saved/Verification/Art15/GalleyCheck3.txt": "0d9c393399ba2ca1dba0983c4a45de8f5a6a5ab614b133309bdc6c4794c4ab23",
+  "Saved/Verification/Art15/GalleyCheck4.json": "f25719869c8cdcbc1c7a27cfa271f6270e9eefd95d1bd315409ec9218f54eaf8",
+  "Saved/Verification/Art15/GalleyCheck4.txt": "eda9e9a18293a02c05b6b554df70f27b62d2cb43dc356179f539e140da5725e2",
+  "Saved/Verification/Art15/GalleyReview2.txt": "5645c2b32559e15ff35c74a270304761a39eee86054512861a0b780d565407fa",
+  "Saved/Verification/Art15/GalleyReview3.txt": "36b0294a151b2e7ed7f24c863275542d34e57353b1ccc1c2a5f3ed391f3cba5e",
+  "Saved/Verification/Art15/GalleyReview4.txt": "9f5e4cec595f71ee171d7d9c4193400facbe7def664bbb066bf94748b539be86",
+  "Saved/Verification/Art15/Grain.txt": "39ec2a595bec85e9d550dc05df2170a157c9c1357ce08e4a3caea43a14384acd",
+  "Saved/Verification/Art15/Home.json": "952139fcded3af50a274ce4912368b887ca377b489afb80b560a5d1d2aa3a9e6",
+  "Saved/Verification/Art15/Imported.json": "a08afba09c8c4a815c0736a66772d87683d8cfa6ef1b2e9cb165098f6803a819",
+  "Saved/Verification/Art15/In1.log": "daf2155af4bb2a1d534d3279df3a6e19b5b156b2382234ed19554c096c5b2049",
+  "Saved/Verification/Art15/In2.log": "327d4730bb0b391406a23bfe95966f1fe51e1cb7d860f10f2db9cea0f585460e",
+  "Saved/Verification/Art15/In3.log": "bc9eb3b3cc656913a27f4c94d8c9776970bace91c2956717f1ee0c7bbb9c2b3c",
+  "Saved/Verification/Art15/In4.log": "4198f200448594a4e108bbbdc26452e566d41768a4ecd75ff1d1261b3aaaa79c",
+  "Saved/Verification/Art15/InspectTown.txt": "2d4605375e62c0d4aac7aa13a830117cbe426c438cbabf1f12bff8a2bfc63314",
+  "Saved/Verification/Art15/Kitchen1.log": "96a11e6f760e1be9daa0d6ae0ccce32a2ed8aca13615e01fbd5b1b357a6f97f1",
+  "Saved/Verification/Art15/MainClose1.log": "13bcdc290324773edcf7e0653974bf7cb0866aead0afb3c60d568706b9bf28bf",
+  "Saved/Verification/Art15/MainKitchen1.log": "6169629437a92b1ad13dd9a953cf014d00697f723b3d9c84fc9f7c6971730f46",
+  "Saved/Verification/Art15/MainKitchen2.log": "f02543858466e2d26bde49785bd65ae23cc7319adf8b18de3dfd0c9453f63cf8",
+  "Saved/Verification/Art15/MainPlay.log": "74ebf5815dcb2caedada13a4099202884f62a70703376d839f54b1e5e21cffe1",
+  "Saved/Verification/Art15/MainPlay2.log": "05d59cb51bf192c317c97936f8a5e9cad73e232afec763b3c23352d7fa3ff5c1",
+  "Saved/Verification/Art15/Mat1.log": "53121a165164a176d6689be312c0627984ff2aac8e28b86541bb22102a22ca28",
+  "Saved/Verification/Art15/MeasureWindow.txt": "480e5ea4110faa28723f8b4819873d50b8e21e91f9f3f04c73e7b291260eac05",
+  "Saved/Verification/Art15/Pilot.txt": "c2e1fc4dc9cca5265f2c2595ed2a267a961383117fd895d41f43711d1efefe3b",
+  "Saved/Verification/Art15/Positions.json": "522de721353b1ce9ea53149c3aac19fd7ea8838168512a3174112ba78fe0220d",
+  "Saved/Verification/Art15/Review1.txt": "7efe7868abf2d61cfa4d93a27aae970f2cf221382587964245bc34f731f04d58",
+  "Saved/Verification/Art15/Review2.txt": "9ca96f8530a20c9e47d0765ce343f85d7cdc8b09bbc29fdef8526a885b93f886",
+  "Saved/Verification/Art15/Review3.txt": "e413bfbdabdeaa7fc47d1f4eae366cb4102a9d002684cc547376ec5fd321f7d0",
+  "Saved/Verification/Art15/Review4.txt": "143e49e91003bdbd3dc63dee015c74c33baa0715c8a3423e68db319575b23132",
+  "Saved/Verification/Art15/Review5.txt": "67e5386106822558a0999bc24191947c10b65e8956224a4e105c13a37ef8e310",
+  "Saved/Verification/Art15/Station.json": "0be378ecfd0854403232b69b83e0e278493359558c560ef5f676510cdbeca73d",
+  "Saved/Verification/Art15/Study1.log": "9d5c8c6191a4efd1646f7a1f071d209c72e8a1744a86872a0717aa6fa0c0aac4"
+ },
+ "runs": {
+  "MainPlay2": {
+   "log": "MainPlay2.log",
+   "arguments": "-Art14",
+   "folder": "Saved/Verification/Art14/PIE_20261230_070628",
+   "resultSHA256": "0729773b78365bb712f50fe24bdb3153cdc617a033ccc24fc5708a228ca634e7",
+   "checks": 17,
+   "states": [
+    "far blocked",
+    "at table",
+    "cancel",
+    "before touch",
+    "locked on reach",
+    "cup",
+    "before pinch",
+    "packed",
+    "stood up",
+    "before Phone",
+    "home phone optional",
+    "before Door",
+    "travel with slip",
+    "station report heard",
+    "inspect log",
+    "signed",
+    "leave desk"
+   ],
+   "stages": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "errorsBeforePlay": 13,
+   "pictures": 36,
+   "levels": {
+    "Home": {
+     "world": "/Game/Maps/Prologue/Rooms02/UEDPIE_0_L_PR02_MercerHome.L_PR02_MercerHome",
+     "mode": "WAPrologueMode",
+     "pawn": "WAProloguePlayer",
+     "position": [
+      -7194.0,
+      0.0,
+      -5908.849998
+     ],
+     "settings": {
+      "r.ShadowQuality": 3,
+      "r.AmbientOcclusionLevels": 1,
+      "r.ContactShadows": 1,
+      "r.AntiAliasingMethod": 2,
+      "r.Shadow.MaxResolution": 1024
+     },
+     "offset": 0.0,
+     "sha256": "4BF07EE2EF543047831677E9A27EA6402F0BDC34DD47CE44E021F7B98A9C9C85",
+     "boost": 1.0,
+     "poolMB": 400,
+     "bias": 0.0,
+     "surfaces": 50,
+     "collisionPairs": 0,
+     "screenPercentage": 100.0,
+     "sets": {
+      "CH14_Breakfast": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Breakfast",
+      "CH14_House": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_House"
+     },
+     "replaced": 60,
+     "hand": "/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP13_Home.SK_FP13_Home"
+    },
+    "Station": {
+     "world": "/Game/Maps/Prologue/Rooms02/UEDPIE_0_L_PR02_CedarHollowPD.L_PR02_CedarHollowPD",
+     "mode": "WAPrologueMode",
+     "pawn": "WAProloguePlayer",
+     "position": [
+      -7209.0,
+      2100.0,
+      -5908.849998
+     ],
+     "settings": {
+      "r.ShadowQuality": 3,
+      "r.AmbientOcclusionLevels": 1,
+      "r.ContactShadows": 1,
+      "r.AntiAliasingMethod": 2,
+      "r.Shadow.MaxResolution": 1024
+     },
+     "offset": 0.0,
+     "sha256": "D3F912A92F99B9339C12AF6D75BE610C8CE92121B1C91B9F351F5BA8D4A03136",
+     "boost": 1.0,
+     "poolMB": 400,
+     "bias": 0.0,
+     "surfaces": 69,
+     "collisionPairs": 0,
+     "screenPercentage": 100.0,
+     "sets": {
+      "CH14_Desk": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Desk",
+      "CH14_Records": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Records"
+     },
+     "replaced": 77,
+     "hand": "/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP09_Mercer.SK_FP09_Mercer"
+    },
+    "Campus": {
+     "world": "/Game/Maps/Asylum/UEDPIE_0_L_Asylum_Arrival_01.L_Asylum_Arrival_01",
+     "mode": "WAArrivalMode",
+     "pawn": "BP_ThirdPersonCharacter_C",
+     "position": [
+      0.0,
+      -6840.0,
+      92.150002
+     ],
+     "settings": {
+      "r.ShadowQuality": 0,
+      "r.AmbientOcclusionLevels": 0,
+      "r.ContactShadows": 1,
+      "r.AntiAliasingMethod": 2,
+      "r.Shadow.MaxResolution": 512
+     },
+     "offset": 0.0,
+     "sha256": "BE25DF428552A42CB3AA27E22BC51C34AB92C5C443BD106BD1D2CFEB295D12D6",
+     "boost": 1.0,
+     "poolMB": 400,
+     "bias": 0.0,
+     "surfaces": 348,
+     "collisionPairs": 94,
+     "screenPercentage": 100.0,
+     "sets": {
+      "CH14_South": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_South",
+      "CH14_Grounds": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Grounds",
+      "CH14_Ward": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Ward",
+      "CH14_Clinic": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Clinic",
+      "CH14_Infirmary": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Infirmary",
+      "CH14_Lobby": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Lobby"
+     },
+     "replaced": 20
+    }
+   },
+   "restoredBoost": 0.30000001192092896,
+   "complete": true,
+   "scriptSHA256": "977c10fb582a1af6f04bd34e76141625b76af31dd5171db4ea0e1ac7b02e5719",
+   "mapListSHA256": "0fbf89fa8f0423e96e2aa8710c681977fa4b2d29d2ae5eb9d266a44537e069ac",
+   "traceFrames": {
+    "Cup": 1003,
+    "Slip": 2175,
+    "Phone": 1563,
+    "Door": 1006
+   }
+  },
+  "MainClose1": {
+   "log": "MainClose1.log",
+   "arguments": "-Art14 -Art15Close",
+   "folder": "Saved/Verification/Art14/PIE_20261230_210849",
+   "resultSHA256": "8f8b3131a5eb5cdb9addcf50887d84768735d4b7119858ac79091a5c2dd5f0d4",
+   "checks": 8,
+   "states": [
+    "after cup",
+    "packed",
+    "stood up",
+    "travel with slip",
+    "station report heard",
+    "inspect log",
+    "signed",
+    "leave desk"
+   ],
+   "stages": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "errorsBeforePlay": 13,
+   "pictures": 17,
+   "levels": {
+    "Home": {
+     "world": "/Game/Maps/Prologue/Rooms02/UEDPIE_0_L_PR02_MercerHome.L_PR02_MercerHome",
+     "mode": "WAPrologueMode",
+     "pawn": "WAProloguePlayer",
+     "position": [
+      -7194.0,
+      0.0,
+      -5908.849998
+     ],
+     "settings": {
+      "r.ShadowQuality": 3,
+      "r.AmbientOcclusionLevels": 1,
+      "r.ContactShadows": 1,
+      "r.AntiAliasingMethod": 2,
+      "r.Shadow.MaxResolution": 1024
+     },
+     "offset": 0.0,
+     "sha256": "B7F0933169B8217091C2155747974D5D215CD7E34F9717F0F77FBDF0C20BAAC3",
+     "boost": 1.0,
+     "poolMB": 400,
+     "bias": 0.0,
+     "fittings": [
+      "CH15_Range",
+      "CH15_ColdStore",
+      "CH15_TapSet"
+     ],
+     "surfaces": 50,
+     "collisionPairs": 0,
+     "screenPercentage": 100.0,
+     "sets": {
+      "CH14_Breakfast": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Breakfast",
+      "CH14_House": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_House"
+     },
+     "replaced": 60,
+     "hand": "/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP13_Home.SK_FP13_Home"
+    },
+    "Station": {
+     "world": "/Game/Maps/Prologue/Rooms02/UEDPIE_0_L_PR02_CedarHollowPD.L_PR02_CedarHollowPD",
+     "mode": "WAPrologueMode",
+     "pawn": "WAProloguePlayer",
+     "position": [
+      -7209.0,
+      2100.0,
+      -5908.849998
+     ],
+     "settings": {
+      "r.ShadowQuality": 3,
+      "r.AmbientOcclusionLevels": 1,
+      "r.ContactShadows": 1,
+      "r.AntiAliasingMethod": 2,
+      "r.Shadow.MaxResolution": 1024
+     },
+     "offset": 0.0,
+     "sha256": "0EDA48D35158FF8380C23FBF1BA77634F2D381B7E9171045F6B4428CF2D05792",
+     "boost": 1.0,
+     "poolMB": 400,
+     "bias": 0.0,
+     "fittings": [
+      "CH15_WaterStation",
+      "CH15_ReceiverBank",
+      "CH15_Carriage"
+     ],
+     "surfaces": 69,
+     "collisionPairs": 0,
+     "screenPercentage": 100.0,
+     "sets": {
+      "CH14_Desk": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Desk",
+      "CH14_Records": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Records"
+     },
+     "replaced": 77,
+     "hand": "/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP09_Mercer.SK_FP09_Mercer"
+    },
+    "Campus": {
+     "world": "/Game/Maps/Asylum/UEDPIE_0_L_Asylum_Arrival_01.L_Asylum_Arrival_01",
+     "mode": "WAArrivalMode",
+     "pawn": "BP_ThirdPersonCharacter_C",
+     "position": [
+      0.0,
+      -6840.0,
+      92.150002
+     ],
+     "settings": {
+      "r.ShadowQuality": 0,
+      "r.AmbientOcclusionLevels": 0,
+      "r.ContactShadows": 1,
+      "r.AntiAliasingMethod": 2,
+      "r.Shadow.MaxResolution": 512
+     },
+     "offset": 0.0,
+     "sha256": "874DE0E08572866018FC2D9070085E96512D8F6F089D5F41E182928B3C6FA25E",
+     "boost": 1.0,
+     "poolMB": 400,
+     "bias": 0.0,
+     "fittings": [
+      "CH15_PressedNickel",
+      "CH15_PrivacyScreen",
+      "CH15_ShutterBrass"
+     ],
+     "surfaces": 348,
+     "collisionPairs": 94,
+     "screenPercentage": 100.0,
+     "sets": {
+      "CH14_South": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_South",
+      "CH14_Grounds": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Grounds",
+      "CH14_Ward": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Ward",
+      "CH14_Clinic": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Clinic",
+      "CH14_Infirmary": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Infirmary",
+      "CH14_Lobby": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Lobby"
+     },
+     "replaced": 20
+    }
+   },
+   "restoredBoost": 0.30000001192092896,
+   "complete": true,
+   "scriptSHA256": "b16b91b369a8b724717c0e6d6c5aed4daaf04344db546bc677ac5187eb7c3491",
+   "mapListSHA256": "658010dc9c732190b967d0514919ea4276f97b4f5b1038511122832dd405b1fc",
+   "following": {
+    "CH15_PressedNickel": {
+     "frames": 2958,
+     "travel_cm": 143.85070741779478,
+     "error_cm": 0,
+     "error_deg": 0
+    },
+    "CH15_ShutterBrass": {
+     "frames": 2958,
+     "travel_cm": 204.0,
+     "error_cm": 0,
+     "error_deg": 0
+    }
+   }
+  },
+  "MainKitchen1": {
+   "log": "MainKitchen1.log",
+   "arguments": "-Art15Kitchen",
+   "folder": "Saved/Verification/Art14/PIE_20261230_212350",
+   "resultSHA256": "d1db80220f115536c03be51a5ac7d4807df5af4ff8eb46cf48a4c18417704d67",
+   "checks": 1,
+   "states": [
+    "kitchen inspection"
+   ],
+   "stages": [],
+   "errorsBeforePlay": 13,
+   "pictures": 6,
+   "levels": {
+    "Home": {
+     "world": "/Game/Maps/Prologue/Rooms02/UEDPIE_0_L_PR02_MercerHome.L_PR02_MercerHome",
+     "mode": "WAPrologueMode",
+     "pawn": "WAProloguePlayer",
+     "position": [
+      -7194.0,
+      0.0,
+      -5908.849998
+     ],
+     "settings": {
+      "r.ShadowQuality": 3,
+      "r.AmbientOcclusionLevels": 1,
+      "r.ContactShadows": 1,
+      "r.AntiAliasingMethod": 2,
+      "r.Shadow.MaxResolution": 1024
+     },
+     "offset": 0.0,
+     "sha256": "1B44CE2A7A1E69D7FDB555EB6E90ADCFCC9C0F7428E625717A8D652E6290AE49",
+     "boost": 1.0,
+     "poolMB": 400,
+     "bias": 0.0,
+     "fittings": [
+      "CH15_Range",
+      "CH15_ColdStore",
+      "CH15_TapSet"
+     ],
+     "surfaces": 50,
+     "collisionPairs": 0,
+     "screenPercentage": 100.0,
+     "sets": {
+      "CH14_Breakfast": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Breakfast",
+      "CH14_House": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_House"
+     },
+     "replaced": 60,
+     "hand": "/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP13_Home.SK_FP13_Home"
+    }
+   },
+   "restoredBoost": 0.30000001192092896,
+   "complete": true,
+   "scriptSHA256": "f1f13f47d705b8967b26b9fd57f62ffe8f22095f89fd06f734c3404e9fd7707b",
+   "mapListSHA256": "2386f2dde94300db7a77d34d36d2298f04319e4fff42ba1d0f90f1c0d07df99d"
+  },
+  "MainKitchen2": {
+   "log": "MainKitchen2.log",
+   "arguments": "-Art15Kitchen",
+   "folder": "Saved/Verification/Art14/PIE_20261231_052821",
+   "resultSHA256": "6369859dfaf5bae0660f4a8f2ea2f46d2ec9ce2ae8f213db3c965cfdb39fe4b4",
+   "checks": 1,
+   "states": [
+    "kitchen inspection"
+   ],
+   "stages": [],
+   "errorsBeforePlay": 13,
+   "pictures": 6,
+   "levels": {
+    "Home": {
+     "world": "/Game/Maps/Prologue/Rooms02/UEDPIE_0_L_PR02_MercerHome.L_PR02_MercerHome",
+     "mode": "WAPrologueMode",
+     "pawn": "WAProloguePlayer",
+     "position": [
+      -7194.0,
+      0.0,
+      -5908.849998
+     ],
+     "settings": {
+      "r.ShadowQuality": 3,
+      "r.AmbientOcclusionLevels": 1,
+      "r.ContactShadows": 1,
+      "r.AntiAliasingMethod": 2,
+      "r.Shadow.MaxResolution": 1024
+     },
+     "offset": 0.0,
+     "sha256": "BD21DA7463E01427282CBC94D9CDADF3F5FDE5ECCFDCCFA10FA09991425906CE",
+     "boost": 1.0,
+     "poolMB": 400,
+     "bias": 0.0,
+     "fittings": [
+      "CH15_Range",
+      "CH15_ColdStore",
+      "CH15_TapSet"
+     ],
+     "surfaces": 50,
+     "collisionPairs": 0,
+     "screenPercentage": 100.0,
+     "sets": {
+      "CH14_Breakfast": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Breakfast",
+      "CH14_House": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_House"
+     },
+     "replaced": 60,
+     "hand": "/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP13_Home.SK_FP13_Home"
+    }
+   },
+   "restoredBoost": 0.30000001192092896,
+   "complete": true,
+   "scriptSHA256": "f1f13f47d705b8967b26b9fd57f62ffe8f22095f89fd06f734c3404e9fd7707b",
+   "mapListSHA256": "369d3372f9a8a2807cc95fea19b82bcd8d8684cce9232cd3876196000d714768"
+  }
+ },
+ "images": {
+  "PIE_Station_01_SignOut.png": {
+   "source": "MainClose1",
+   "room": "Station",
+   "world": "L_PR02_CedarHollowPD",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -7116.0,
+    2053.0,
+    -5842.0
+   ],
+   "rot": [
+    -1.533344,
+    6.146626,
+    -0.0
+   ],
+   "fov": 69.39030456542969,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "C376180BE412E07ECD0F185BC78EA4F674F76A38E5F03F7D9EF960F99DA11414",
+   "action": 0.0
+  },
+  "PIE_Station_03_Records.png": {
+   "source": "MainClose1",
+   "room": "Station",
+   "world": "L_PR02_CedarHollowPD",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -6476.0,
+    2401.0,
+    -5836.0
+   ],
+   "rot": [
+    -4.014809,
+    -62.324089,
+    -0.0
+   ],
+   "fov": 76.09408569335938,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "476D4B869AC6224D6315E41E4044C416E33A9CEC579F693873F6F2EA25C3034C",
+   "action": 0.0
+  },
+  "PIE_Station_06_Waiting.png": {
+   "source": "MainClose1",
+   "room": "Station",
+   "world": "L_PR02_CedarHollowPD",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -6726.0,
+    1826.0,
+    -5838.0
+   ],
+   "rot": [
+    -4.301152,
+    121.652412,
+    -0.0
+   ],
+   "fov": 67.38013458251953,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "1C7CA7EB64C356C02140EF564E8260A70457B079DE8D82FF95F5D098672C61B3",
+   "action": 0.0
+  },
+  "PIE_WaterStation.png": {
+   "source": "MainClose1",
+   "room": "Station",
+   "world": "L_PR02_CedarHollowPD",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -7110.0,
+    2370.0,
+    -5878.0
+   ],
+   "rot": [
+    -11.353532,
+    156.621574,
+    0.0
+   ],
+   "fov": 67.38013458251953,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "6D38ED45A66D648EBB9176DAE6E5208FF65E32427AE39D5A072E008E463568BC",
+   "action": 0.0
+  },
+  "PIE_ReceiverBank.png": {
+   "source": "MainClose1",
+   "room": "Station",
+   "world": "L_PR02_CedarHollowPD",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -6324.0,
+    2230.0,
+    -5860.0
+   ],
+   "rot": [
+    -11.21608,
+    -9.415626,
+    -0.0
+   ],
+   "fov": 67.38013458251953,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "2962AE8C47D38A840216B7E2B28B4A34124E9FE081C49B05131322250E6A914D",
+   "action": 0.0
+  },
+  "PIE_Carriage.png": {
+   "source": "MainClose1",
+   "room": "Station",
+   "world": "L_PR02_CedarHollowPD",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -6292.0,
+    1870.0,
+    -5866.0
+   ],
+   "rot": [
+    -19.34737,
+    16.313852,
+    0.0
+   ],
+   "fov": 67.38013458251953,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "EEC200B63338F2644F8477F61F7EE9DD910E403D78FB88DB2FCD2E19903C3DA4",
+   "action": 0.0
+  },
+  "PIE_Signed.png": {
+   "source": "MainClose1",
+   "room": "Station",
+   "world": "L_PR02_CedarHollowPD",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -6647.0,
+    2098.0,
+    -5864.0
+   ],
+   "rot": [
+    -57.330027,
+    -3.576334,
+    -0.0
+   ],
+   "fov": 59.0,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "0033EFE2BFEFADD97E1C4390BBDC70E26848B55E5F3A8B6D469DCB4DD121D0CE",
+   "action": 0.950018048286438
+  },
+  "PIE_Campus_Gate.png": {
+   "source": "MainClose1",
+   "room": "Campus",
+   "world": "L_Asylum_Arrival_01",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    0.0,
+    -6840.0,
+    158.150002
+   ],
+   "rot": [
+    7.0,
+    90.0,
+    -0.0
+   ],
+   "fov": 90.0,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "08FD5B29484C54BAECAE0565E6AAEAD2AFCA36A83685153C62D8560DBE93A2DA"
+  },
+  "PIE_Campus_Walk.png": {
+   "source": "MainClose1",
+   "room": "Campus",
+   "world": "L_Asylum_Arrival_01",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    0.0,
+    -5678.476407,
+    158.150002
+   ],
+   "rot": [
+    7.0,
+    90.0,
+    -0.0
+   ],
+   "fov": 90.0,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "DFC4A36CBA6EBDF7060E612CE117611800911D3250884EB5B5A7E3798C79D6F2"
+  },
+  "PIE_Courtyard.png": {
+   "source": "MainClose1",
+   "room": "Campus",
+   "world": "L_Asylum_Arrival_01",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -1078.171546,
+    -13.80793,
+    158.15
+   ],
+   "rot": [
+    12.0,
+    67.0,
+    0.0
+   ],
+   "fov": 90.0,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "286AB9FAAB8101F24500714CA13C69D817AE46F8C95BBA0A1CE1B780E11CE527"
+  },
+  "PIE_Shutter.png": {
+   "source": "MainClose1",
+   "room": "Campus",
+   "world": "L_Asylum_Arrival_01",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -4340.939637,
+    12.502599,
+    158.15
+   ],
+   "rot": [
+    -4.0,
+    -90.0,
+    -0.0
+   ],
+   "fov": 90.0,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "0C2D281DBA6967AC897F2E9EF9AAA007D54D5EABE5F04C0724B2C06298281149"
+  },
+  "PIE_Clinic.png": {
+   "source": "MainClose1",
+   "room": "Campus",
+   "world": "L_Asylum_Arrival_01",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -4359.165788,
+    -387.683455,
+    158.15
+   ],
+   "rot": [
+    -9.0,
+    -159.0,
+    -0.0
+   ],
+   "fov": 90.0,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "40AA97B74A4DA2D9DC05F36857686513B95659CA8E0C45DC4BB8174189EF9108"
+  },
+  "PIE_Tray.png": {
+   "source": "MainClose1",
+   "room": "Campus",
+   "world": "L_Asylum_Arrival_01",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -4442.0,
+    -575.0,
+    146.875
+   ],
+   "rot": [
+    -41.668008,
+    -108.778033,
+    -0.0
+   ],
+   "fov": 67.0,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "D0D8D29F7222C450D5B74AD42EBD0E59699894C096180A11414F6C95B402A148"
+  },
+  "PIE_Home_03_Kitchen.png": {
+   "source": "MainKitchen2",
+   "room": "Home",
+   "world": "L_PR02_MercerHome",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -6177.0,
+    128.0,
+    -5843.0
+   ],
+   "rot": [
+    -7.481431,
+    -77.554893,
+    -0.0
+   ],
+   "fov": 81.20259094238281,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "258DBC54B36CB4FCBFED5977691031502678E2BB220898D8804BB8FF0ABC3376",
+   "action": 0.0
+  },
+  "PIE_Range.png": {
+   "source": "MainKitchen2",
+   "room": "Home",
+   "world": "L_PR02_MercerHome",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -6204.0,
+    -135.0,
+    -5860.0
+   ],
+   "rot": [
+    -11.333029,
+    -75.406732,
+    -0.0
+   ],
+   "fov": 81.20259094238281,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "70FD0741076D3617E4635C034960DFE6AAB2695A46C0BCA479A582A01D5B16D7",
+   "action": 0.0
+  },
+  "PIE_ColdStore.png": {
+   "source": "MainKitchen2",
+   "room": "Home",
+   "world": "L_PR02_MercerHome",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -6202.0,
+    -247.0,
+    -5884.0
+   ],
+   "rot": [
+    -8.376808,
+    -13.943231,
+    -0.0
+   ],
+   "fov": 81.20259094238281,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "F01B5B2FC63DB492415BC525366CA1F7A6777A808927B1D3E29371B8073EE35B",
+   "action": 0.0
+  },
+  "PIE_Appliances.png": {
+   "source": "MainKitchen2",
+   "room": "Home",
+   "world": "L_PR02_MercerHome",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -6152.0,
+    -100.0,
+    -5874.0
+   ],
+   "rot": [
+    -8.051829,
+    -53.130102,
+    -0.0
+   ],
+   "fov": 81.20259094238281,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "86645E0011B6E09F2D87ABE5066F892C4E78D9255DF5162CD543F3C11F1FC05E",
+   "action": 0.0
+  },
+  "PIE_Basin.png": {
+   "source": "MainKitchen2",
+   "room": "Home",
+   "world": "L_PR02_MercerHome",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -6074.0,
+    -52.0,
+    -5836.0
+   ],
+   "rot": [
+    -52.615558,
+    17.102729,
+    0.0
+   ],
+   "fov": 81.20259094238281,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "30FE9F96C9DE75AE9A2A12073E706F0E65A90D0288E9ED52B92CAF494CB6BF72",
+   "action": 0.0
+  },
+  "PIE_TapSet.png": {
+   "source": "MainKitchen2",
+   "room": "Home",
+   "world": "L_PR02_MercerHome",
+   "mode": "Shot -nosuffix",
+   "pos": [
+    -6123.0,
+    -69.0,
+    -5862.0
+   ],
+   "rot": [
+    -19.125319,
+    18.285352,
+    0.0
+   ],
+   "fov": 81.20259094238281,
+   "size": [
+    1270,
+    730
+   ],
+   "sha256": "D61628F755129D7B3F29F0BBDBE6435BC39F66EA6A6F51FF7F78297FA612790E",
+   "action": 0.0
+  }
+ },
+ "cycles": {
+  "Cycles_Carriage.png": "18f079731bc763132137df42350d7c5ea4b239805c7bc365e9dccb292deee0ab",
+  "Cycles_ColdStore.png": "24210056a089e4fd002f8922bc9b97b9d03738edc0ed399520af2f168976ca4d",
+  "Cycles_PressedNickel.png": "2039cec104b112d199217907606617195855f639850153e5f37f40cf8dc481a5",
+  "Cycles_PrivacyScreen.png": "45cd8e812de41eac6f398380955088a3e33cacaf2c81f46960fa37e16756a5df",
+  "Cycles_Procedure.png": "db2867fe7c875e96af19b5f5ceff49a5dd65bbea1253c8f2bccf096752dea0fa",
+  "Cycles_Range.png": "4ad76d10229fd56c05bc5af0ef8ddf7a440edb2120911a55b087c147d2435ad0",
+  "Cycles_ReceiverBank.png": "f26973c7cb2445ff290eba87035a667fd9169a180c978a63602fa4dedc464671",
+  "Cycles_ShutterBrass.png": "ccfd7cca76330b8a086651e5c374029fa609ff6c040be49eaf5e8a76d06fa9a9",
+  "Cycles_TapSet.png": "900bc015a64152a4349d5e0aacdc11a4771052fecc5438a27e2894a82d69acca",
+  "Cycles_WaterStation.png": "fd083ca5de73c4da0220388ec8b1e827bbd2062861c3e878ef9b864101b4c966"
+ },
+ "localConfigSHA256": {
+  "DefaultEngine.ini": "57233a52b6cc7b2641964cdd8fac0cd2f9448452b676a9306005b0fb992fb2c3",
+  "DefaultGame.ini": "427b2d3fcc8ad4405be781a2630f9c9a4fbd587048359ddec65302d18f941512",
+  "DefaultInput.ini": "cc33787039aa38fa7293505a4e4344cc50e7884487f8596d827f4d717692f1c5"
+ },
+ "moduleSHA256": "31755291e62053b74fbf6cb41126889968339c6bb92ea3fc1ef25c0e241bebe8",
+ "commands": {
+  "flags": "-NoLiveCoding -NoSplash -d3d12 -RenderOffscreen -ResX=1600 -ResY=900 -unattended -nop4 -multiprocess -nosound -ModelContextProtocolPort=8241",
+  "script": "Tests/Prologue/CheckHome.py",
+  "map": "/Game/Maps/Prologue/Rooms02/L_PR02_MercerHome"
+ }
+}

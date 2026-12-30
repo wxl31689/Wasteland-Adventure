@@ -1,0 +1,323 @@
+{
+ "build": "5.9.0-61469031",
+ "games": {
+  "PIE_20261230_010105": {
+   "checks": 17,
+   "screenshots": 36,
+   "sha256": "5c8dde0d867dbdbd2f60954be258c07957ba8252c8c24343e2ddd89b00ffabd8",
+   "route": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "maps": {
+    "Home": 60,
+    "Station": 77,
+    "Campus": 20
+   }
+  },
+  "PIE_20261230_010851": {
+   "checks": 3,
+   "screenshots": 7,
+   "sha256": "c0aa67a2306ea20ef8814c33e67fa0f23f2ca7009065015407916e46c2879b3c",
+   "route": [],
+   "maps": {
+    "Home": 60
+   }
+  },
+  "Build1.txt": "6c331f30451e5171558a9e184e4681d17bb77b30e9b8457813ea8314db835946",
+  "Build2.txt": "1a6cab5c84ea47900600160fb4865ac503ef5ea2f6a92f6e7843adbe74d8d82e",
+  "Install1.log": "030c45a4fa93c8a88ca96cc3b48a569ce9749a0bd3b9bb1850de9d0b4f52af3b",
+  "Install2.log": "cf6a7e46c49d2109eee90befd102f30fd30bcec74a893e7756cc8c93d0c4ff4b",
+  "Import3.log": "fc9f02f408a07f8a4feb5b7d859fbc7fb9fdde9b148abb3d95b1e4d24eb4b986",
+  "Play1.log": "1af60778e108ccc37f06939c061af5a9f46f38fdf68d74603f1c462b70159110",
+  "Detail1.log": "0d9d3c0a2c3b2f1f04246c477c5e2ab2f636278f2424eea6d49607aba27535ae",
+  "ContactLive.txt": "453763e3a7daf046f4b0bf23fb8517e82bc310551bff10a12f22e22c6c3979ad",
+  "ContactLive.json": "3e2dbc419231446ceeb570b5c58ff5ba4ea451beec77772c7fc04274f9a111d8",
+  "Install.json": "2b1bcbec4d342931bb0b46f7e5ae70e4550110f567e38b0a76f2dd02c91d3a63",
+  "Import.json": "8ebbabe80d899be40fff0d87c28994e433790e0e4862caf2fd75ba89844adc22",
+  "Surfaces.json": "d0ed33b29d306401a52cec5f28b4e1082884784c28c2d38e9711a8dc781056d1",
+  "FBXDelivery.json": "f7de31db2e37f54145db7c3bce7678982839bba8a9b2f3e447f331557848adfc",
+  "Inputs.json": "11ac05826bb6b059a1a927c3d7950b8aa1dbf15f7d52883712c0bf5653c48762",
+  "BindingsBefore.json": "cd1114dc8339968942ca44aeff7b1f8a7e8e9528e5447eb1ee957fa808c36d44",
+  "Blender.txt": "e20289659187f4d2246006b77a0bf481dce1cf02f0148d33e32c5a73b38407f0",
+  "RoundDelivery.txt": "ebe56bea6aacaf214dc8e5b2575eb1c4077c09e9adb766e65ffca81873529c3c",
+  "RoundFinal.txt": "58ce82f3d2c8e24a9522c30ff004a0f5096a36530b86b56eca436e6257120776",
+  "Plates3.txt": "dd05d8186837093c3dfcb3ea4eb8bc3b2b27de86e3fa893bca62419c7a4f064f",
+  "Plates4.txt": "1e26ad590851a9dd3414a16b1ae87b396744d2e41c36a6c041b000f43e77f299",
+  "ForgeI.txt": "429b9bf960810501f940bfc2098a250008802edaeee1241fe7f6b798f99a58bc",
+  "ForgeJ.txt": "0b8e228adf385b28295b66a29bda6f73c1b92191ed78c70f8f1afe5526acf4d0"
+ },
+ "images": {
+  "PIE_Home_01_Morning": {
+   "source": "PIE_20261230_010105/Home_01_Morning.png",
+   "sha256": "104730e5cdd0cd5e06ce5dde21b36240ffe0f20a382fe3260fc3441e6fbd94df"
+  },
+  "PIE_Home_03_Kitchen": {
+   "source": "PIE_20261230_010105/Home_03_Kitchen.png",
+   "sha256": "504686a1dd49d1cf788189d56e870b2d249e0f35606300d0aa48f60b9c93c92d"
+  },
+  "PIE_Home_06_Living": {
+   "source": "PIE_20261230_010105/Home_06_Living.png",
+   "sha256": "8da05814e1dc109442edafc2098ff66b0cc74dacd1aa01395f421522d5557aeb"
+  },
+  "PIE_Station_01_SignOut": {
+   "source": "PIE_20261230_010105/Station_01_SignOut.png",
+   "sha256": "4536c464bb76fe7b128b43c271bb0c12b39e0f8de2c77ce97cb311dde65049e0"
+  },
+  "PIE_Station_03_Records": {
+   "source": "PIE_20261230_010105/Station_03_Records.png",
+   "sha256": "03ca7a2aeed965a753cd28c6361a7d1de54545eb3f4a6a889b89df19b7987b30"
+  },
+  "PIE_Station_06_Waiting": {
+   "source": "PIE_20261230_010105/Station_06_Waiting.png",
+   "sha256": "5a04da114237e5160d7bfc46e14f9fddf3d430a602263cd5163786aa12bdcdf0"
+  },
+  "PIE_Campus_Gate": {
+   "source": "PIE_20261230_010105/Campus_Gate.png",
+   "sha256": "1a4f86003e3a5f4d913a5e4604248cbaeb285b72a2925cbd515f96a4a50b3ea7"
+  },
+  "PIE_Campus_Walk": {
+   "source": "PIE_20261230_010105/Campus_Walk.png",
+   "sha256": "ec2e7137b758ee132b4115cfcb66715760c606a4c1a1cfd880974d18e0cc0d6c"
+  },
+  "PIE_Courtyard": {
+   "source": "PIE_20261230_010105/Courtyard.png",
+   "sha256": "1c99bdd9935e8a2b132bc686a931ac3f62f8ddd3d63d8a97b1cd9f9d06f8b0d1"
+  },
+  "PIE_Clinic": {
+   "source": "PIE_20261230_010105/Clinic.png",
+   "sha256": "86daff0494b8d503f5c7ecf80a72317189cb43940313c3595198ee9e597a63e0"
+  },
+  "PIE_Tray": {
+   "source": "PIE_20261230_010105/Tray.png",
+   "sha256": "0b039c9f37733406da8b41fe1c64493513aa5f745a9111d4d3c1ca8f5951b493"
+  },
+  "PIE_CupWrap": {
+   "source": "PIE_20261230_010105/CupWrap.png",
+   "sha256": "704c93a4186be3e662dadbc5de200d362dd84303a3fe639e3808b7cde8a9dc19"
+  },
+  "PIE_PhoneCatch": {
+   "source": "PIE_20261230_010105/PhoneCatch.png",
+   "sha256": "98d92df7c9910220f889234a645f359a367c7054308948035aaf7a5f084a623f"
+  },
+  "PIE_DoorSeat": {
+   "source": "PIE_20261230_010105/DoorSeat.png",
+   "sha256": "00bbf07c9a281125c589d11238738ee2a07fd60f873ee39298a42e97da988a59"
+  },
+  "PIE_Slip": {
+   "source": "PIE_20261230_010105/Slip.png",
+   "sha256": "667277718f39d1183fe66381ed2fa056555515bf9d10f2d1808b8ac77381d132"
+  },
+  "PIE_SlipDetail": {
+   "source": "PIE_20261230_010851/Slip.png",
+   "sha256": "891ee9c21ae03f2f24919bc72ab2c0ebaa32df41582ccbf741d1403432f47452"
+  },
+  "PIE_SlipBackDetail": {
+   "source": "PIE_20261230_010851/SlipBack.png",
+   "sha256": "2bc57dd4d8cd5521c3047f950fe71ac2f0e1df43d3130d1aeab4960a9b3c06fa"
+  },
+  "PIE_TableDetail": {
+   "source": "PIE_20261230_010851/Table.png",
+   "sha256": "f077893abe97cdcca762fc223166d1d5416c46847c8da62fdef9690701c5c9ad"
+  },
+  "Cycles_Table": {
+   "source": "Plates3/Table.png",
+   "sha256": "64b0332c17de7319a8eb1963076fcea2ffc3f998a97ece729978351b784fa737"
+  },
+  "Cycles_Home": {
+   "source": "Plates3/Home.png",
+   "sha256": "5b454f953eff4ebf41856e70a907ae03df9e791b5e4ead7c5233d56b082425e1"
+  },
+  "Cycles_Station": {
+   "source": "Plates3/Station.png",
+   "sha256": "0fbb4d15105bbf4014083cc37b9727c777f3b1ef990df99cd4758b43d4897173"
+  },
+  "Cycles_Infirmary": {
+   "source": "Plates4/Infirmary.png",
+   "sha256": "e6f0b1b14209509c99649814660f760c84ddee49cc5f34c83b1c15844007e8a8"
+  },
+  "Cycles_Header": {
+   "source": "Plates2/Header.png",
+   "sha256": "2631adf698f021ee123ee247afa5432fe42fc418418c54142096904ea9e675ad"
+  },
+  "Cycles_TrayHand": {
+   "source": "Plates2/TrayHand.png",
+   "sha256": "589e9780a6bd0d436285370c8021b0c31c701776337c4cfe1a0648e3da4534a1"
+  },
+  "Cycles_South": {
+   "source": "Plates1/South.png",
+   "sha256": "abc78838f5ecc19b77dd3194d03fefd3ddcfe746a6203c86e2d4f55bb6bd05f4"
+  },
+  "Cycles_Clock": {
+   "source": "Plates1/Clock.png",
+   "sha256": "fbe6a01bd533f8614296ab50bd4e7e7dc5e04d3ccc2aed45798300522bfe47d5"
+  },
+  "Cycles_Window": {
+   "source": "Plates1/Window.png",
+   "sha256": "4a9f887973c38a50c5888d2482febe94d36517deb1a40cfb8205d79a5e4742c7"
+  },
+  "Cycles_PoliceHand": {
+   "source": "Plates1/PoliceHand.png",
+   "sha256": "bf5298371b8a91b53a24a193488c43c152ec1a3f97401297822b7060451bc40e"
+  },
+  "Cycles_HomeHand": {
+   "source": "Plates1/HomeHand.png",
+   "sha256": "923c6bbb4e349237fad8ade7a1325a6ee0f9384690c0b33076fedf5f299557f2"
+  }
+ },
+ "contact": {
+  "sha256": {
+   "Props_Game.blend": "391e9588d6d49a92e2dc47e82576a3b1f6a9eebaa302e8bafa77948df4b95c70",
+   "Rooms_Game.blend": "b05d8bbf8c5b935ec39c3c0b21d8d56e907443b7e0b7fad62afac6582b30ccd2",
+   "HomeHand_Game.blend": "0ad734040afd1ae9c6e94fffb7b394437689e561567d7a59b9db97307eb98fc1",
+   "Door_Game.blend": "fcb1fb23a248359e7ab54af68f212b876a8c58c46ca2b78e9c54b151d5740304",
+   "PaperHand.blend": "e0af362443f4aa5c6fd83347f00815d1fa2789ab6eb42b7711f56a9be52604cd",
+   "Paper_Game.blend": "0ea25ab38be4e16002320dcdd2e7abab84cb3a2212b00d3db11228b59bfbbebf",
+   "Result.json": "5c8dde0d867dbdbd2f60954be258c07957ba8252c8c24343e2ddd89b00ffabd8"
+  },
+  "actions": {
+   "Cup": {
+    "complete": true,
+    "nail": {
+     "min_mm": [
+      14.7683,
+      14.0116
+     ],
+     "max_mm": [
+      15.1445,
+      14.0777
+     ],
+     "max_change": 0.02484
+    },
+    "frames": 1000,
+    "held_samples": 331,
+    "thumb_to_pinky_mm": {
+     "Cup": [
+      0.5522,
+      1.1176,
+      1.0288,
+      2.7398,
+      3.1002
+     ]
+    },
+    "max_anchor_mm": 5.968171299754597e-05,
+    "lowest_mm": [
+     5.4939,
+     0.0
+    ],
+    "hits": {}
+   },
+   "Slip": {
+    "complete": true,
+    "nail": {
+     "min_mm": [
+      15.1176,
+      14.0318
+     ],
+     "max_mm": [
+      15.1445,
+      14.0777
+     ],
+     "max_change": 0.00326
+    },
+    "frames": 2160,
+    "held_samples": 1763,
+    "thumb_to_pinky_mm": {
+     "Paper": [
+      1.6649,
+      0.5488,
+      0.4791,
+      10.7854,
+      null
+     ],
+     "Cradle": [
+      1.6641,
+      0.5488,
+      0.479,
+      7.9458,
+      null
+     ]
+    },
+    "max_anchor_mm": 1.4912702182263952e-05,
+    "lowest_mm": [
+     1.6746,
+     0.2183
+    ],
+    "hits": {}
+   },
+   "Phone": {
+    "complete": true,
+    "nail": {
+     "min_mm": [
+      15.0076,
+      14.0509
+     ],
+     "max_mm": [
+      15.1445,
+      14.0777
+     ],
+     "max_change": 0.009038
+    },
+    "frames": 1553,
+    "held_samples": 1000,
+    "thumb_to_pinky_mm": {
+     "Phone": [
+      1.136,
+      0.6744,
+      2.3278,
+      1.5419,
+      0.6932
+     ]
+    },
+    "max_anchor_mm": 4.0330508416486376e-05,
+    "lowest_mm": [
+     139.9524,
+     97.5216
+    ],
+    "hits": {}
+   },
+   "Door": {
+    "complete": true,
+    "nail": {
+     "min_mm": [
+      15.0515,
+      14.0624
+     ],
+     "max_mm": [
+      15.1445,
+      14.0777
+     ],
+     "max_change": 0.006144
+    },
+    "frames": 1005,
+    "held_samples": 294,
+    "thumb_to_pinky_mm": {
+     "Knob": [
+      0.9699,
+      1.2055,
+      1.4273,
+      1.6449,
+      3.7595
+     ]
+    },
+    "max_anchor_mm": 1.851279007464679e-05,
+    "lowest_mm": [
+     717.9148,
+     1006.7999
+    ],
+    "hits": {}
+   }
+  },
+  "complete": true
+ },
+ "streaming": {
+  "initial": 0.30000001192092896,
+  "in_play": 1.0,
+  "restored": 0.30000001192092896,
+  "pool_MB": 400
+ }
+}

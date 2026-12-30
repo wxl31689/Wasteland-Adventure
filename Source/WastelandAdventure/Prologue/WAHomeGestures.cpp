@@ -29,14 +29,16 @@ namespace HomeGestures
 
 void AWAProloguePlayer::PrepareHome()
 {
-    HomeHand = LoadObject<USkeletalMesh>(nullptr,TEXT("/Game/BenRenZaiChang/CedarHollow/Prologue/Hands13/SK_FP13_Home.SK_FP13_Home"));
+    HomeHand = LoadObject<USkeletalMesh>(nullptr,TEXT("/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP13_Home.SK_FP13_Home"));
     if (!ensure(HomeHand)) return;
     RightHand->SetSkeletalMesh(HomeHand);
     if (UStaticMeshComponent* Paper = Slip.IsValid() ? Slip->FindComponentByClass<UStaticMeshComponent>() : nullptr)
     {
-        UStaticMesh* Printed = LoadObject<UStaticMesh>(nullptr,TEXT("/Game/BenRenZaiChang/CedarHollow/Interaction/I03/SM_I03_Receipt.SM_I03_Receipt"));
+        UStaticMesh* Printed = LoadObject<UStaticMesh>(nullptr,TEXT("/Game/BenRenZaiChang/CedarHollow/Art14/SM_I03_Receipt.SM_I03_Receipt"));
         if (ensure(Printed && Printed->GetMaterial(0)))
         {
+            // This small moving mesh fills the camera when the receipt is read.
+            Paper->bForceMipStreaming = true;
             Paper->SetStaticMesh(Printed);
             Paper->SetMaterial(0,Printed->GetMaterial(0));
         }
@@ -73,9 +75,9 @@ void AWAProloguePlayer::PrepareHome()
         Piece->RegisterComponent();
         return Piece;
     };
-    HomeFrame = Part(TEXT("HomeFrame"),TEXT("/Game/BenRenZaiChang/CedarHollow/Prologue/Hands11/SM_FP11_Frame.SM_FP11_Frame"));
-    HomeLeaf = Part(TEXT("HomeLeaf"),TEXT("/Game/BenRenZaiChang/CedarHollow/Prologue/Hands11/SM_FP11_Leaf.SM_FP11_Leaf"));
-    HomeKnob = Part(TEXT("HomeKnob"),TEXT("/Game/BenRenZaiChang/CedarHollow/Prologue/Hands11/SM_FP11_Knob.SM_FP11_Knob"));
+    HomeFrame = Part(TEXT("HomeFrame"),TEXT("/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP11_Frame.SM_FP11_Frame"));
+    HomeLeaf = Part(TEXT("HomeLeaf"),TEXT("/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP11_Leaf.SM_FP11_Leaf"));
+    HomeKnob = Part(TEXT("HomeKnob"),TEXT("/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP11_Knob.SM_FP11_Knob"));
     if (!HomeFrame || !HomeLeaf || !HomeKnob) return;
     const FTransform Base = Door->GetActorTransform();
     const FVector Eye = Base.TransformPosition(HomeGestures::Knob + FVector(26,-64,40));
@@ -193,6 +195,11 @@ void AWAProloguePlayer::ReadSlip()
         bContact=true;
         bHasSlip=true;
         Slip->SetActorHiddenInGame(true);
+        if (UStaticMeshComponent* Paper = Slip->FindComponentByClass<UStaticMeshComponent>())
+        {
+            Paper->bForceMipStreaming = false;
+            Paper->MarkRenderStateDirty();
+        }
         SetStep(EWAPrologueStep::Packed);
         FinishAction();
     }

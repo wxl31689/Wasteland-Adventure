@@ -1,0 +1,662 @@
+{
+ "SM_CH06_Ward0": {
+  "tris": 31536,
+  "uv": 1,
+  "flat": 0,
+  "verts": 18600,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Ward0",
+  "before": 10056,
+  "boundsChange": 5.459785461425781e-05,
+  "group": "Hospital",
+  "box": [
+   [
+    -621.999979019165,
+    -74.00005459785461,
+    0.0
+   ],
+   [
+    621.999979019165,
+    9.000052511692047,
+    2200.0
+   ]
+  ],
+  "sha": "f9c1e423d29759bf537d5e366497b9f822ca4f5749f7a70490b4331c084c8a9a",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Iron",
+   "M_CH06_Cast",
+   "M_CH06_Pane",
+   "M_CH06_Ashlar"
+  ],
+  "detail": 4624
+ },
+ "SM_CH06_Pavilion1": {
+  "tris": 33552,
+  "uv": 1,
+  "flat": 0,
+  "verts": 19832,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Pavilion1",
+  "before": 10896,
+  "boundsChange": 5.340576171875e-05,
+  "group": "Hospital",
+  "box": [
+   [
+    -421.99997901916504,
+    -124.00003671646118,
+    0.0
+   ],
+   [
+    421.99997901916504,
+    20.00003457069397,
+    2319.0000534057617
+   ]
+  ],
+  "sha": "f471dcf1a5d0f6d9b5df8b8c79eb4392dd51881dc8501316b89495588c12d2d9",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Iron",
+   "M_CH06_Cast",
+   "M_CH06_Pane",
+   "M_CH06_Ashlar"
+  ],
+  "detail": 4960
+ },
+ "SM_CH06_Ward2": {
+  "tris": 30784,
+  "uv": 1,
+  "flat": 0,
+  "verts": 18184,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Ward2",
+  "before": 9888,
+  "boundsChange": 4.863739013671875e-05,
+  "group": "Hospital",
+  "box": [
+   [
+    -571.999979019165,
+    -74.00004863739014,
+    0.0
+   ],
+   [
+    571.999979019165,
+    9.000048041343689,
+    2200.0
+   ]
+  ],
+  "sha": "a25f0590154d1b3e05a2726df201844bfce734fb59c9aba2b448f45314c8c2cf",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Iron",
+   "M_CH06_Cast",
+   "M_CH06_Pane",
+   "M_CH06_Ashlar"
+  ],
+  "detail": 4576
+ },
+ "SM_CH06_Central": {
+  "tris": 28708,
+  "uv": 1,
+  "flat": 0,
+  "verts": 16904,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Central",
+  "before": 9216,
+  "boundsChange": 5.340576171875e-05,
+  "group": "Hospital",
+  "box": [
+   [
+    -521.999979019165,
+    -120.0000524520874,
+    0.0
+   ],
+   [
+    521.999979019165,
+    20.000043511390686,
+    2319.0000534057617
+   ]
+  ],
+  "sha": "61d0c527fe23eeed3057f157fca4eddac82e442989cce5ddbf6469cc9a62850e",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Iron",
+   "M_CH06_Cast",
+   "M_CH06_Pane",
+   "M_CH06_Ashlar"
+  ],
+  "detail": 4056
+ },
+ "SM_CH06_Ward4": {
+  "tris": 30904,
+  "uv": 1,
+  "flat": 0,
+  "verts": 18264,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Ward4",
+  "before": 10056,
+  "boundsChange": 4.863739013671875e-05,
+  "group": "Hospital",
+  "box": [
+   [
+    -571.999979019165,
+    -74.00004863739014,
+    0.0
+   ],
+   [
+    571.999979019165,
+    9.000048041343689,
+    2200.0
+   ]
+  ],
+  "sha": "b89c0c11eb18ac1ccad6c8b077a730e4db9f4f15bcb2dcf7acb735e4fc1e4e2e",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Iron",
+   "M_CH06_Cast",
+   "M_CH06_Pane",
+   "M_CH06_Ashlar"
+  ],
+  "detail": 4544
+ },
+ "SM_CH06_Pavilion5": {
+  "tris": 33108,
+  "uv": 1,
+  "flat": 0,
+  "verts": 19536,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Pavilion5",
+  "before": 10548,
+  "boundsChange": 5.340576171875e-05,
+  "group": "Hospital",
+  "box": [
+   [
+    -421.99997901916504,
+    -124.00003671646118,
+    0.0
+   ],
+   [
+    421.99997901916504,
+    20.00003457069397,
+    2319.0000534057617
+   ]
+  ],
+  "sha": "13890c83307d0ee0eb84e8cf1e8dd61edc8367b0b9e228f66e6a901ed0daf640",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Iron",
+   "M_CH06_Cast",
+   "M_CH06_Pane",
+   "M_CH06_Ashlar"
+  ],
+  "detail": 4896
+ },
+ "SM_CH06_Ward6": {
+  "tris": 31740,
+  "uv": 1,
+  "flat": 0,
+  "verts": 18736,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Ward6",
+  "before": 10344,
+  "boundsChange": 5.459785461425781e-05,
+  "group": "Hospital",
+  "box": [
+   [
+    -621.999979019165,
+    -74.00005459785461,
+    0.0
+   ],
+   [
+    621.999979019165,
+    9.000052511692047,
+    2200.0
+   ]
+  ],
+  "sha": "ef39b0ffb9ee8927d7cb6e471eb9043f2ecea6b7cc4a8c8883f9d70b944a27f4",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Iron",
+   "M_CH06_Cast",
+   "M_CH06_Pane",
+   "M_CH06_Ashlar"
+  ],
+  "detail": 4568
+ },
+ "SM_CH06_ClockTower": {
+  "tris": 22368,
+  "uv": 1,
+  "flat": 0,
+  "verts": 12640,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_ClockTower",
+  "before": 7480,
+  "boundsChange": 6.103515625e-05,
+  "group": "Hospital",
+  "box": [
+   [
+    -636.0000610351562,
+    -194.00005340576172,
+    0.0
+   ],
+   [
+    636.0000133514404,
+    754.5000553131104,
+    820.4999923706055
+   ]
+  ],
+  "sha": "e0a824ecc8266eff971110b15e4170b7af01333d26d26fecaae925d59ef459a0",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Ashlar",
+   "M_CH06_Cast",
+   "M_CH06_Iron"
+  ],
+  "detail": 1680
+ },
+ "SM_CH06_Entry": {
+  "tris": 5536,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3152,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Entry",
+  "before": 1752,
+  "boundsChange": 8.058547973632812e-05,
+  "group": "Hospital",
+  "box": [
+   [
+    -915.9999847412109,
+    -140.50008058547974,
+    0.0
+   ],
+   [
+    915.9999847412109,
+    631.0000419616699,
+    424.4999885559082
+   ]
+  ],
+  "sha": "57d68e75745e2f17f2a23e794c0d6ebe46830cff44419f1f9f9b64ead16baf42",
+  "slots": [
+   "M_CH06_Cast",
+   "M_CH06_Ashlar",
+   "M_CH06_Iron"
+  ],
+  "detail": 512
+ },
+ "SM_CH06_NorthReturn": {
+  "tris": 140956,
+  "uv": 1,
+  "flat": 0,
+  "verts": 80168,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_NorthReturn",
+  "before": 58140,
+  "boundsChange": 0.00031685829162597656,
+  "group": "Hospital",
+  "box": [
+   [
+    -3622.0001220703125,
+    -9.000314772129059,
+    0.0
+   ],
+   [
+    3622.0001220703125,
+    74.00031685829163,
+    2200.0
+   ]
+  ],
+  "sha": "40e55996d4de2bce34997faf73d4d8cbef994cd01a2230ace67f573487db62e8",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Iron",
+   "M_CH06_Cast",
+   "M_CH06_Pane",
+   "M_CH06_Ashlar"
+  ],
+  "detail": 0
+ },
+ "SM_CH06_WestReturn": {
+  "tris": 65096,
+  "uv": 1,
+  "flat": 0,
+  "verts": 37136,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_WestReturn",
+  "before": 27528,
+  "boundsChange": 0.00015592575073242188,
+  "group": "Hospital",
+  "box": [
+   [
+    -74.00015592575073,
+    -1752.0000457763672,
+    0.0
+   ],
+   [
+    9.000151604413986,
+    1752.0000457763672,
+    2200.0
+   ]
+  ],
+  "sha": "55a7165497dc25aabcd0188dd6b5506ad8c79ea2723c41518c820bce10b87a1f",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Iron",
+   "M_CH06_Pane",
+   "M_CH06_Cast",
+   "M_CH06_Ashlar"
+  ],
+  "detail": 0
+ },
+ "SM_CH06_EastReturn": {
+  "tris": 65420,
+  "uv": 1,
+  "flat": 0,
+  "verts": 37352,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_EastReturn",
+  "before": 27852,
+  "boundsChange": 0.00015592575073242188,
+  "group": "Hospital",
+  "box": [
+   [
+    -9.000151604413986,
+    -1752.0000457763672,
+    0.0
+   ],
+   [
+    74.00015592575073,
+    1752.0000457763672,
+    2200.0
+   ]
+  ],
+  "sha": "5627be7f5a6d395378a577c391be0e3f3957c56a3c08b074d69ddf39543944b7",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Iron",
+   "M_CH06_Pane",
+   "M_CH06_Cast",
+   "M_CH06_Ashlar"
+  ],
+  "detail": 0
+ },
+ "SM_CH06_Coping": {
+  "tris": 396,
+  "uv": 1,
+  "flat": 0,
+  "verts": 216,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_Coping",
+  "before": 108,
+  "boundsChange": 0.0003072460938255972,
+  "group": "Hospital",
+  "box": [
+   [
+    -3602.5001525878906,
+    -1809.5001220703125,
+    25.0
+   ],
+   [
+    3602.5001525878906,
+    1702.0004272460938,
+    159.50000286102295
+   ]
+  ],
+  "sha": "72e99a206bc8bfbfbf0bcea0a73736be15eb8d688ea83cacdb77a57e4d8f6156",
+  "slots": [
+   "M_CH06_Iron",
+   "M_CH06_Ashlar",
+   "M_CH06_Cast"
+  ],
+  "detail": 0
+ },
+ "SM_CH06_WestWing": {
+  "tris": 41204,
+  "uv": 1,
+  "flat": 0,
+  "verts": 23592,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_WestWing",
+  "before": 14452,
+  "boundsChange": 0.0001983642578125,
+  "group": "Hospital",
+  "box": [
+   [
+    -2140.999984741211,
+    -954.5001983642578,
+    0.0
+   ],
+   [
+    2108.099937438965,
+    942.0001983642578,
+    408.50000381469727
+   ]
+  ],
+  "sha": "251138b92db91194cef902a5d9546fe7047f514d9b19f10735de93c1324a2665",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Iron",
+   "M_CH06_Cast",
+   "M_CH06_Ashlar",
+   "M_CH06_Pane"
+  ],
+  "detail": 2528
+ },
+ "SM_CH06_WestPortal": {
+  "tris": 12216,
+  "uv": 1,
+  "flat": 0,
+  "verts": 6932,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_WestPortal",
+  "before": 5216,
+  "boundsChange": 3.3896484410433914e-05,
+  "group": "Hospital",
+  "box": [
+   [
+    -8.000020682811737,
+    -936.1000061035156,
+    0.0
+   ],
+   [
+    48.000019788742065,
+    936.1000061035156,
+    408.50000381469727
+   ]
+  ],
+  "sha": "4803c5a9b8539c23e809f4c6d3a191e944572fcb89f785beb79f71fae25ef99b",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Iron",
+   "M_CH06_Pane",
+   "M_CH06_Cast",
+   "M_CH06_Ashlar"
+  ],
+  "detail": 208
+ },
+ "SM_CH06_WestGallery": {
+  "tris": 4372,
+  "uv": 1,
+  "flat": 0,
+  "verts": 2472,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_WestGallery",
+  "before": 996,
+  "boundsChange": 9.5367431640625e-05,
+  "group": "Hospital",
+  "box": [
+   [
+    -325.00009536743164,
+    -8.100028336048126,
+    0.0
+   ],
+   [
+    325.0,
+    1008.1000328063965,
+    409.49997901916504
+   ]
+  ],
+  "sha": "73090381f05970a23920eee7b8dd0feb38e4c15d79dde70200b969ef8518a80e",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Ashlar",
+   "M_CH06_Cast",
+   "M_CH06_Iron"
+  ],
+  "detail": 480
+ },
+ "SM_CH06_EastWing": {
+  "tris": 45588,
+  "uv": 1,
+  "flat": 0,
+  "verts": 26056,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_EastWing",
+  "before": 16068,
+  "boundsChange": 0.0001983642578125,
+  "group": "Hospital",
+  "box": [
+   [
+    -2308.100128173828,
+    -1254.5001983642578,
+    0.0
+   ],
+   [
+    2341.000175476074,
+    1242.0001983642578,
+    408.50000381469727
+   ]
+  ],
+  "sha": "5e12f11e1abf9b6731ec97728c55c5fde3990dd62f37516d6550e59afd795173",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Iron",
+   "M_CH06_Cast",
+   "M_CH06_Ashlar",
+   "M_CH06_Pane"
+  ],
+  "detail": 2528
+ },
+ "SM_CH06_EastPortal": {
+  "tris": 15308,
+  "uv": 1,
+  "flat": 0,
+  "verts": 8696,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_EastPortal",
+  "before": 6548,
+  "boundsChange": 2.6103515665454324e-05,
+  "group": "Hospital",
+  "box": [
+   [
+    -48.000019788742065,
+    -1236.1000061035156,
+    0.0
+   ],
+   [
+    8.000020682811737,
+    1236.1000061035156,
+    408.50000381469727
+   ]
+  ],
+  "sha": "6820d21010571b8f95192fe4577ea8aad05df92ccdc93d7a71fa3b8a9b2b37eb",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Iron",
+   "M_CH06_Pane",
+   "M_CH06_Cast",
+   "M_CH06_Ashlar"
+  ],
+  "detail": 208
+ },
+ "SM_CH06_EastGallery": {
+  "tris": 3740,
+  "uv": 1,
+  "flat": 0,
+  "verts": 2104,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_EastGallery",
+  "before": 876,
+  "boundsChange": 7.152557373046875e-05,
+  "group": "Hospital",
+  "box": [
+   [
+    -325.00007152557373,
+    -8.100028336048126,
+    0.0
+   ],
+   [
+    325.0,
+    708.1000328063965,
+    409.49997901916504
+   ]
+  ],
+  "sha": "4f7166a98ed4cf21c1d42da87bbb998aba455a6aa097e1fc8e860ff40c3fd960",
+  "slots": [
+   "M_CH06_Clay",
+   "M_CH06_Ashlar",
+   "M_CH06_Cast",
+   "M_CH06_Iron"
+  ],
+  "detail": 352
+ },
+ "SM_CH14_South": {
+  "tris": 69192,
+  "uv": 1,
+  "flat": 0,
+  "verts": 39616,
+  "group": "Set",
+  "box": [
+   [
+    -1511.3452911376953,
+    -6246.070861816406,
+    -5.000000074505806
+   ],
+   [
+    1513.0271911621094,
+    -1967.135238647461,
+    407.0000171661377
+   ]
+  ],
+  "sha": "00007dc83ddcca0f5eda15f5489c74c45bec2d30b73ef22f5b06cebc42f2a9bf",
+  "slots": [
+   "M_CH06_Cast",
+   "M_CH06_Iron",
+   "M_CH06_Ashlar"
+  ],
+  "detail": 39616
+ },
+ "SM_CH14_Grounds": {
+  "tris": 29184,
+  "uv": 1,
+  "flat": 0,
+  "verts": 16992,
+  "group": "Set",
+  "box": [
+   [
+    -1392.020034790039,
+    -1089.7615432739258,
+    -7.976391911506653
+   ],
+   [
+    1396.3704109191895,
+    1086.8918418884277,
+    224.361252784729
+   ]
+  ],
+  "sha": "74e935ef23921b7b70b4d7dda1508c457078586ebceccf95eb8ed419817fca26",
+  "slots": [
+   "M_CH06_Cast",
+   "M_CH06_Iron",
+   "M_CH06_Ashlar"
+  ],
+  "detail": 16992
+ },
+ "SM_CH14_Ward": {
+  "tris": 11360,
+  "uv": 1,
+  "flat": 0,
+  "verts": 7552,
+  "group": "Set",
+  "box": [
+   [
+    -6587.8997802734375,
+    -339.49971199035645,
+    0.9999999776482582
+   ],
+   [
+    6980.999755859375,
+    5124.500274658203,
+    323.4999895095825
+   ]
+  ],
+  "sha": "0b4f35656848e691fb568deac653fa7426534daa8a572182d7c945061e0a24f7",
+  "slots": [
+   "M_CH06_Cast",
+   "M_CH06_Iron",
+   "M_CH06_Ashlar"
+  ],
+  "detail": 7552
+ }
+}

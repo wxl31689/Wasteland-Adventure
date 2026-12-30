@@ -3,7 +3,12 @@ import unreal as u
 import time,json,struct,math,hashlib,traceback
 from pathlib import Path
 root=Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
-out=root/'Saved/Verification/FP13'/time.strftime('PIE_%Y%m%d_%H%M%S')
+flags=u.SystemLibrary.get_command_line().lower().split()
+detail='-art14detail' in flags
+only_kitchen='-art15kitchen' in flags
+close=only_kitchen or '-art15close' in flags
+art14=detail or close or '-art14' in flags or '-art14campus' in flags
+out=root/'Saved/Verification'/('Art14' if art14 else 'FP13')/time.strftime('PIE_%Y%m%d_%H%M%S')
 out.mkdir(parents=True)
 ed=u.get_editor_subsystem(u.UnrealEditorSubsystem)
 levels=u.get_editor_subsystem(u.LevelEditorSubsystem)
@@ -12,7 +17,7 @@ V=u.Vector
 clock=time.monotonic
 start=clock()
 data={'version':u.SystemLibrary.get_engine_version(),'checks':[],'pictures':{},'levels':{},'path':[]}
-def log(s):u.log('FP13 '+str(s))
+def log(s):u.log(('ART14 ' if art14 else 'FP13 ')+str(s))
 def save():
     (out/'Result.json').write_text(json.dumps(data,indent=1,ensure_ascii=False),encoding='utf-8')
 def vec(o):return [round(t,6) for t in (o.x,o.y,o.z)]
@@ -79,14 +84,15 @@ def shot(key):
             if b'IEND' in raw[-24:]:break
     else:raise RuntimeError('Screenshot missing '+str(p))
     row.update(size=struct.unpack('>II',raw[16:24]),sha256=digest(p))
-    row['action']=pawn.get_editor_property('action_time')
+    if G.get_game_mode(game).get_class().get_name()=='WAPrologueMode':
+        row['action']=pawn.get_editor_property('action_time')
     data['pictures'][key]=row;save()
     log('PNG '+key+' '+str(row['size']))
 
 
 def connect(room):
     global game,pc,pawn
-    wanted={'Home':'L_PR02_MercerHome','Station':'L_PR02_CedarHollowPD'}[room]
+    wanted={'Home':'L_PR02_MercerHome','Station':'L_PR02_CedarHollowPD','Campus':'L_Asylum_Arrival_01'}[room]
     t=clock()
     while clock()-t<135:
         yield
@@ -104,6 +110,11 @@ def connect(room):
     row['offset']=u.SystemLibrary.get_console_variable_float_value('r.ExposureOffset')
     data['levels'][room]=row;save()
     log('IN '+str(row))
+    if art14:
+        check_art(room,row)
+        if room=='Campus':
+            assert row['mode']=='WAArrivalMode'
+            return
     assert row['mode']=='WAPrologueMode' and row['pawn']=='WAProloguePlayer'
     assert row['settings']['r.ShadowQuality']>0
 def act(tag):
@@ -119,8 +130,20 @@ def prop(key):
 
 
 trace=None
+followed={}
 
 def sample():
+    for name,(host,part,origin) in followed.items():
+        record=data['following'][name]
+        a,b=vec(host.get_world_location()),vec(part.get_world_location())
+        r,s=rot(host.get_world_rotation()),rot(part.get_world_rotation())
+        delta=math.dist(a,b)
+        angle=max(abs(math.remainder(x-y,360)) for x,y in zip(r,s))
+        assert delta<.025 and angle<.035,(name,delta,angle)
+        record['frames']+=1
+        record['travel_cm']=max(record['travel_cm'],math.dist(origin,a))
+        record['error_cm']=max(record['error_cm'],delta)
+        record['error_deg']=max(record['error_deg'],angle)
     if trace is None:return
     name,obj,poses=trace
     h=hand()
@@ -227,40 +250,274 @@ def perform(name):
     log(('stowed',name,len(rows),record['max']))
     save()
 
+def check_art(room,row):
+    # UE removes __file__ after the startup script returns, before PIE starts ticking.
+    test_dir=root/'Tests/Prologue'
+    manifest=json.loads((test_dir/'Art14Maps.json').read_bytes())[room]
+    release=json.loads((test_dir/'Art15Maps.json').read_bytes())[room]
+    assert release['verified'] and release['before']==manifest['after']
+    path=Path('Asylum') if room=='Campus' else Path('Prologue/Rooms02')
+    row['sha256']=digest(root/'Content/Maps'/path/(game.get_name()+'.umap'))
+    assert row['sha256']==release['after'].upper()
+    row['boost']=u.SystemLibrary.get_console_variable_float_value('r.Streaming.Boost')
+    row['poolMB']=u.SystemLibrary.get_console_variable_int_value('r.Streaming.PoolSize')
+    row['bias']=u.SystemLibrary.get_console_variable_float_value('r.Streaming.MipBias')
+    log(('textures',room,row['boost'],row['poolMB'],row['bias']))
+    assert row['boost']>=.99 and row['bias']==0,row
+    base='/Game/BenRenZaiChang/CedarHollow/Art14/'
+    actors=G.get_all_actors_of_class(game,u.StaticMeshActor)
+    meshes={a.get_actor_label():a.static_mesh_component for a in actors if a.static_mesh_component.static_mesh}
+    # Group repeated foliage by label and position. PIE can rename duplicated actors.
+    grouped={}
+    for a in actors:
+        grouped.setdefault(a.get_actor_label(),[]).append(a.static_mesh_component)
+    def component(label,pos):
+        match=[c for c in grouped[label] if math.dist(vec(c.get_world_location()),pos)<.04]
+        assert len(match)==1,(label,pos,len(match))
+        return match[0]
+    def pkg(obj):return obj.get_path_name().split('.')[0]
+    proxies=0
+    for aid,spec in release['changes'].items():
+        pos=spec['pose'][0]
+        c=component(spec['label'],pos)
+        if spec['proxy']:
+            assert pkg(c.static_mesh)==spec['source'] and not c.is_visible(),spec['label']
+            assert c.get_collision_enabled()==u.CollisionEnabled.QUERY_AND_PHYSICS,spec['label']
+            c=component(spec['proxy'],pos)
+            proxies+=1
+        if spec['source']!=spec['render']:
+            assert c.get_collision_enabled()==u.CollisionEnabled.NO_COLLISION,spec['label']
+        covered=release['fittings'].get(aid,{}).get('cover',False)
+        assert c.is_visible()==(not covered) and pkg(c.static_mesh)==spec['render'],spec['label']
+        assert [pkg(m) for m in c.get_materials()]==spec['mats'],spec['label']
+    row['fittings']=[]
+    for spec in release['fittings'].values():
+        name=spec['label']
+        pos=spec['pose'][0]
+        original=component(spec['actorLabel'],pos)
+        c=component(name,pos)
+        assert pkg(original.static_mesh)==spec['source'] and original.is_visible()==(not spec['cover']),name
+        assert str(original.get_collision_profile_name())==spec['profile'],name
+        assert c.get_collision_enabled()==u.CollisionEnabled.NO_COLLISION and c.is_visible(),name
+        assert pkg(c.static_mesh)==spec['mesh'] and [pkg(m) for m in c.get_materials()]==spec['mats'],name
+        if spec['follow']:
+            assert c.get_owner().get_attach_parent_actor()==original.get_owner(),name
+            followed[name]=(original,c,vec(original.get_world_location()))
+            data.setdefault('following',{})[name]=dict(frames=0,travel_cm=0,error_cm=0,error_deg=0)
+        row['fittings'].append(name)
+    assert len(row['fittings'])==3
+    row['surfaces']=len(release['changes'])
+    row['collisionPairs']=proxies
+    row['screenPercentage']=u.SystemLibrary.get_console_variable_float_value('r.ScreenPercentage')
+    assert row['screenPercentage']==100,row
+    log(('ART15',room,row['surfaces'],proxies,row['screenPercentage']))
+    assert proxies==(94 if room=='Campus' else 0)
+    sets=manifest['additions']
+    for label,pkg in sets.items():
+        c=meshes[label]
+        assert c.static_mesh.get_path_name().split('.')[0]==pkg
+        assert c.is_visible() and c.get_collision_enabled()==u.CollisionEnabled.NO_COLLISION
+        assert all(c.get_materials())
+        if label not in ('CH14_South','CH14_Ward','CH14_Grounds'):
+            assert all(m.get_path_name().startswith(base+'Surfaces/M_CH14_') for m in c.get_materials())
+    row['sets']=sets
+    row['replaced']=sum(1 for k,c in meshes.items() if not k.startswith('CH14_') and c.static_mesh.get_path_name().startswith(base))
+    assert row['replaced']==manifest['replaced'],row
+    if room=='Campus':
+        for label,ver in [('RP_GatePillar_A','B01'),('RP_GatePillar_B','A03')]:
+            assert meshes[label].static_mesh.get_name()=='SM_CH_GatePillar_'+ver
+        return
+    if room=='Home':
+        assert act('Slip').static_mesh_component.get_editor_property('force_mip_streaming')
+    row['hand']=hand().get_skeletal_mesh_asset().get_path_name()
+    assert row['hand'].startswith(base+('SK_FP13_Home.' if room=='Home' else 'SK_FP09_Mercer.'))
+    for key in (['Receiver','Cradle','HomeFrame','HomeLeaf','HomeKnob'] if room=='Home' else ['Receiver','Cradle']):
+        assert prop(key).static_mesh.get_path_name().startswith(base),key
+    save()
+
+def room_photo(label,details=()):
+    cam,=[c for c in G.get_all_actors_of_class(game,u.CameraActor) if c.get_actor_label()=='PR02_'+label]
+    pc.set_view_target_with_blend(cam,0.)
+    yield from settle(1.8)
+    yield from shot(label)
+    if details:
+        # Only move the PIE camera copy. Never modify the editor world or teleport the pawn.
+        assert 'UEDPIE_' in cam.get_path_name()
+        original=(cam.get_actor_location(),cam.get_actor_rotation())
+        root_component=cam.get_editor_property('root_component')
+        mobility=root_component.get_editor_property('mobility')
+        if mobility!=u.ComponentMobility.MOVABLE:root_component.set_mobility(u.ComponentMobility.MOVABLE)
+        try:
+            for key,eye,target in details:
+                turn=u.MathLibrary.find_look_at_rotation(V(*eye),V(*target))
+                cam.set_actor_location_and_rotation(V(*eye),turn,False,True)
+                yield from settle(1.6)
+                assert math.dist(vec(G.get_player_camera_manager(game,0).get_camera_location()),eye)<.1,key
+                yield from shot(key)
+        finally:
+            cam.set_actor_location_and_rotation(*original,False,True)
+            if mobility!=u.ComponentMobility.MOVABLE:root_component.set_mobility(mobility)
+    pc.set_view_target_with_blend(pawn,0.)
+    yield from settle(.5)
+
+def campus():
+    mode=G.get_game_mode(game)
+    def stage(i):
+        observed=mode.get_editor_property('stage')
+        data.setdefault('stages',[]).append(observed)
+        assert observed==i,(observed,i)
+        save()
+    def approach(x,y):
+        until=clock()+32
+        while True:
+            p=pawn.get_actor_location()
+            dx,dy=x-p.x,y-p.y
+            dist=math.hypot(dx,dy)
+            if dist<20:break
+            assert p.z>0 and clock()<until,(x,y,p)
+            pc.set_control_rotation(u.Rotator(yaw=math.degrees(math.atan2(dy,dx)),pitch=-4))
+            pawn.add_movement_input(V(dx/dist,dy/dist,0),min(1,max(.09,dist/118)),False)
+            yield
+        yield from settle(.35)
+        data['path'].append([game.get_name(),[x,y],vec(pawn.get_actor_location())])
+    yield from face(90,7)
+    yield from settle(1.8)
+    yield from shot('Campus_Gate')
+    yield from approach(0,-6380)
+    stage(0)
+    yield from face(90,-8)
+    yield from press()
+    stage(1)
+    yield from approach(0,-5660)
+    yield from face(90,7)
+    yield from settle(.9)
+    yield from shot('Campus_Walk')
+    for point in [(0,-4200),(0,-2000),(-600,-580),(-1090,0)]:
+        yield from approach(*point)
+    yield from face(67,12)
+    yield from settle(1)
+    yield from shot('Courtyard')
+    for point in [(-2830,0),(-3880,0),(-4360,13)]:yield from approach(*point)
+    stage(2)
+    yield from face(-90,-4)
+    yield from settle(.55)
+    yield from shot('Shutter')
+    yield from press(after=6.9)
+    stage(4)
+    yield from approach(-4360,-406)
+    yield from face(-159,-9)
+    yield from settle(.9)
+    yield from shot('Clinic')
+    yield from face(-109,-17)
+    cmd('slomo 0.16')
+    yield from settle(.03)
+    yield from press('E',.09,.464)
+    stage(5)
+    tray,=[c for c in pawn.get_components_by_class(u.SkeletalMeshComponent) if c.get_name()=='TrayHand']
+    assert '/Art14/SK_FP08_Mercer.' in tray.get_skeletal_mesh_asset().get_path_name()
+    assert tray.is_visible() and tray.get_morph_target('Paper')>.84
+    yield from shot('Tray')
+    cmd('slomo 1')
+    yield from settle(3.72)
+    stage(6)
+    for key,distance in [('CH15_ShutterBrass',203.9),('CH15_PressedNickel',90)]:
+        result=data['following'][key]
+        assert result['frames']>40 and result['travel_cm']>distance,(key,result)
+    followed.clear()
+
 def play():
     global game,pc,pawn
+    if art14:
+        data['initial_boost']=u.SystemLibrary.get_console_variable_float_value('r.Streaming.Boost')
+    if '-art14campus' in flags:
+        assert ed.get_editor_world().get_name()=='L_Asylum_Arrival_01'
+        levels.editor_request_begin_play()
+        yield from connect('Campus')
+        yield from campus()
+        levels.editor_request_end_play()
+        while ed.get_game_world():yield
+        data['complete']=True
+        return
     assert not ed.get_game_world() and ed.get_editor_world().get_name()=='L_PR02_MercerHome'
     u.SystemLibrary.execute_console_command(ed.get_editor_world(),'Editor.AsyncAssetCompilationFinishAll')
     levels.editor_request_begin_play()
     yield from connect('Home')
     cmd('t.MaxFPS 60')
-    yield from press()
-    state('far blocked','breakfast')
-    yield from walk(-6810,0.)
-    yield from face(0.,-24.)
-    yield from press(after=1.12)
-    state('at table','breakfast',True)
-    yield from press('Q')
-    state('cancel','breakfast')
-    yield from press(after=1.12)
-    yield from perform('Cup')
-    state('cup','eighth',True)
-    assert abs(act('Cup').get_actor_location().y+17)<.05
-    yield from perform('Slip')
-    state('packed','packed',True,True)
-    assert act('Slip').get_editor_property('hidden')
-    yield from press()
-    state('stood up','packed',False,True)
-    yield from walk(-269,-90.,1)
-    yield from face(-42.,-29.)
-    yield from perform('Phone')
-    state('home phone optional','packed',False,True)
-    yield from walk(0,90.,1)
-    yield from walk(-7322,180.)
-    yield from perform('Door')
+    if detail:
+        yield from walk(-6810,0.)
+        yield from face(0.,-24.)
+        yield from press(after=1.12)
+        yield from shot('Table')
+        yield from press(after=3.3)
+        state('after cup','eighth',True)
+        yield from perform('Slip')
+        state('read','packed',True,True)
+        assert not act('Slip').static_mesh_component.get_editor_property('force_mip_streaming')
+        levels.editor_request_end_play()
+        while ed.get_game_world():yield
+        data['complete']=True
+        return
+    if close:
+        yield from room_photo('Home_03_Kitchen',[
+            ('Range',(-6204,-135,-5860),(-6160,-304,-5895)),
+            ('ColdStore',(-6202,-247,-5884),(-6057,-283,-5906)),
+            ('Appliances',(-6152,-100,-5874),(-6029,-264,-5903)),
+            ('Basin',(-6074,-52,-5836),(-6009,-32,-5925)),
+            ('TapSet',(-6123,-69,-5862),(-6008,-31,-5904))])
+        if only_kitchen:
+            state('kitchen inspection','breakfast')
+            levels.editor_request_end_play()
+            while ed.get_game_world():yield
+            data['complete']=True
+            return
+        yield from walk(-6810,0.)
+        yield from face(0.,-24.)
+        yield from press(after=1.12)
+        yield from press(after=3.25)
+        state('after cup','eighth',True)
+        yield from press(after=5.95)
+        state('packed','packed',True,True)
+        yield from press()
+        state('stood up','packed',False,True)
+        yield from walk(-7322,180.)
+        yield from press(after=.14)
+    else:
+        if art14:
+            for label in ('Home_01_Morning','Home_03_Kitchen','Home_06_Living'):yield from room_photo(label)
+        yield from press()
+        state('far blocked','breakfast')
+        yield from walk(-6810,0.)
+        yield from face(0.,-24.)
+        yield from press(after=1.12)
+        state('at table','breakfast',True)
+        if art14:yield from shot('Table')
+        yield from press('Q')
+        state('cancel','breakfast')
+        yield from press(after=1.12)
+        yield from perform('Cup')
+        state('cup','eighth',True)
+        assert abs(act('Cup').get_actor_location().y+17)<.05
+        yield from perform('Slip')
+        state('packed','packed',True,True)
+        assert act('Slip').get_editor_property('hidden')
+        yield from press()
+        state('stood up','packed',False,True)
+        yield from walk(-269,-90.,1)
+        yield from face(-42.,-29.)
+        yield from perform('Phone')
+        state('home phone optional','packed',False,True)
+        yield from walk(0,90.,1)
+        yield from walk(-7322,180.)
+        yield from perform('Door')
     game=pc=pawn=None
     yield from connect('Station')
     state('travel with slip','call',False,True)
+    if art14:
+        for label in ('Station_01_SignOut','Station_03_Records'):yield from room_photo(label)
+        yield from room_photo('Station_06_Waiting',[
+            ('WaterStation',(-7110,2370,-5878),(-7302,2453,-5920)),
+            ('ReceiverBank',(-6324,2230,-5860),(-6125,2197,-5900)),
+            ('Carriage',(-6292,1870,-5866),(-6210,1894,-5896))] if close else [])
     yield from walk(-6734,0.)
     yield from face(-16.,-23.)
     distance=math.dist(vec(pawn.get_actor_location())[:2],vec(act('Phone').get_actor_location())[:2])
@@ -274,6 +531,15 @@ def play():
     state('inspect log','report',True,True)
     yield from press(after=1.2)
     state('signed','signed',True,True)
+    if art14:
+        yield from shot('Signed')
+        yield from press()
+        state('leave desk','signed',False,True)
+        yield from walk(-7310,180.)
+        yield from press(after=.14)
+        game=pc=pawn=None
+        yield from connect('Campus')
+        yield from campus()
     levels.editor_request_end_play()
     while ed.get_game_world():yield
     data['complete']=True
@@ -285,10 +551,14 @@ def tick(dt):
         next(flow)
         return
     except StopIteration:
-        log('PLAY_OK')
+        if art14:
+            data['restored_boost']=u.SystemLibrary.get_console_variable_float_value('r.Streaming.Boost')
+            if data['initial_boost']!=data['restored_boost']:
+                data.update(complete=False,error='Streaming boost not restored after PIE')
+        if data.get('complete'):log('PLAY_OK')
     except Exception:
         data['error']=traceback.format_exc()
-        u.log_error('FP13 FAILED '+data['error'])
+        u.log_error(('ART14' if art14 else 'FP13')+' FAILED '+data['error'])
         if ed.get_game_world():levels.editor_request_end_play()
     u.unregister_slate_post_tick_callback(handle)
     save()

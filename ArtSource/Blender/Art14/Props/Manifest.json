@@ -1,0 +1,482 @@
+{
+ "SM_CH_PR01_RoundTable": {
+  "tris": 39220,
+  "uv": 1,
+  "flat": 0,
+  "verts": 19680,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_RoundTable",
+  "before": 12524,
+  "boundsChange": 3.5762786865234375e-06,
+  "group": "Props",
+  "box": [
+   [
+    -84.99999642372131,
+    -84.99999642372131,
+    0.0
+   ],
+   [
+    84.99999642372131,
+    84.99999642372131,
+    77.99999713897705
+   ]
+  ],
+  "sha": "dc0f2bddcee40cb392102600c1975b7bff07f5ba1bf83bd147885f02fb17140f",
+  "slots": [
+   "PR01_Walnut_and_Paper"
+  ],
+  "detail": 2840
+ },
+ "SM_CH_PR01_SpindleChair": {
+  "tris": 15928,
+  "uv": 1,
+  "flat": 0,
+  "verts": 8030,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_SpindleChair",
+  "before": 4960,
+  "boundsChange": 0.27441126108169556,
+  "group": "Props",
+  "box": [
+   [
+    -22.50000089406967,
+    -23.274411261081696,
+    0.0
+   ],
+   [
+    22.50000089406967,
+    26.44999921321869,
+    96.5999960899353
+   ]
+  ],
+  "sha": "dda909c774e57ed613f737388534a137bcea82b92c4566a8f2f011727a804609",
+  "slots": [
+   "PR01_Walnut_and_Paper"
+  ],
+  "detail": 788
+ },
+ "SM_CH_PR01_PlaceSetting": {
+  "tris": 14500,
+  "uv": 1,
+  "flat": 0,
+  "verts": 7272,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_PlaceSetting",
+  "before": 5276,
+  "boundsChange": 0.0013142862534523125,
+  "group": "Props",
+  "box": [
+   [
+    -17.2682523727417,
+    -11.60999909043312,
+    -0.004406358857522719
+   ],
+   [
+    14.749999344348907,
+    11.60999909043312,
+    2.1621042862534523
+   ]
+  ],
+  "sha": "507f7ab566b958c31d5a101dc12a00ced5889bc947ad704bf2237b7053a31fd6",
+  "slots": [
+   "PR01_Walnut_and_Paper"
+  ],
+  "detail": 420
+ },
+ "SM_CH_PR01_Toast": {
+  "tris": 5906,
+  "uv": 1,
+  "flat": 0,
+  "verts": 2963,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_Toast",
+  "before": 1164,
+  "boundsChange": 0.028669909775257185,
+  "group": "Props",
+  "box": [
+   [
+    -5.317847430706024,
+    -5.668919533491135,
+    -0.01001742493826896
+   ],
+   [
+    5.307980626821518,
+    6.488919258117676,
+    2.319669909775257
+   ]
+  ],
+  "sha": "406df13047a62bacf989da5a933326af72e179312821c975a599da456e607169",
+  "slots": [
+   "PR01_Walnut_and_Paper"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR01_CoffeeCup": {
+  "tris": 14380,
+  "uv": 2,
+  "flat": 0,
+  "verts": 7272,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_CoffeeCup",
+  "before": 11140,
+  "boundsChange": 3.5404205327438376e-06,
+  "group": "Props",
+  "box": [
+   [
+    -4.579999670386314,
+    -4.579999670386314,
+    0.0
+   ],
+   [
+    8.319896459579468,
+    4.579999670386314,
+    9.49999988079071
+   ]
+  ],
+  "sha": "a42560c4da0bf1e3ae56c0ccd7cd497c810a741d0d8cc403adb3586e88f073a2",
+  "slots": [
+   "PR01_Walnut_and_Paper.002"
+  ],
+  "detail": 1620
+ },
+ "SM_CH_PR01_CandleBox": {
+  "tris": 23300,
+  "uv": 1,
+  "flat": 0,
+  "verts": 11708,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_CandleBox",
+  "before": 7648,
+  "boundsChange": 0.012499966502189652,
+  "group": "Props",
+  "box": [
+   [
+    -4.089999943971634,
+    -5.014999955892563,
+    0.0
+   ],
+   [
+    4.090000316500664,
+    5.000000074505806,
+    1.1819999665021896
+   ]
+  ],
+  "sha": "244b0beb3aea3370e8bea676c0ba0642398ffea42110292027a65ad664f61c1f",
+  "slots": [
+   "PR01_Walnut_and_Paper"
+  ],
+  "detail": 16
+ },
+ "SM_CH_PR01_EighthCandle": {
+  "tris": 3220,
+  "uv": 1,
+  "flat": 0,
+  "verts": 1620,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_EighthCandle",
+  "before": 1000,
+  "boundsChange": 0.008357853322923159,
+  "group": "Props",
+  "box": [
+   [
+    -0.3647878533229232,
+    -3.9749998599290848,
+    0.0055895223340485245
+   ],
+   [
+    0.36476857494562864,
+    4.473324492573738,
+    0.7346347440034151
+   ]
+  ],
+  "sha": "e9d21ff917b9497bb7a8d0627215965c7a31287f3228fa3d8406a4098b0763b5",
+  "slots": [
+   "PR01_Walnut_and_Paper"
+  ],
+  "detail": 80
+ },
+ "SM_CH_PR01_PickupSlip": {
+  "tris": 1032,
+  "uv": 1,
+  "flat": 0,
+  "verts": 518,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_PickupSlip",
+  "before": 416,
+  "boundsChange": 0.002087442803122102,
+  "group": "Props",
+  "box": [
+   [
+    -7.999999821186066,
+    -4.200000315904617,
+    0.019742557196877897
+   ],
+   [
+    7.999999821186066,
+    4.200000315904617,
+    0.41690957732498646
+   ]
+  ],
+  "sha": "6fb73848abeb2d360ff59292e238bc95cc6036cd819ae69a0de522eae2e3f33e",
+  "slots": [
+   "PR01_Walnut_and_Paper"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR01_ThreadAndCloth": {
+  "tris": 31660,
+  "uv": 1,
+  "flat": 0,
+  "verts": 15846,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_ThreadAndCloth",
+  "before": 7424,
+  "boundsChange": 0.000257082908479497,
+  "group": "Props",
+  "box": [
+   [
+    -10.6792651116848,
+    -8.612807840108871,
+    0.005327082908479497
+   ],
+   [
+    10.679997503757477,
+    8.619219809770584,
+    6.812500208616257
+   ]
+  ],
+  "sha": "5d3f4caba3e30cc090f64e09c8b1e6878019ce2e1db6be53befaa0b0fdf7672c",
+  "slots": [
+   "PR01_Walnut_and_Paper"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR01_DutyDesk": {
+  "tris": 14796,
+  "uv": 1,
+  "flat": 0,
+  "verts": 7608,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_DutyDesk",
+  "before": 5104,
+  "boundsChange": 0.04000425338745117,
+  "group": "Props",
+  "box": [
+   [
+    -78.00000309944153,
+    -52.54000425338745,
+    0.0
+   ],
+   [
+    78.00000309944153,
+    52.50000357627869,
+    83.49999785423279
+   ]
+  ],
+  "sha": "cdf04aaab1b305adcc874f5f62346d0fed5eb5a221d3d578fe403c2de4d08c5c",
+  "slots": [
+   "PR01_Walnut_and_Paper"
+  ],
+  "detail": 816
+ },
+ "SM_CH_PR01_WritingPad": {
+  "tris": 4740,
+  "uv": 1,
+  "flat": 0,
+  "verts": 2664,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_WritingPad",
+  "before": 1196,
+  "boundsChange": 0.031000066220760347,
+  "group": "Props",
+  "box": [
+   [
+    -40.50000309944153,
+    -27.000001072883606,
+    0.0
+   ],
+   [
+    40.50000309944153,
+    27.000001072883606,
+    1.2165000662207603
+   ]
+  ],
+  "sha": "3c0974eed9d100b1600fbbe8ef53af8c86ff3d9b39ff0e4c1be5a7ac27975cf2",
+  "slots": [
+   "PR01_Walnut_and_Paper"
+  ],
+  "detail": 1040
+ },
+ "SM_CH_PR01_DutyLedger": {
+  "tris": 13384,
+  "uv": 1,
+  "flat": 0,
+  "verts": 6754,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_DutyLedger",
+  "before": 4096,
+  "boundsChange": 0.003155201902389493,
+  "group": "Props",
+  "box": [
+   [
+    -23.500001430511475,
+    -18.228326737880707,
+    0.0
+   ],
+   [
+    23.500001430511475,
+    15.500001609325409,
+    2.4046652019023895
+   ]
+  ],
+  "sha": "da22f0299e9f593dbb30c99c318e6ff440038eddd7bc45c7d7335c7b48880d28",
+  "slots": [
+   "PR01_Walnut_and_Paper"
+  ],
+  "detail": 96
+ },
+ "SM_CH_PR01_FountainPen": {
+  "tris": 2484,
+  "uv": 1,
+  "flat": 0,
+  "verts": 1258,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_FountainPen",
+  "before": 1044,
+  "boundsChange": 4.861056804861263e-07,
+  "group": "Props",
+  "box": [
+   [
+    -0.6020004861056805,
+    -7.339999824762344,
+    -0.009000003046821803
+   ],
+   [
+    0.6020002998411655,
+    6.610000133514404,
+    1.2839999981224537
+   ]
+  ],
+  "sha": "6ed631be8014cedc879f4a5909c7c660036aa6601c939f2f7db84a16ca0dc7bf",
+  "slots": [
+   "PR01_Walnut_and_Paper"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR01_DeskPhone": {
+  "tris": 11396,
+  "uv": 2,
+  "flat": 0,
+  "verts": 5822,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_DeskPhone",
+  "before": 10220,
+  "boundsChange": 6.081390381496021e-06,
+  "group": "Props",
+  "box": [
+   [
+    -13.895271718502045,
+    -9.50000062584877,
+    0.0
+   ],
+   [
+    18.60690265893936,
+    10.30820608139038,
+    14.969781041145325
+   ]
+  ],
+  "sha": "d1438b28448f8d6145a133afaf90ed4c9645387c5dcf1a567317f029b32ee086",
+  "slots": [
+   "PR01_Walnut_and_Paper.001"
+  ],
+  "detail": 672
+ },
+ "SM_FP08_Cradle": {
+  "tris": 8180,
+  "uv": 2,
+  "flat": 0,
+  "verts": 4124,
+  "group": "Phone",
+  "box": [
+   [
+    -13.000001013278961,
+    -9.50000062584877,
+    0.0
+   ],
+   [
+    18.60690265893936,
+    10.30820608139038,
+    13.349999487400055
+   ]
+  ],
+  "sha": "f77a5d4d53a6745f4e0e465a712d2378f075a1bbc5cf23f3eadf05f824da856c",
+  "slots": [
+   "PR01_Walnut_and_Paper.001"
+  ],
+  "detail": 42
+ },
+ "SM_FP08_Receiver": {
+  "tris": 3216,
+  "uv": 2,
+  "flat": 0,
+  "verts": 1698,
+  "group": "Phone",
+  "box": [
+   [
+    -13.895271718502045,
+    1.8819989636540413,
+    5.522160977125168
+   ],
+   [
+    13.895271718502045,
+    9.11800041794777,
+    14.969781041145325
+   ]
+  ],
+  "sha": "6314e3f9151e280c5b6d36e65f76f12fca960ece2c1b966ebb7d340154b07159",
+  "slots": [
+   "PR01_Walnut_and_Paper.001"
+  ],
+  "detail": 42
+ },
+ "SM_CH_PR01_BankLamp": {
+  "tris": 15348,
+  "uv": 1,
+  "flat": 0,
+  "verts": 7702,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_BankLamp",
+  "before": 6692,
+  "boundsChange": 1.5115737923565575e-06,
+  "group": "Props",
+  "box": [
+   [
+    -16.45999848842621,
+    -16.17000102996826,
+    0.0
+   ],
+   [
+    16.45999848842621,
+    9.270000457763672,
+    38.57632875442505
+   ]
+  ],
+  "sha": "87d04e601458757fd5c07e64a4cfc87ca6ee906b8f68e1ee3806712378c8838a",
+  "slots": [
+   "PR01_Walnut_and_Paper"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR01_CaseFolders": {
+  "tris": 3984,
+  "uv": 1,
+  "flat": 0,
+  "verts": 2032,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Morning01/SM_CH_PR01_CaseFolders",
+  "before": 1452,
+  "boundsChange": 0.5182611014938363,
+  "group": "Props",
+  "box": [
+   [
+    -18.84530484676361,
+    -15.470001101493835,
+    0.0
+   ],
+   [
+    18.84530484676361,
+    14.951740205287933,
+    2.510499954223633
+   ]
+  ],
+  "sha": "66e1c73350737f4134424dc72311f547b24e22a1b9d8fab7cdb41403e2cf12bb",
+  "slots": [
+   "PR01_Walnut_and_Paper"
+  ],
+  "detail": 24
+ }
+}

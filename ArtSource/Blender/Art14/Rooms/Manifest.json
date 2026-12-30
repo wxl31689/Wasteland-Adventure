@@ -1,0 +1,2297 @@
+{
+ "SM_CH_PR02_H_Floor": {
+  "tris": 53940,
+  "uv": 1,
+  "flat": 0,
+  "verts": 27736,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Floor",
+  "before": 13236,
+  "boundsChange": 4.76837158203125e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -430.0000190734863,
+    -770.0000286102295,
+    -11.249999701976776
+   ],
+   [
+    430.0000190734863,
+    700.0000476837158,
+    0.0
+   ]
+  ],
+  "sha": "89b5f2cb434740bc3b41c09c343b6e46a13d8784373879a4fb1f3ee3f0dcf21f",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Ceiling": {
+  "tris": 2300,
+  "uv": 1,
+  "flat": 0,
+  "verts": 1176,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Ceiling",
+  "before": 540,
+  "boundsChange": 3.62396240234375e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -439.0000343322754,
+    -782.0000171661377,
+    293.999981880188
+   ],
+   [
+    439.0000343322754,
+    712.000036239624,
+    333.99999141693115
+   ]
+  ],
+  "sha": "6afa7f5285979c8c40c0ac2fcd9b6f412efb8725aad41359724c2281bd604422",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Left": {
+  "tris": 15732,
+  "uv": 1,
+  "flat": 0,
+  "verts": 8056,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Left",
+  "before": 3732,
+  "boundsChange": 6.380677223205566e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -734.9999904632568,
+    -5.00006377696991,
+    0.0
+   ],
+   [
+    734.9999904632568,
+    12.000063806772232,
+    319.9999809265137
+   ]
+  ],
+  "sha": "84b89b287abd1ad8b2930774e55643513a7ceeff02b778467f2434e2c8ca3cb5",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Right": {
+  "tris": 15920,
+  "uv": 1,
+  "flat": 0,
+  "verts": 8152,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Right",
+  "before": 3776,
+  "boundsChange": 6.380677223205566e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -734.9999904632568,
+    -5.00006377696991,
+    0.0
+   ],
+   [
+    734.9999904632568,
+    12.000063806772232,
+    319.9999809265137
+   ]
+  ],
+  "sha": "781112716798d8e2247648bfa1ff7f2fd66cb8c04eba6710d73c8747a5dc01d4",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Entry": {
+  "tris": 9008,
+  "uv": 1,
+  "flat": 0,
+  "verts": 4616,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Entry",
+  "before": 2144,
+  "boundsChange": 3.732740879058838e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -429.9999713897705,
+    -5.000037327408791,
+    0.0
+   ],
+   [
+    429.9999713897705,
+    12.000036984682083,
+    319.9999809265137
+   ]
+  ],
+  "sha": "44c0091928a66b204486198da1c8cb221dbd1fd8655da6c95da56131bf0ba991",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_East": {
+  "tris": 10168,
+  "uv": 1,
+  "flat": 0,
+  "verts": 5208,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_East",
+  "before": 2408,
+  "boundsChange": 3.732740879058838e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -429.9999713897705,
+    -5.000037327408791,
+    0.0
+   ],
+   [
+    429.9999713897705,
+    12.000036984682083,
+    319.9999809265137
+   ]
+  ],
+  "sha": "3f1aa64ad0ceed74652f2ce2b4216a60629ef6ae965a1f22cc6abe40f1d96f91",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_KitchenOpening": {
+  "tris": 15516,
+  "uv": 1,
+  "flat": 0,
+  "verts": 7944,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_KitchenOpening",
+  "before": 3676,
+  "boundsChange": 3.743171691894531e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -429.9999713897705,
+    -5.000037327408791,
+    0.0
+   ],
+   [
+    429.9999713897705,
+    17.00003743171692,
+    319.9999809265137
+   ]
+  ],
+  "sha": "c8c1d5522efa2b2b02587b6aa392cbd5062ce9427855c6ff9543fe0dade62be0",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_LivingWindow": {
+  "tris": 20878,
+  "uv": 1,
+  "flat": 0,
+  "verts": 10573,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_LivingWindow",
+  "before": 7116,
+  "boundsChange": 0.4200119073486235,
+  "group": "Rooms",
+  "box": [
+   [
+    -146.999990940094,
+    -23.670320212841034,
+    55.50550818443298
+   ],
+   [
+    146.999990940094,
+    8.500010520219803,
+    273.00000190734863
+   ]
+  ],
+  "sha": "4115d089000ed3542666f4bb28f76da8905279733a838278f39d75c362e8e612",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 256
+ },
+ "SM_CH_PR02_H_LivingWindowView": {
+  "tris": 5092,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3160,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_LivingWindowView",
+  "before": 12,
+  "boundsChange": 5.800008863210678,
+  "group": "Rooms",
+  "box": [
+   [
+    -118.99999380111694,
+    10.699991136789322,
+    79.49999570846558
+   ],
+   [
+    118.99999380111694,
+    17.50001311302185,
+    260.50000190734863
+   ]
+  ],
+  "sha": "79c71a264296da021c708e368145a11a8053446574f783a88c873d142dc4acaf",
+  "slots": [
+   "PR02_Luminous"
+  ],
+  "detail": 3152
+ },
+ "SM_CH_PR02_H_DiningWindow": {
+  "tris": 20850,
+  "uv": 1,
+  "flat": 0,
+  "verts": 10559,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_DiningWindow",
+  "before": 7116,
+  "boundsChange": 0.4200128610229399,
+  "group": "Rooms",
+  "box": [
+   [
+    -140.9999966621399,
+    -29.666227102279663,
+    62.505507469177246
+   ],
+   [
+    140.9999966621399,
+    8.500009775161743,
+    272.00000286102295
+   ]
+  ],
+  "sha": "6ee24a65d43eefa36438557f7e2682b36c9b47e2c11a647c497579ce6c6ccb3d",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 256
+ },
+ "SM_CH_PR02_H_DiningWindowView": {
+  "tris": 5092,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3160,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_DiningWindowView",
+  "before": 12,
+  "boundsChange": 5.800008118152618,
+  "group": "Rooms",
+  "box": [
+   [
+    -112.99999952316284,
+    10.699991881847382,
+    86.50000095367432
+   ],
+   [
+    112.99999952316284,
+    17.50001311302185,
+    259.50000286102295
+   ]
+  ],
+  "sha": "1fb4663386c71b4cc6d494161bd12ba83b4d1a9252a98384395b16e2e04746a5",
+  "slots": [
+   "PR02_Luminous"
+  ],
+  "detail": 3152
+ },
+ "SM_CH_PR02_H_KitchenWindow": {
+  "tris": 20902,
+  "uv": 1,
+  "flat": 0,
+  "verts": 10585,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_KitchenWindow",
+  "before": 7116,
+  "boundsChange": 0.4200176293945219,
+  "group": "Rooms",
+  "box": [
+   [
+    -190.49999713897705,
+    -24.014604091644287,
+    57.50551223754883
+   ],
+   [
+    190.49999713897705,
+    8.500014245510101,
+    267.00000762939453
+   ]
+  ],
+  "sha": "146fb8f4a430f3ad749dc022080a110f077d5314ba4663aba9325bc0d4be07a5",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 256
+ },
+ "SM_CH_PR02_H_KitchenWindowView": {
+  "tris": 5092,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3160,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_KitchenWindowView",
+  "before": 12,
+  "boundsChange": 5.800012588500977,
+  "group": "Rooms",
+  "box": [
+   [
+    -162.5,
+    10.699987411499023,
+    81.49999976158142
+   ],
+   [
+    162.5,
+    17.50001758337021,
+    254.49998378753662
+   ]
+  ],
+  "sha": "779c7769877709b9956044e83c42edd155abcff863f158fd6493c78aaad05116",
+  "slots": [
+   "PR02_Luminous"
+  ],
+  "detail": 3152
+ },
+ "SM_CH_PR02_H_FrontDoor": {
+  "tris": 3924,
+  "uv": 1,
+  "flat": 0,
+  "verts": 2002,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_FrontDoor",
+  "before": 924,
+  "boundsChange": 5.5730342864990234e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -68.00000071525574,
+    -11.70000284910202,
+    -0.9999999776482582
+   ],
+   [
+    68.00000071525574,
+    9.000005573034286,
+    237.5
+   ]
+  ],
+  "sha": "de4b2aa2af4ff4391ff55f03617e68de9e3320ea31efed33411cfe9e56ca64f4",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Joinery": {
+  "tris": 2032,
+  "uv": 1,
+  "flat": 0,
+  "verts": 1034,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Joinery",
+  "before": 472,
+  "boundsChange": 1.0102987289428711e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -124.00000095367432,
+    -10.50001010298729,
+    0.0
+   ],
+   [
+    124.00000095367432,
+    109.99999046325684,
+    252.99999713897705
+   ]
+  ],
+  "sha": "b68843349cfc831ad1f0669c1c30c75913d1485778a8f0231fa6ceb102dd0e64",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_EntryRug": {
+  "tris": 188,
+  "uv": 1,
+  "flat": 0,
+  "verts": 96,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_EntryRug",
+  "before": 44,
+  "boundsChange": 0.07169390812516219,
+  "group": "Rooms",
+  "box": [
+   [
+    -93.50001215934753,
+    -132.50000476837158,
+    0.0
+   ],
+   [
+    93.50001215934753,
+    132.50000476837158,
+    1.2516939081251621
+   ]
+  ],
+  "sha": "09de0e3b55ec2b301971fe503f6e145a573846dff0e39e90c356491d19102ed6",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_CoatTree": {
+  "tris": 9116,
+  "uv": 1,
+  "flat": 0,
+  "verts": 4602,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_CoatTree",
+  "before": 3768,
+  "boundsChange": 0.298362135887146,
+  "group": "Rooms",
+  "box": [
+   [
+    -41.79835915565491,
+    -28.14812660217285,
+    0.0
+   ],
+   [
+    41.798362135887146,
+    28.148123621940613,
+    188.99999856948853
+   ]
+  ],
+  "sha": "0994c8aa0e87cc8bbe41236c101b95a8f216e38a761f73a30c68dedf98303e73",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_EntryShelf": {
+  "tris": 14368,
+  "uv": 1,
+  "flat": 0,
+  "verts": 7398,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_EntryShelf",
+  "before": 4304,
+  "boundsChange": 5.694885260254523e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -90.99999666213989,
+    -27.900004386901855,
+    0.0
+   ],
+   [
+    90.99999666213989,
+    38.00000548362732,
+    202.49998569488525
+   ]
+  ],
+  "sha": "5f67996200ba6ca8bcc8cb16e00f80dd5128bb1ce90d419bc0ffdcbd18327edb",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Sofa": {
+  "tris": 5880,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3012,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Sofa",
+  "before": 1272,
+  "boundsChange": 1.2159347534179688e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -150.99999904632568,
+    -43.500012159347534,
+    0.0
+   ],
+   [
+    150.99999904632568,
+    43.816810846328735,
+    103.16717624664307
+   ]
+  ],
+  "sha": "dc071b457f292e81b7a924b174f240824834fb34583168881856752a74dcd88e",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 192
+ },
+ "SM_CH_PR02_H_Runner": {
+  "tris": 12220,
+  "uv": 1,
+  "flat": 0,
+  "verts": 6240,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Runner",
+  "before": 2860,
+  "boundsChange": 0.07663790076971044,
+  "group": "Rooms",
+  "box": [
+   [
+    -91.00001454353333,
+    -189.0429973602295,
+    0.0
+   ],
+   [
+    91.00001454353333,
+    189.0429973602295,
+    1.4366379007697105
+   ]
+  ],
+  "sha": "fe0467ac8e0f0aa84a4776b6ceb5eee131df7ee383e7de753b814a6493faa7b8",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_CoffeeTable": {
+  "tris": 6796,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3492,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_CoffeeTable",
+  "before": 2204,
+  "boundsChange": 0.0030568859100412737,
+  "group": "Rooms",
+  "box": [
+   [
+    -68.99999976158142,
+    -32.00000524520874,
+    0.0
+   ],
+   [
+    68.99999976158142,
+    32.00000524520874,
+    69.27210688591003
+   ]
+  ],
+  "sha": "7669bf8b04ad2b6ba610384c52978585441732955b2da9650d92b5369ac5e35b",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Sewing": {
+  "tris": 7312,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3722,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Sewing",
+  "before": 3068,
+  "boundsChange": 0.00403876754760546,
+  "group": "Rooms",
+  "box": [
+   [
+    -99.50000047683716,
+    -38.97668123245239,
+    0.0
+   ],
+   [
+    99.50000047683716,
+    34.000009298324585,
+    127.49999761581421
+   ]
+  ],
+  "sha": "a37a698a3e504aed76ecd45b6a5ee93c2573e26fb29cc48b36cba7265e86a08d",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_QuiltRack": {
+  "tris": 15068,
+  "uv": 1,
+  "flat": 0,
+  "verts": 7920,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_QuiltRack",
+  "before": 4988,
+  "boundsChange": 6.866455066756316e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -68.00000071525574,
+    -18.500006198883057,
+    0.0
+   ],
+   [
+    68.00000071525574,
+    18.500006198883057,
+    198.44999313354492
+   ]
+  ],
+  "sha": "3b4ee6141c31904618762eecf9c12c7bea8ffb2342f404a95bb694e44c2dcde2",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_FloorLamp": {
+  "tris": 3268,
+  "uv": 1,
+  "flat": 0,
+  "verts": 1640,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_FloorLamp",
+  "before": 1324,
+  "boundsChange": 0.20925004768371736,
+  "group": "Rooms",
+  "box": [
+   [
+    -28.700000047683716,
+    -28.700000047683716,
+    0.0
+   ],
+   [
+    28.700000047683716,
+    28.700000047683716,
+    167.68935918807983
+   ]
+  ],
+  "sha": "ae9e7a819fc5b168197e0878e9f26b9ff12ae7346ba9e3b813fb00c35b84c44e",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_FloorLight": {
+  "tris": 528,
+  "uv": 1,
+  "flat": 0,
+  "verts": 266,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_FloorLight",
+  "before": 120,
+  "boundsChange": 3.4868717193603516e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -5.99999874830246,
+    -5.9999980032444,
+    136.55999898910522
+   ],
+   [
+    5.999996513128281,
+    5.999999865889549,
+    151.44000053405762
+   ]
+  ],
+  "sha": "f7160cbe92c8e9e0974d1a3866171313107d88d8348ae893e9087367b2da1b3b",
+  "slots": [
+   "PR02_Luminous"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Sideboard": {
+  "tris": 15976,
+  "uv": 1,
+  "flat": 0,
+  "verts": 8354,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Sideboard",
+  "before": 4244,
+  "boundsChange": 1.4781951904296875e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -168.99999380111694,
+    -39.90001380443573,
+    0.0
+   ],
+   [
+    168.99999380111694,
+    34.500014781951904,
+    114.49999809265137
+   ]
+  ],
+  "sha": "e31aef47f8cd00e61cbaa5d5a81c2c40849652343b09b9f66295c156b67d5d61",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 1188
+ },
+ "SM_CH_PR02_H_FamilyWall": {
+  "tris": 7668,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3978,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_FamilyWall",
+  "before": 2684,
+  "boundsChange": 6.67572021484375e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -114.49999809265137,
+    -14.560002088546753,
+    123.00000190734863
+   ],
+   [
+    114.49999809265137,
+    2.500001899898052,
+    231.99999332427979
+   ]
+  ],
+  "sha": "ca9572bc24460fadd46c0c6e05d72bd47f7994e00dd7a6a762c562d1ac24fd2a",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_ChildCorner": {
+  "tris": 14284,
+  "uv": 1,
+  "flat": 0,
+  "verts": 7374,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_ChildCorner",
+  "before": 4316,
+  "boundsChange": 6.377696990966797e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -87.99999952316284,
+    -28.400003910064697,
+    0.0
+   ],
+   [
+    87.99999952316284,
+    23.00000637769699,
+    95.4262375831604
+   ]
+  ],
+  "sha": "75cbbed71cf4d842addfdc3d2682c3e268a7364bbc9bbad04bef0181fa115417",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Gallery": {
+  "tris": 9212,
+  "uv": 1,
+  "flat": 0,
+  "verts": 4680,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Gallery",
+  "before": 2388,
+  "boundsChange": 0.5545861563110357,
+  "group": "Rooms",
+  "box": [
+   [
+    -345.49999237060547,
+    -25.537896156311035,
+    0.009999990288633853
+   ],
+   [
+    370.99997997283936,
+    1.0000291280448437,
+    235.50000190734863
+   ]
+  ],
+  "sha": "c7b6fbf22a989853175ec3da1929bc0f587aea44ec0976f3138aea5fb7a7c99b",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_DiningLamp": {
+  "tris": 7144,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3682,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_DiningLamp",
+  "before": 1696,
+  "boundsChange": 16.95404095367431,
+  "group": "Rooms",
+  "box": [
+   [
+    -25.55999755859375,
+    -25.55999755859375,
+    200.99999904632568
+   ],
+   [
+    25.55999755859375,
+    25.55999755859375,
+    319.9999809265137
+   ]
+  ],
+  "sha": "e9dab2c30a91eef03438c180421e51aa9c792f1f5f819c52aae7f8d8641af390",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 1746
+ },
+ "SM_CH_PR02_H_DiningBulb": {
+  "tris": 528,
+  "uv": 1,
+  "flat": 0,
+  "verts": 266,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_DiningBulb",
+  "before": 120,
+  "boundsChange": 6.833801279526597e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -6.999998539686203,
+    -6.999997794628143,
+    209.31999683380127
+   ],
+   [
+    6.999996304512024,
+    7.000000029802322,
+    226.67999267578125
+   ]
+  ],
+  "sha": "1eed9e4c14eff372451e673a074d2de840f9ad71946868f0ed11cadda5b54645",
+  "slots": [
+   "PR02_Luminous"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Sink": {
+  "tris": 19780,
+  "uv": 1,
+  "flat": 0,
+  "verts": 10270,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Sink",
+  "before": 5208,
+  "boundsChange": 0.011573076171870866,
+  "group": "Rooms",
+  "box": [
+   [
+    -168.99999380111694,
+    -40.900012850761414,
+    0.0
+   ],
+   [
+    168.99999380111694,
+    35.50001382827759,
+    114.64309692382812
+   ]
+  ],
+  "sha": "35d5558da9ca95918169540bd82bd26e47dbac428860dd8627d34ba262f0c882",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 1188
+ },
+ "SM_CH_PR02_H_Range": {
+  "tris": 26656,
+  "uv": 1,
+  "flat": 0,
+  "verts": 13548,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Range",
+  "before": 8600,
+  "boundsChange": 1.1444091796875e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -119.99999284744263,
+    -45.00000178813934,
+    0.0
+   ],
+   [
+    119.99999284744263,
+    38.0000114440918,
+    247.49999046325684
+   ]
+  ],
+  "sha": "660136638e3f96950c9f395a00b43d00c69d5365040238da404753ea06cb701e",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Fridge": {
+  "tris": 912,
+  "uv": 1,
+  "flat": 0,
+  "verts": 472,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Fridge",
+  "before": 304,
+  "boundsChange": 0.11696629020691063,
+  "group": "Rooms",
+  "box": [
+   [
+    -48.00000190734863,
+    -53.38999629020691,
+    0.0
+   ],
+   [
+    48.00000190734863,
+    43.00000071525574,
+    183.99999141693115
+   ]
+  ],
+  "sha": "c4e4d25e3c45af0bdb08aa4b6a95ff3c8c328dc3adc009535fac053f1cef6201",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Hutch": {
+  "tris": 23548,
+  "uv": 1,
+  "flat": 0,
+  "verts": 11960,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Hutch",
+  "before": 9132,
+  "boundsChange": 1.058578491353046e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -109.00000333786011,
+    -33.90001058578491,
+    0.0
+   ],
+   [
+    109.00000333786011,
+    28.500008583068848,
+    208.50000381469727
+   ]
+  ],
+  "sha": "f7a225eaa0f58290b01877b8a6acc226377cbcfd1949bcbd57d0c3248da023a1",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_KitchenMat": {
+  "tris": 188,
+  "uv": 1,
+  "flat": 0,
+  "verts": 96,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_KitchenMat",
+  "before": 44,
+  "boundsChange": 0.009200469404458955,
+  "group": "Rooms",
+  "box": [
+   [
+    -81.00000023841858,
+    -33.000004291534424,
+    0.0
+   ],
+   [
+    81.00000023841858,
+    33.000004291534424,
+    1.309200469404459
+   ]
+  ],
+  "sha": "fee1cda33e3bbd1cc9f2bf8568dc5f9589ab8c2337c30d59a33c363a8a963678",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_KitchenLamp": {
+  "tris": 444,
+  "uv": 1,
+  "flat": 0,
+  "verts": 224,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_KitchenLamp",
+  "before": 220,
+  "boundsChange": 1.09265136529757e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -25.0,
+    -25.0,
+    309.99999046325684
+   ],
+   [
+    25.0,
+    25.0,
+    319.9999809265137
+   ]
+  ],
+  "sha": "008f8984a52c36e2daadf787b6840e55d09b624c7976179beb531ccdd2fd414a",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_KitchenGlobe": {
+  "tris": 2208,
+  "uv": 1,
+  "flat": 0,
+  "verts": 1106,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_KitchenGlobe",
+  "before": 528,
+  "boundsChange": 3.425909042320541e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -23.00000637769699,
+    -23.000018298625946,
+    295.0000047683716
+   ],
+   [
+    23.000024259090424,
+    23.0000302195549,
+    318.999981880188
+   ]
+  ],
+  "sha": "bbe4aaad160d6d6b8e74df22dac4f284b508aa5fcc44ad97a1eaef37103873fe",
+  "slots": [
+   "PR02_Luminous"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_IronRadiator": {
+  "tris": 8644,
+  "uv": 1,
+  "flat": 0,
+  "verts": 4416,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_IronRadiator",
+  "before": 2180,
+  "boundsChange": 0.008409776992792217,
+  "group": "Rooms",
+  "box": [
+   [
+    -72.9999840259552,
+    -11.22000515460968,
+    0.0
+   ],
+   [
+    77.8499960899353,
+    18.000005185604095,
+    79.8370897769928
+   ]
+  ],
+  "sha": "b5093fd406f244272b2e4d1e56ef4721fe5f48583e5d88938bbead357d71670c",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Radio": {
+  "tris": 1468,
+  "uv": 1,
+  "flat": 0,
+  "verts": 784,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Radio",
+  "before": 644,
+  "boundsChange": 0.017067600479123257,
+  "group": "Rooms",
+  "box": [
+   [
+    -34.348827600479126,
+    -16.00000113248825,
+    0.0
+   ],
+   [
+    29.999998211860657,
+    10.500001907348633,
+    66.17440581321716
+   ]
+  ],
+  "sha": "16258675f8e935bc5e3f7222f6d6dc93375bb6632b465a9e7ddab64d2b8512e8",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Hamper": {
+  "tris": 15574,
+  "uv": 1,
+  "flat": 0,
+  "verts": 7837,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Hamper",
+  "before": 6412,
+  "boundsChange": 0.03570283485412773,
+  "group": "Rooms",
+  "box": [
+   [
+    -30.62448501586914,
+    -30.312758684158325,
+    0.0
+   ],
+   [
+    30.62448501586914,
+    30.729442834854126,
+    57.499998807907104
+   ]
+  ],
+  "sha": "73ccf2556d7e64c805e268daa70692c65e28b41fa9c7db05fc354812668307a6",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Stool": {
+  "tris": 912,
+  "uv": 1,
+  "flat": 0,
+  "verts": 472,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Stool",
+  "before": 440,
+  "boundsChange": 0.013037685578465463,
+  "group": "Rooms",
+  "box": [
+   [
+    -21.99999988079071,
+    -21.99999988079071,
+    0.34370231442153454
+   ],
+   [
+    21.99999988079071,
+    21.99999988079071,
+    50.49999952316284
+   ]
+  ],
+  "sha": "98184ee98dac13c42179dd8f936332acb7fcb9605fe32fde3204c57c6fe94cfa",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Cookware": {
+  "tris": 8864,
+  "uv": 1,
+  "flat": 0,
+  "verts": 4496,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Cookware",
+  "before": 3440,
+  "boundsChange": 7.510185241699219e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -77.99999713897705,
+    -14.000007510185242,
+    118.99999380111694
+   ],
+   [
+    77.99999713897705,
+    8.000006526708603,
+    204.99999523162842
+   ]
+  ],
+  "sha": "38150eca1deb49e76d8718db6bf75e5c133b86790f50da0bc68c571f4a1b9228",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Towel": {
+  "tris": 1568,
+  "uv": 1,
+  "flat": 0,
+  "verts": 792,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Towel",
+  "before": 1280,
+  "boundsChange": 0.0030408470153808764,
+  "group": "Rooms",
+  "box": [
+   [
+    -29.399999976158142,
+    -5.099693313241005,
+    25.64634084701538
+   ],
+   [
+    29.399999976158142,
+    4.000002518296242,
+    78.35859060287476
+   ]
+  ],
+  "sha": "5e627c1baedcb81d71cac8d4dc623543c3bc6267bd52bdb13ef3081d3cfd8ee9",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_H_Landscape": {
+  "tris": 964,
+  "uv": 1,
+  "flat": 0,
+  "verts": 496,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_H_Landscape",
+  "before": 244,
+  "boundsChange": 8.359551429748535e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -74.50000047683716,
+    -2.100006304681301,
+    139.9999976158142
+   ],
+   [
+    74.50000047683716,
+    1.0000083595514297,
+    229.99999523162842
+   ]
+  ],
+  "sha": "bed2da7440caf7ff2d72a64fc92f1cb120170a42d384b5b5b585920b16564890",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Floor": {
+  "tris": 16536,
+  "uv": 1,
+  "flat": 0,
+  "verts": 9448,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Floor",
+  "before": 7080,
+  "boundsChange": 7.29968261907743e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -442.00005531311035,
+    -830.0000190734863,
+    -11.249999701976776
+   ],
+   [
+    442.0001029968262,
+    640.0000095367432,
+    0.0
+   ]
+  ],
+  "sha": "a9b9c7cc3105d2590f61949fe53300cbca730b26551ac4f65e66c8bfaf748d76",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Ceiling": {
+  "tris": 1804,
+  "uv": 1,
+  "flat": 0,
+  "verts": 984,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Ceiling",
+  "before": 492,
+  "boundsChange": 7.05718994140625e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -451.0000228881836,
+    -842.0000076293945,
+    317.9999828338623
+   ],
+   [
+    451.0000705718994,
+    652.0000457763672,
+    333.99999141693115
+   ]
+  ],
+  "sha": "a12509d529e824e2c9a1d510b1e31f0eaf2b3c3cc321c2c9c6b53dc2afd04e53",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Left": {
+  "tris": 5736,
+  "uv": 1,
+  "flat": 0,
+  "verts": 2944,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Left",
+  "before": 1384,
+  "boundsChange": 6.380677223205566e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -734.9999904632568,
+    -5.00006377696991,
+    0.0
+   ],
+   [
+    734.9999904632568,
+    12.000063806772232,
+    319.9999809265137
+   ]
+  ],
+  "sha": "f7552107407709c784c55198e036ce09e5095e23bb34eeaf6c3495efc9582f1c",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Right": {
+  "tris": 8996,
+  "uv": 1,
+  "flat": 0,
+  "verts": 4624,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Right",
+  "before": 2164,
+  "boundsChange": 6.380677223205566e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -734.9999904632568,
+    -5.00006377696991,
+    0.0
+   ],
+   [
+    734.9999904632568,
+    12.000063806772232,
+    319.9999809265137
+   ]
+  ],
+  "sha": "088fadc1af8e76550f242778938c43ef654b032a145b73674d865dd798c94c44",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Entry": {
+  "tris": 4496,
+  "uv": 1,
+  "flat": 0,
+  "verts": 2312,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Entry",
+  "before": 1088,
+  "boundsChange": 3.847479820251465e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -442.00000762939453,
+    -5.00003844499588,
+    0.0
+   ],
+   [
+    442.00000762939453,
+    12.000038474798203,
+    319.9999809265137
+   ]
+  ],
+  "sha": "4e792a7a239ab737feadb993322ed9397c09ab9168068e77709fa46ae9a9ccfa",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_East": {
+  "tris": 5280,
+  "uv": 1,
+  "flat": 0,
+  "verts": 2712,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_East",
+  "before": 1264,
+  "boundsChange": 3.847479820251465e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -442.00000762939453,
+    -5.00003844499588,
+    0.0
+   ],
+   [
+    442.00000762939453,
+    12.000038474798203,
+    319.9999809265137
+   ]
+  ],
+  "sha": "01a9a8fbe93eb29ac205f336f867c9efb5095be9aa6883576dc7694c3c0b5ba5",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_SquadWindow": {
+  "tris": 6048,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3096,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_SquadWindow",
+  "before": 1464,
+  "boundsChange": 1.52587890625e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -113.99999856948853,
+    -23.00000935792923,
+    89.99999761581421
+   ],
+   [
+    113.99999856948853,
+    8.500009030103683,
+    265.99998474121094
+   ]
+  ],
+  "sha": "8c9d76b7e00c98090311763b7ead249b6a1adfa9f266905ae7ba797b7aadacdb",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_SquadWindowView": {
+  "tris": 5092,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3160,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_SquadWindowView",
+  "before": 12,
+  "boundsChange": 5.800007373094559,
+  "group": "Rooms",
+  "box": [
+   [
+    -106.99999332427979,
+    10.699992626905441,
+    88.49999904632568
+   ],
+   [
+    106.99999332427979,
+    17.50001162290573,
+    261.5000009536743
+   ]
+  ],
+  "sha": "e4ff4429cade7fc214d9060620d8e199e8a8500c1c27b2a9d09bba877b8154d4",
+  "slots": [
+   "PR02_Luminous"
+  ],
+  "detail": 3152
+ },
+ "SM_CH_PR02_P_BenchWindow": {
+  "tris": 6048,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3096,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_BenchWindow",
+  "before": 1464,
+  "boundsChange": 1.52587890625e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -145.9999918937683,
+    -23.00001233816147,
+    89.99999761581421
+   ],
+   [
+    145.9999918937683,
+    8.500012010335922,
+    265.99998474121094
+   ]
+  ],
+  "sha": "047086b96e01dd5cc7e5c282728796c7344258b83c243e3504f192f6378fa9e0",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_BenchWindowView": {
+  "tris": 5092,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3160,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_BenchWindowView",
+  "before": 12,
+  "boundsChange": 5.8000103533267975,
+  "group": "Rooms",
+  "box": [
+   [
+    -138.99999856948853,
+    10.699989646673203,
+    88.49999904632568
+   ],
+   [
+    138.99999856948853,
+    17.50001460313797,
+    261.5000009536743
+   ]
+  ],
+  "sha": "d5d49a7ad8e4e5fb69f773871c64125a923570d8d22f6f4485cdb8309ce1cff7",
+  "slots": [
+   "PR02_Luminous"
+  ],
+  "detail": 3152
+ },
+ "SM_CH_PR02_P_RecordsWindow": {
+  "tris": 6048,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3096,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_RecordsWindow",
+  "before": 1464,
+  "boundsChange": 1.424551010131836e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -169.49999332427979,
+    -23.000013828277588,
+    82.99999833106995
+   ],
+   [
+    169.49999332427979,
+    8.500014245510101,
+    258.99999141693115
+   ]
+  ],
+  "sha": "b5e76bfd7c4e2b35c906ff202ce31c307ada793264d83792627e20b192c5e22b",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_RecordsWindowView": {
+  "tris": 5092,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3160,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_RecordsWindowView",
+  "before": 12,
+  "boundsChange": 5.800012588500977,
+  "group": "Rooms",
+  "box": [
+   [
+    -162.5,
+    10.699987411499023,
+    81.49999976158142
+   ],
+   [
+    162.5,
+    17.50001758337021,
+    254.49998378753662
+   ]
+  ],
+  "sha": "8ad6399776fef344c87de7c07aee2429284d9ae5993ace9f2d7355618e371e3a",
+  "slots": [
+   "PR02_Luminous"
+  ],
+  "detail": 3152
+ },
+ "SM_CH_PR02_P_FrontDoor": {
+  "tris": 7096,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3620,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_FrontDoor",
+  "before": 1672,
+  "boundsChange": 8.553266525268555e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -101.99999809265137,
+    -11.699999123811722,
+    -0.9999999776482582
+   ],
+   [
+    101.99999809265137,
+    9.000008553266525,
+    244.49999332427979
+   ]
+  ],
+  "sha": "540b48911f84edd243db862ebdd6f23158782534dcbab799fe6849f731a3543a",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Transom": {
+  "tris": 10044,
+  "uv": 1,
+  "flat": 0,
+  "verts": 5296,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Transom",
+  "before": 1556,
+  "boundsChange": 2.0682811737060547e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -239.99998569488525,
+    -8.000020682811737,
+    83.49999785423279
+   ],
+   [
+    239.99998569488525,
+    8.000020682811737,
+    333.99999141693115
+   ]
+  ],
+  "sha": "077c26952e5d06f20c768be06bd4db951e16a3b782f6394dac0f62ad7d135024",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 2192
+ },
+ "SM_CH_PR02_P_CounterFiles": {
+  "tris": 3064,
+  "uv": 1,
+  "flat": 0,
+  "verts": 1652,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_CounterFiles",
+  "before": 748,
+  "boundsChange": 0.29868799448013306,
+  "group": "Rooms",
+  "box": [
+   [
+    -72.22108244895935,
+    -17.298687994480133,
+    0.0
+   ],
+   [
+    31.00000023841858,
+    17.000003159046173,
+    27.363380789756775
+   ]
+  ],
+  "sha": "aafdaf52a9ce3746cabf6a7fb428b1845affd65e779d6b1d6beae039304790d8",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 324
+ },
+ "SM_CH_PR02_P_Bell": {
+  "tris": 3976,
+  "uv": 1,
+  "flat": 0,
+  "verts": 2012,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Bell",
+  "before": 836,
+  "boundsChange": 0.17000025510787964,
+  "group": "Rooms",
+  "box": [
+   [
+    -62.99999952316284,
+    -10.500004887580872,
+    0.0
+   ],
+   [
+    9.17000025510788,
+    10.499997437000275,
+    21.985498070716858
+   ]
+  ],
+  "sha": "3a89b34639bfb0f003f45bce693273e73ef7e5e8af04874828a0516f032e3039",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 660
+ },
+ "SM_CH_PR02_P_Filing": {
+  "tris": 4420,
+  "uv": 1,
+  "flat": 0,
+  "verts": 2424,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Filing",
+  "before": 1028,
+  "boundsChange": 2.384185791015625e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -36.30000054836273,
+    -27.399998903274536,
+    0.0
+   ],
+   [
+    36.30000054836273,
+    22.50000238418579,
+    187.00000047683716
+   ]
+  ],
+  "sha": "eccda21bb6b8189daa4b067692bd3d94b73ace53384fc85e0c843f9e69b45e8b",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 864
+ },
+ "SM_CH_PR02_P_ArchiveBox": {
+  "tris": 872,
+  "uv": 1,
+  "flat": 0,
+  "verts": 464,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_ArchiveBox",
+  "before": 144,
+  "boundsChange": 2.8014183044433594e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -29.500001668930054,
+    -21.49999886751175,
+    0.0
+   ],
+   [
+    29.500001668930054,
+    20.500002801418304,
+    34.00000035762787
+   ]
+  ],
+  "sha": "0ca9e5da2b9500b3c9eac80dffd19762e96637f5266fd2dc06326f0f1def1701",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 152
+ },
+ "SM_CH_PR02_P_Locker": {
+  "tris": 1652,
+  "uv": 1,
+  "flat": 0,
+  "verts": 864,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Locker",
+  "before": 452,
+  "boundsChange": 3.5762786865234375e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -36.000001430511475,
+    -33.000001311302185,
+    0.0
+   ],
+   [
+    36.000001430511475,
+    27.500003576278687,
+    187.99999952316284
+   ]
+  ],
+  "sha": "3584f24c0b219c03c93a3a6103aa11b73facf6046e1b3189ab481fc3c3bca5fd",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Bench": {
+  "tris": 4860,
+  "uv": 1,
+  "flat": 0,
+  "verts": 2496,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Bench",
+  "before": 1356,
+  "boundsChange": 0.1152864110946652,
+  "group": "Rooms",
+  "box": [
+   [
+    -158.4999918937683,
+    -28.500011563301086,
+    0.0
+   ],
+   [
+    158.4999918937683,
+    42.355236411094666,
+    94.71030235290527
+   ]
+  ],
+  "sha": "4ca0af6e8d4a8cb83e6a3247fd0be932cf8e9ee7d095138c9b540bd94c6c5120",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Notice": {
+  "tris": 2932,
+  "uv": 1,
+  "flat": 0,
+  "verts": 1490,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Notice",
+  "before": 716,
+  "boundsChange": 1.3053417205810547e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -150.99999904632568,
+    -9.440001100301743,
+    95.49999833106995
+   ],
+   [
+    150.99999904632568,
+    3.500013053417206,
+    242.49999523162842
+   ]
+  ],
+  "sha": "26b6ea6ce377d4d30146272094145a6f4f61827f33510edadcf9575b82cefd8b",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Maps": {
+  "tris": 964,
+  "uv": 1,
+  "flat": 0,
+  "verts": 496,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Maps",
+  "before": 244,
+  "boundsChange": 9.104609489440918e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -66.99999570846558,
+    -2.1000055596232414,
+    98.99999499320984
+   ],
+   [
+    66.99999570846558,
+    1.0000091046094894,
+    247.00000286102295
+   ]
+  ],
+  "sha": "45ed604eef0ba898b1d6a8c0419192afb12e0e80b0ff226cd23417d1eb3d1216",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_ReceptionMat": {
+  "tris": 500,
+  "uv": 1,
+  "flat": 0,
+  "verts": 304,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_ReceptionMat",
+  "before": 356,
+  "boundsChange": 0.08691663444042197,
+  "group": "Rooms",
+  "box": [
+   [
+    -123.00001382827759,
+    -69.50001120567322,
+    0.0
+   ],
+   [
+    123.00001382827759,
+    69.50001120567322,
+    1.936916634440422
+   ]
+  ],
+  "sha": "a05bc12dc9a60015ad21db97aa8e24251e636453d81e0601d51175d8b20a7ad7",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_PublicDesk": {
+  "tris": 8272,
+  "uv": 1,
+  "flat": 0,
+  "verts": 4290,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_PublicDesk",
+  "before": 2400,
+  "boundsChange": 9.5367431640625e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -117.99999475479126,
+    -32.90000557899475,
+    0.0
+   ],
+   [
+    117.99999475479126,
+    27.500009536743164,
+    132.12722539901733
+   ]
+  ],
+  "sha": "61b0dd5e730e470bafecd6d62e559496c46e8fc394fd32c9e145e6fde59381db",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Cooler": {
+  "tris": 4456,
+  "uv": 1,
+  "flat": 0,
+  "verts": 2240,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Cooler",
+  "before": 1616,
+  "boundsChange": 2.86102294921875e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -26.000002026557922,
+    -34.50000286102295,
+    0.0
+   ],
+   [
+    26.000002026557922,
+    24.500000476837158,
+    150.0
+   ]
+  ],
+  "sha": "5838ce6afd8ec4010a96715a44b18da89df60be1f63d0bd021d6ce5d3ca845e0",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Roster": {
+  "tris": 1928,
+  "uv": 1,
+  "flat": 0,
+  "verts": 992,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Roster",
+  "before": 488,
+  "boundsChange": 1.0967254638671875e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -97.49999642372131,
+    -2.1000083535909653,
+    122.50000238418579
+   ],
+   [
+    97.49999642372131,
+    1.0000109672546387,
+    235.50000190734863
+   ]
+  ],
+  "sha": "03cda8e012dfc42b5faccef8d682ee14531422915d3ceb23b79914c8f919eab1",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Clock": {
+  "tris": 4992,
+  "uv": 1,
+  "flat": 0,
+  "verts": 2650,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Clock",
+  "before": 1352,
+  "boundsChange": 0.060001534223556696,
+  "group": "Rooms",
+  "box": [
+   [
+    -19.999998807907104,
+    -4.3600015342235565,
+    210.99998950958252
+   ],
+   [
+    19.999998807907104,
+    2.500001899898052,
+    250.99999904632568
+   ]
+  ],
+  "sha": "d636b35330929e13164a44e65ba8215f23f505e123f9b852d0e9305d1f65b861",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 960
+ },
+ "SM_CH_PR02_P_WorkDesk": {
+  "tris": 13516,
+  "uv": 1,
+  "flat": 0,
+  "verts": 6958,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_WorkDesk",
+  "before": 3964,
+  "boundsChange": 0.015717450714106462,
+  "group": "Rooms",
+  "box": [
+   [
+    -105.49999475479126,
+    -43.400007486343384,
+    0.0
+   ],
+   [
+    105.49999475479126,
+    38.00000846385956,
+    125.29963254928589
+   ]
+  ],
+  "sha": "6948f466e986e6e81c032d9d7179f388aceeb19bbe3e81d0e2c463e644644764",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Typewriter": {
+  "tris": 7236,
+  "uv": 1,
+  "flat": 0,
+  "verts": 3824,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Typewriter",
+  "before": 3276,
+  "boundsChange": 3.73039245715745e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -31.50000274181366,
+    -22.25000113248825,
+    0.0
+   ],
+   [
+    31.49999976158142,
+    22.00000137090683,
+    39.910346269607544
+   ]
+  ],
+  "sha": "5c2cb743ea8de90f91f256f315a2ab0a739d0952e91c495d2778c321fb9c0579",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Dispatch": {
+  "tris": 14644,
+  "uv": 1,
+  "flat": 0,
+  "verts": 7656,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Dispatch",
+  "before": 3476,
+  "boundsChange": 1.046657562397968e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -167.75000095367432,
+    -43.40001046657562,
+    0.0
+   ],
+   [
+    112.5,
+    38.00000846385956,
+    180.9999942779541
+   ]
+  ],
+  "sha": "8c78a3df07302189fba344b6fa6712a95177ffaeb8bb1237b2924a21b8d6044d",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 1032
+ },
+ "SM_CH_PR02_P_Swivel": {
+  "tris": 2076,
+  "uv": 1,
+  "flat": 0,
+  "verts": 1066,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Swivel",
+  "before": 684,
+  "boundsChange": 0.1957796430587777,
+  "group": "Rooms",
+  "box": [
+   [
+    -34.99999940395355,
+    -33.48274827003479,
+    0.0
+   ],
+   [
+    29.079529643058777,
+    33.48274827003479,
+    98.07894825935364
+   ]
+  ],
+  "sha": "867f344721290922dc46b0a9389730f2da796e2dce28d4f11b8be7bca7127804",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Keycase": {
+  "tris": 8708,
+  "uv": 1,
+  "flat": 0,
+  "verts": 4468,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Keycase",
+  "before": 3504,
+  "boundsChange": 0.03132490307807956,
+  "group": "Rooms",
+  "box": [
+   [
+    -65.99999666213989,
+    -7.640004903078079,
+    103.49999666213989
+   ],
+   [
+    65.99999666213989,
+    4.0000054985284805,
+    208.50000381469727
+   ]
+  ],
+  "sha": "de884a61ade85c7a23ba8065fc6b3c39be2b3400511091a734cdc26b1da6b559",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_NoticeEast": {
+  "tris": 964,
+  "uv": 1,
+  "flat": 0,
+  "verts": 496,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_NoticeEast",
+  "before": 244,
+  "boundsChange": 9.104609489440918e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -71.49999737739563,
+    -2.1000059321522713,
+    106.49999380111694
+   ],
+   [
+    71.49999737739563,
+    1.0000091046094894,
+    235.50000190734863
+   ]
+  ],
+  "sha": "210e5be1cb23b36b4f3ab52074f81264e3f412b414d3f298da24931d55e5ed2b",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Palm": {
+  "tris": 9084,
+  "uv": 1,
+  "flat": 0,
+  "verts": 4672,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Palm",
+  "before": 2908,
+  "boundsChange": 0.640555609664915,
+  "group": "Rooms",
+  "box": [
+   [
+    -52.01484560966492,
+    -56.45751953125,
+    0.0
+   ],
+   [
+    63.2326602935791,
+    57.09565877914429,
+    102.63499021530151
+   ]
+  ],
+  "sha": "b447783b7ffb4412cb54d96f178ca13c345a0225babfc7df9c539245707548aa",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Fluorescent": {
+  "tris": 1296,
+  "uv": 1,
+  "flat": 0,
+  "verts": 680,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Fluorescent",
+  "before": 384,
+  "boundsChange": 8.940696716308594e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -100.99999904632568,
+    -25.000008940696716,
+    270.49999237060547
+   ],
+   [
+    100.99999904632568,
+    25.000008940696716,
+    319.4999933242798
+   ]
+  ],
+  "sha": "defd8085a5a620f1aa700bcab44e0f1911bc6ce7ac61576552e5a1fa6ef27bbf",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Tubes": {
+  "tris": 276,
+  "uv": 1,
+  "flat": 0,
+  "verts": 144,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Tubes",
+  "before": 132,
+  "boundsChange": 1.4087219255998207e-05,
+  "group": "Rooms",
+  "box": [
+   [
+    -97.9999840259552,
+    -16.700010001659393,
+    273.2999801635742
+   ],
+   [
+    97.9999840259552,
+    16.700010001659393,
+    278.69999408721924
+   ]
+  ],
+  "sha": "270c4c9af69ea7d99dfb2852ce888a17546c1d8c3d6bbbcca1979218e465825e",
+  "slots": [
+   "PR02_Luminous"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_StationSupplies": {
+  "tris": 2696,
+  "uv": 1,
+  "flat": 0,
+  "verts": 1364,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_StationSupplies",
+  "before": 896,
+  "boundsChange": 0.017218545532223573,
+  "group": "Rooms",
+  "box": [
+   [
+    -25.349998474121094,
+    -25.349998474121094,
+    0.0
+   ],
+   [
+    25.349998474121094,
+    25.349998474121094,
+    62.03513145446777
+   ]
+  ],
+  "sha": "d0a1c0a8c8da8d6a2b53f53e7a987b80cd0a342122136e44173c03395633b3ee",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Extinguisher": {
+  "tris": 1224,
+  "uv": 1,
+  "flat": 0,
+  "verts": 624,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Extinguisher",
+  "before": 440,
+  "boundsChange": 4.291534423828125e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -21.49999886751175,
+    -26.13999843597412,
+    78.99999618530273
+   ],
+   [
+    21.49999886751175,
+    3.5000018775463104,
+    166.99999570846558
+   ]
+  ],
+  "sha": "b4d90b40322e22f98fce265e9f1e16e787d8dab5e710b4481721df4e15966105",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Queue": {
+  "tris": 5016,
+  "uv": 1,
+  "flat": 0,
+  "verts": 2536,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Queue",
+  "before": 2120,
+  "boundsChange": 0.25829002716064053,
+  "group": "Rooms",
+  "box": [
+   [
+    -174.99998807907104,
+    -340.00000953674316,
+    0.0
+   ],
+   [
+    175.0000238418579,
+    -120.99997997283936,
+    101.89999341964722
+   ]
+  ],
+  "sha": "5946f015001afe94de2d8d69c4cbf67285c07e49a6719a3d00a7fee51561e152",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ },
+ "SM_CH_PR02_P_Equipment": {
+  "tris": 15316,
+  "uv": 1,
+  "flat": 0,
+  "verts": 7738,
+  "original": "/Game/BenRenZaiChang/CedarHollow/Prologue/Rooms02/SM_CH_PR02_P_Equipment",
+  "before": 5172,
+  "boundsChange": 6.198883056640625e-06,
+  "group": "Rooms",
+  "box": [
+   [
+    -75.99999904632568,
+    -36.40000522136688,
+    0.0
+   ],
+   [
+    75.99999904632568,
+    31.000006198883057,
+    142.99999475479126
+   ]
+  ],
+  "sha": "2d23b4bf69fa8c81ed9266d754f0b21834f9858e63d4cf6632a8cfe32b4a6599",
+  "slots": [
+   "PR02_TownInteriors"
+  ],
+  "detail": 0
+ }
+}

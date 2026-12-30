@@ -11,6 +11,11 @@ proof=root/'Saved/Verification'/('Hands09' if grips else 'Hands08' if hands else
 out=proof/('Play_'+time.strftime('%Y%m%d_%H%M%S'))
 out.mkdir(parents=True)
 reference=json.loads((Path(__file__).with_name('Reference.json')).read_text(encoding='utf-8'))
+art_maps=json.loads(Path(__file__).with_name('Art14Maps.json').read_bytes())
+finish_maps=json.loads(Path(__file__).with_name('Art15Maps.json').read_bytes())
+for key,release in finish_maps.items():
+    assert release['verified'] and release['before']==art_maps[key]['after']
+    art_maps[key]['after']=release['after']
 ed=u.get_editor_subsystem(u.UnrealEditorSubsystem)
 levels=u.get_editor_subsystem(u.LevelEditorSubsystem)
 G=u.GameplayStatics
@@ -121,10 +126,15 @@ def connect(room):
             assert a.static_mesh_component.static_mesh.get_name()=='SM_I03_Receipt'
             assert a.static_mesh_component.get_material(0).get_name()=='MI_I03_Receipt'
             continue
-        assert '/Finish03/M_PR03_' in a.static_mesh_component.get_material(0).get_path_name(),a
+        finish=next((d for d in finish_maps[room]['changes'].values() if d['label']==a.get_actor_label()),None)
+        if finish:
+            assert [m.get_path_name().split('.')[0] for m in a.static_mesh_component.get_materials()]==finish['mats'],a
+        else:
+            assert '/Finish03/M_PR03_' in a.static_mesh_component.get_material(0).get_path_name(),a
     disk=root/'Content/Maps/Prologue/Rooms02'/(wanted+'.umap')
     row.update(meshes=len(cmds),sha256=digest(disk))
-    assert row['sha256']==reference[room]['hash']
+    assert reference[room]['hash']==art_maps[room]['before'].upper()
+    assert row['sha256']==art_maps[room]['after'].upper()
     cmd('t.MaxFPS 45')
     for k in ['r.ShadowQuality','r.ExposureOffset','r.ContactShadows','r.AmbientOcclusionLevels','r.ScreenPercentage']:cmd(k)
     yield from settle(.5)
@@ -160,6 +170,7 @@ def cross_gate():
     assert game.get_name()==actual
     row=data['levels']['Arrival']
     row['sha256']=digest(root/'Content/Maps/Asylum'/(actual+'.umap'))
+    assert row['sha256']==art_maps['Campus']['after'].upper()
     objs={a.get_actor_label():a for a in G.get_all_actors_of_class(game,u.StaticMeshActor)}
     def mesh(k):
         return objs[k].static_mesh_component.static_mesh.get_path_name().split('.')[0]
@@ -170,7 +181,8 @@ def cross_gate():
     kit.update({'CH_Entry_'+k:k for k in ['Beam','Type','Mounts','Evidence','Chain','Padlock']})
     row['entrance']={}
     for k,n in kit.items():
-        assert mesh(k).endswith('/Gate/Meshes/SM_CH_'+n)
+        prefix='/Art14/' if n=='Type' else '/Gate/Meshes/'
+        assert mesh(k).endswith(prefix+'SM_CH_'+n)
         sm=objs[k].static_mesh_component
         assert sm.is_visible() and sm.get_collision_enabled()==u.CollisionEnabled.NO_COLLISION
         assert all(m and m.get_name().startswith('MI_CH_') for m in sm.get_materials())

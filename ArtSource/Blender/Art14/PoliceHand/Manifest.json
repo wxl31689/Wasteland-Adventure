@@ -1,0 +1,24 @@
+{
+ "SK_FP09_Mercer": {
+  "tris": 53574,
+  "uv": 1,
+  "flat": 0,
+  "verts": 26819,
+  "poses": [
+   "Relax",
+   "Cup",
+   "Paper",
+   "Phone",
+   "Write",
+   "Fan",
+   "Cage",
+   "Slide",
+   "Hook",
+   "Tuck"
+  ],
+  "sha": "8a2fa28c4a4b740cb41ec8a12055e3023c917c21de8775febcf4bc685d47dd90",
+  "altered": 3468,
+  "maxMM": 3.9782967567443848,
+  "group": "PoliceHand"
+ }
+}

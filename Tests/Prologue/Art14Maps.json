@@ -1,0 +1,36 @@
+{
+ "Home": {
+  "before": "88a41c9c2d5be75b460514305dfb312d9f535c0b8ca2ab620afb5bcbdbf57367",
+  "after": "b5282bd2ae5caa17a26281d6e74466c45b6b6effc9561477be7933e2f76ac1c0",
+  "additions": {
+   "CH14_Breakfast": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Breakfast",
+   "CH14_House": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_House"
+  },
+  "replaced": 60,
+  "verified": true
+ },
+ "Station": {
+  "before": "a55ce8942d289119c4e39cf57e94c7320d3e0dc86a7e87a62abb7b84b64a82bb",
+  "after": "b16805217bd66fbf4b24e0e9b8c5b980fa9b042450bdec29e6db95660d6f3ad8",
+  "additions": {
+   "CH14_Desk": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Desk",
+   "CH14_Records": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Records"
+  },
+  "replaced": 77,
+  "verified": true
+ },
+ "Campus": {
+  "before": "1c15d3d9c8647776726d01d07815927220f69fcc99f00c8cb563f9c8625e6e33",
+  "after": "4454ef1ffb96827b0e991b692d2dab46f4ca654458982bc98b1dd3106b79ca85",
+  "additions": {
+   "CH14_South": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_South",
+   "CH14_Grounds": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Grounds",
+   "CH14_Ward": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Ward",
+   "CH14_Clinic": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Clinic",
+   "CH14_Infirmary": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Infirmary",
+   "CH14_Lobby": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Lobby"
+  },
+  "replaced": 20,
+  "verified": true
+ }
+}

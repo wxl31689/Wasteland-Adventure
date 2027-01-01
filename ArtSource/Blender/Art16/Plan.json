@@ -1,0 +1,9347 @@
+{
+ "SM_GateArt_Erosion_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Gate/Meshes/SM_GateArt_Erosion_Ink_Detail",
+  "box": [
+   [
+    -2250.01367,
+    -3625.01245,
+    -193.26585
+   ],
+   [
+    2250.01367,
+    3625.01245,
+    193.26585
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 8715,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "831f36a043a3fb4cf23bb6f9d4754b4565c07edeea28396f808ef2b2547d42f8"
+ },
+ "SM_GateArt_Garden_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Gate/Meshes/SM_GateArt_Garden_Ink_Detail",
+  "box": [
+   [
+    -311.8432,
+    -314.14908,
+    -0.3
+   ],
+   [
+    311.8432,
+    314.14908,
+    0.3
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 3456,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "9dd3098f93c15314b81ef94a245924d8aa5e0042d7c81c88147a5615d3741a9b"
+ },
+ "SM_GateArt_Soles_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Gate/Meshes/SM_GateArt_Soles_Ink_Detail",
+  "box": [
+   [
+    -1204.62903,
+    -3262.02222,
+    -0.3375
+   ],
+   [
+    1204.62903,
+    3262.02222,
+    0.3375
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 31500,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "c0ff1aaae011d2b18815a0a97cf506e1d258558136f99adc62aa24856de993e7"
+ },
+ "SM_Arrival_CourtSeams_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_CourtSeams_Ink_Detail",
+  "box": [
+   [
+    -2398.0,
+    -1890.0,
+    -0.06
+   ],
+   [
+    2398.0,
+    1890.0,
+    0.06
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 996,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "718fe15cc2b0fb0f8e18bd13379719b75ad9a63015cb30fdec617efc103a6d30"
+ },
+ "SM_Arrival_Drained_Rain_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Drained_Rain_Detail",
+  "box": [
+   [
+    -247.19862,
+    -94.51727,
+    0.0
+   ],
+   [
+    247.19862,
+    94.51727,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 325,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "f7c1a792ed78b854ae2ecef1199ef0cde640251896ca0561620d55a2a8955472"
+ },
+ "SM_Arrival_Drip_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Drip_Ink_Detail",
+  "box": [
+   [
+    -26.0,
+    -1.0,
+    -49.5
+   ],
+   [
+    26.0,
+    1.0,
+    49.5
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 36,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "cb41af4fa69ee9773df614c11057b68fda6ec6993f515e2f587a8ae00ef948b6"
+ },
+ "SM_Arrival_Fall_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Fall_Ink_Detail",
+  "box": [
+   [
+    -2341.48462,
+    -3972.00244,
+    -0.55
+   ],
+   [
+    2341.48462,
+    3972.00244,
+    0.55
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 6600,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "1cdc5a80be6c43fa8e72726f06cc3793dfd9f4f0d1cc49a82751cf33ae55dcb6"
+ },
+ "SM_Arrival_Falling_Nickel_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Falling_Nickel_Detail",
+  "box": [
+   [
+    -24.0,
+    -15.5,
+    -2.625
+   ],
+   [
+    24.0,
+    15.5,
+    2.625
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 60,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "c490f79db836ca829f240ade50cb6a933972dd5fb0e6d87ee79cd68e1ae0f1c5"
+ },
+ "SM_Arrival_Flake_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Flake_Ink_Detail",
+  "box": [
+   [
+    -1508.63916,
+    -185.27948,
+    0.0
+   ],
+   [
+    1508.63916,
+    185.27948,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 432,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "ed86230413a933e90b6a1d3c81afdfa26cc3a2933d48340f372cb1b6a062e8d7"
+ },
+ "SM_Arrival_Inlay_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Inlay_Ink_Detail",
+  "box": [
+   [
+    -2095.2251,
+    -212.5,
+    -0.075
+   ],
+   [
+    2095.2251,
+    212.5,
+    0.075
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 576,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "a86defcb41ee654d8d9669d62ad17263f7cc3c7335b87469ce9e7261acafbd5f"
+ },
+ "SM_Arrival_Intake_Letters_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Intake_Letters_Detail",
+  "box": [
+   [
+    -665.25,
+    0.0,
+    -20.5
+   ],
+   [
+    665.25,
+    0.0,
+    20.5
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 4,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "55188ab17b0a6019ff0f70a108f9eafc4305c72105039f81ed7acf8804c9fd6e"
+ },
+ "SM_Arrival_Joint_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Joint_Ink_Detail",
+  "box": [
+   [
+    -401.0,
+    -2100.2749,
+    -0.0725
+   ],
+   [
+    401.0,
+    2100.2749,
+    0.0725
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 756,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "89b7e82c880454de95fb5937ede5c8418dad31cdb8001d4d4203b7f7d80a9016"
+ },
+ "SM_Arrival_Mud_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Mud_Ink_Detail",
+  "box": [
+   [
+    -2167.53125,
+    -3272.12866,
+    0.0
+   ],
+   [
+    2167.53125,
+    3272.12866,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 4680,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "d14f4bcaa3f79d08d88975cf05ce2fdb8d0760d2d64d08a701d9522d80d3b565"
+ },
+ "SM_Arrival_Order_Letters_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Order_Letters_Detail",
+  "box": [
+   [
+    -97.5,
+    0.0,
+    -26.0
+   ],
+   [
+    97.5,
+    0.0,
+    26.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 2,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "46947ecfc3bd6f9bfe13e81b193580d5198cf295da2654e4b7dfbdd184d1a4f5"
+ },
+ "SM_Arrival_Print_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Print_Ink_Detail",
+  "box": [
+   [
+    -2168.28027,
+    -3270.1123,
+    0.0
+   ],
+   [
+    2168.28027,
+    3270.1123,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 4992,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "424e3e3e413e8f3860c57c9dc4de3e174b8065cd9a43fed1975c163546cd1b76"
+ },
+ "SM_Arrival_Procedure_Contact_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Procedure_Contact_Detail",
+  "box": [
+   [
+    -755.0,
+    -51.25,
+    0.0
+   ],
+   [
+    755.0,
+    51.25,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 4,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "6b6656b6e8f656c152d5a958dc4fcc5303a3e888b776f3b6b7cf87ff129eb6fa"
+ },
+ "SM_Arrival_Ridges_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Ridges_Ink_Detail",
+  "box": [
+   [
+    -16500.0,
+    -16500.0,
+    -2001.35425
+   ],
+   [
+    16500.0,
+    16500.0,
+    2001.35425
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 960,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "91969c280fe999c2f72a29542448439e816d2eeead8f22217e19fddb7965bc95"
+ },
+ "SM_Arrival_Stains_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Stains_Ink_Detail",
+  "box": [
+   [
+    -1514.9989,
+    -225.17,
+    -51.91173
+   ],
+   [
+    1514.9989,
+    225.17,
+    51.91173
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 4908,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "dc5080f3b50fd1d1c24dae47bed1e48596a32cec7e51df3e33098ea49a6e3ca7"
+ },
+ "SM_Arrival_Threshold_Contact_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Threshold_Contact_Detail",
+  "box": [
+   [
+    -54.5,
+    -198.5,
+    0.0
+   ],
+   [
+    54.5,
+    198.5,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 2,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "2b8e2e442d47a747b31d51fb15302eac8673e89af84d7c963059a488f0a20ab6"
+ },
+ "SM_Arrival_Threshold_Letters_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Threshold_Letters_Detail",
+  "box": [
+   [
+    -2082.8999,
+    -406.60001,
+    -36.875
+   ],
+   [
+    2082.8999,
+    406.60001,
+    36.875
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 8,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "192894320541f4419044ab8dc0870362fd2a32e27b1974bc86273c8dc2e50541"
+ },
+ "SM_Arrival_Tread_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Tread_Ink_Detail",
+  "box": [
+   [
+    -2166.42188,
+    -3268.26758,
+    -0.045
+   ],
+   [
+    2166.42188,
+    3268.26758,
+    0.045
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 11232,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "d52bf28783fd7d2e0ae87c496d65bf5f14e5c9449140cd1aefe06d95014484aa"
+ },
+ "SM_CH06_FittingsRetained": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_FittingsRetained",
+  "box": [
+   [
+    -405.14658,
+    -4083.2478,
+    -1380.20972
+   ],
+   [
+    404.85342,
+    -3926.83667,
+    -929.79034
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 13344,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "a70b1a67088321024375607567306a5cee8c2887aae04abfb29943377567e0ee"
+ },
+ "SM_CH_W01_A": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Wall01/SM_CH_W01_A",
+  "box": [
+   [
+    -312.0,
+    -25.0,
+    -5.0
+   ],
+   [
+    0.0,
+    25.0,
+    359.0
+   ]
+  ],
+  "instances": 2,
+  "reference": null,
+  "turn": false,
+  "before": 51572,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "1f41ed86420b94607d51fc018df35b227e45ebda4dbdca2641b479ae5559cce4"
+ },
+ "SM_CH_W01_B": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Wall01/SM_CH_W01_B",
+  "box": [
+   [
+    -312.0,
+    -25.0,
+    -5.0
+   ],
+   [
+    0.0,
+    25.0,
+    359.0
+   ]
+  ],
+  "instances": 2,
+  "reference": null,
+  "turn": false,
+  "before": 50988,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "12dc4d0cd04d7ee405d0027ba8862688e69ad2c1eda4b97dd20c2d29faf5e861"
+ },
+ "SM_CH_W01_C": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Wall01/SM_CH_W01_C",
+  "box": [
+   [
+    -312.0,
+    -25.0,
+    -5.0
+   ],
+   [
+    0.0,
+    25.0,
+    359.0
+   ]
+  ],
+  "instances": 2,
+  "reference": null,
+  "turn": false,
+  "before": 45600,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "5b2f950282f713c840379eabfc91c3bc20c140db4bd1b86d19d45cbf4594b6fd"
+ },
+ "SM_CH_W01_PierL": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Wall01/SM_CH_W01_PierL",
+  "box": [
+   [
+    -0.0,
+    -25.0,
+    -5.0
+   ],
+   [
+    122.00001,
+    25.0,
+    359.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 22964,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "c7c34c8ce9426bc7a99e3647cda72d62e60aa6a81f996c8d5c02f92be6b8422c"
+ },
+ "SM_CH_W01_PierR": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Wall01/SM_CH_W01_PierR",
+  "box": [
+   [
+    -0.0,
+    -25.0,
+    -5.0
+   ],
+   [
+    123.89999,
+    25.0,
+    359.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 23760,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "1f179509efe08527079e03a8609f88faeca0cbb4118167b136271a34d9142edc"
+ },
+ "SM_CH_W01_Return": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Wall01/SM_CH_W01_Return",
+  "box": [
+   [
+    -9004.0,
+    -7004.0,
+    -190.0
+   ],
+   [
+    9004.0,
+    7004.0,
+    190.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 84,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "15ea2d5315171dfb6deaf41c67d8d0741d47836a6ac3427af5f5207a8b947d36"
+ },
+ "SM_CH_W01_Short": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Architecture/Wall01/SM_CH_W01_Short",
+  "box": [
+   [
+    -104.0,
+    -25.0,
+    -5.0
+   ],
+   [
+    0.0,
+    25.0,
+    359.0
+   ]
+  ],
+  "instances": 2,
+  "reference": null,
+  "turn": false,
+  "before": 18376,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "eaaf51c6f594cd226dc1d67293ec008e1f479c6bbc788b25752ce745e43d950a"
+ },
+ "SK_FP08_Mercer": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP08_Mercer",
+  "box": [
+   [
+    -52.0,
+    -7.7352,
+    -6.3536
+   ],
+   [
+    18.5269,
+    7.0742,
+    6.1616
+   ]
+  ],
+  "instances": 0,
+  "reference": "Art14/TrayHand/TrayHand_Game.blend",
+  "turn": false,
+  "before": 53574,
+  "scenes": [],
+  "raw": null
+ },
+ "SK_FP09_Mercer": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP09_Mercer",
+  "box": [
+   [
+    -52.0,
+    -7.7352,
+    -6.3536
+   ],
+   [
+    18.5269,
+    7.0742,
+    6.1616
+   ]
+  ],
+  "instances": 0,
+  "reference": "Art14/PoliceHand/PoliceHand_Game.blend",
+  "turn": false,
+  "before": 53574,
+  "scenes": [],
+  "raw": null
+ },
+ "SK_FP13_Home": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP13_Home",
+  "box": [
+   [
+    -52.1,
+    -7.7637,
+    -5.7259
+   ],
+   [
+    18.5196,
+    6.0879,
+    5.9236
+   ]
+  ],
+  "instances": 0,
+  "reference": "Art14/HomeHand/HomeHand_Game.blend",
+  "turn": false,
+  "before": 67430,
+  "scenes": [],
+  "raw": null
+ },
+ "SM_CH06_Central": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Central",
+  "box": [
+   [
+    -522.0,
+    -120.00001,
+    0.0
+   ],
+   [
+    522.0,
+    20.0,
+    2319.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 28708,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_ClockTower": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_ClockTower",
+  "box": [
+   [
+    -636.0,
+    -194.00002,
+    0.0
+   ],
+   [
+    636.00006,
+    754.5,
+    820.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 22368,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_Coping": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Coping",
+  "box": [
+   [
+    -3602.50024,
+    -1809.5,
+    25.0
+   ],
+   [
+    3602.50024,
+    1702.00012,
+    159.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 396,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_EastGallery": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastGallery",
+  "box": [
+   [
+    -325.0,
+    -8.1,
+    0.0
+   ],
+   [
+    325.0,
+    708.10004,
+    409.49997
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 3740,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_EastPortal": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastPortal",
+  "box": [
+   [
+    -48.0,
+    -1236.09998,
+    0.0
+   ],
+   [
+    8.0,
+    1236.09998,
+    408.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 15308,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_EastReturn": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastReturn",
+  "box": [
+   [
+    -9.0,
+    -1752.0,
+    0.0
+   ],
+   [
+    74.0,
+    1752.0,
+    2200.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 65420,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_EastWing": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastWing",
+  "box": [
+   [
+    -2308.1001,
+    -1254.5,
+    0.0
+   ],
+   [
+    2341.0,
+    1242.0,
+    408.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 45588,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_Entry": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Entry",
+  "box": [
+   [
+    -916.0,
+    -140.5,
+    0.0
+   ],
+   [
+    916.0,
+    631.0,
+    424.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 5536,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_NorthReturn": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_NorthReturn",
+  "box": [
+   [
+    -3622.0,
+    -9.0,
+    0.0
+   ],
+   [
+    3622.00024,
+    74.0,
+    2200.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 140956,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_Pavilion1": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Pavilion1",
+  "box": [
+   [
+    -422.0,
+    -124.0,
+    0.0
+   ],
+   [
+    421.99997,
+    20.0,
+    2319.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 33552,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_Pavilion5": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Pavilion5",
+  "box": [
+   [
+    -422.0,
+    -124.0,
+    0.0
+   ],
+   [
+    421.99997,
+    20.0,
+    2319.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 33108,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_Ward0": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward0",
+  "box": [
+   [
+    -622.0,
+    -74.0,
+    0.0
+   ],
+   [
+    622.0,
+    9.0,
+    2200.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 31536,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_Ward2": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward2",
+  "box": [
+   [
+    -572.0,
+    -74.0,
+    0.0
+   ],
+   [
+    572.0,
+    9.0,
+    2200.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 30784,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_Ward4": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward4",
+  "box": [
+   [
+    -572.0,
+    -74.0,
+    0.0
+   ],
+   [
+    572.0,
+    9.0,
+    2200.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 30904,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_Ward6": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward6",
+  "box": [
+   [
+    -622.0,
+    -74.0,
+    0.0
+   ],
+   [
+    622.0,
+    9.0,
+    2200.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 31740,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_WestGallery": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestGallery",
+  "box": [
+   [
+    -325.0,
+    -8.1,
+    0.0
+   ],
+   [
+    325.0,
+    1008.10004,
+    409.49997
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 4372,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_WestPortal": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestPortal",
+  "box": [
+   [
+    -8.0,
+    -936.10004,
+    0.0
+   ],
+   [
+    48.0,
+    936.10004,
+    408.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 12216,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_WestReturn": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestReturn",
+  "box": [
+   [
+    -74.0,
+    -1752.0,
+    0.0
+   ],
+   [
+    9.0,
+    1752.0,
+    2200.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 65096,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH06_WestWing": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestWing",
+  "box": [
+   [
+    -2141.0,
+    -954.5,
+    0.0
+   ],
+   [
+    2108.1001,
+    942.0,
+    408.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 41204,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH14_Breakfast": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Breakfast",
+  "box": [
+   [
+    -54.69129,
+    9.06647,
+    77.9464
+   ],
+   [
+    57.34445,
+    51.34445,
+    92.99421
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Dressing/Dressing_Game.blend",
+  "turn": true,
+  "before": 14720,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH14_Clinic": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Clinic",
+  "box": [
+   [
+    -6292.5,
+    -790.95154,
+    0.0
+   ],
+   [
+    -3218.0,
+    226.75,
+    194.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Dressing/Dressing_Game.blend",
+  "turn": true,
+  "before": 60804,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH14_Desk": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Desk",
+  "box": [
+   [
+    -378.50003,
+    -651.3985,
+    0.0
+   ],
+   [
+    417.5,
+    627.75,
+    216.26999
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Dressing/Dressing_Game.blend",
+  "turn": true,
+  "before": 22376,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH14_Grounds": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Grounds",
+  "box": [
+   [
+    -1392.02014,
+    -1089.76172,
+    -7.97639
+   ],
+   [
+    1396.37048,
+    1086.89172,
+    224.36125
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 29184,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH14_House": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_House",
+  "box": [
+   [
+    -376.0,
+    -728.39856,
+    0.0
+   ],
+   [
+    352.70999,
+    671.72961,
+    198.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Dressing/Dressing_Game.blend",
+  "turn": true,
+  "before": 27272,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH14_Infirmary": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Infirmary",
+  "box": [
+   [
+    3366.1853,
+    -958.0,
+    -360.0
+   ],
+   [
+    6799.7002,
+    -330.25,
+    194.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Dressing/Dressing_Game.blend",
+  "turn": true,
+  "before": 99294,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH14_Lobby": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Lobby",
+  "box": [
+   [
+    -3264.0,
+    2272.0,
+    0.0
+   ],
+   [
+    3263.99976,
+    4859.96533,
+    465.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Dressing/Dressing_Game.blend",
+  "turn": true,
+  "before": 33268,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH14_Records": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Records",
+  "box": [
+   [
+    -282.0,
+    159.22,
+    0.0
+   ],
+   [
+    -113.99999,
+    279.0,
+    125.33067
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Dressing/Dressing_Game.blend",
+  "turn": true,
+  "before": 9460,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH14_South": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_South",
+  "box": [
+   [
+    -1511.34583,
+    -6246.0708,
+    -5.0
+   ],
+   [
+    1513.02661,
+    -1967.13525,
+    407.00003
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 69192,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH14_Ward": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Ward",
+  "box": [
+   [
+    -6587.8999,
+    -339.5,
+    1.0
+   ],
+   [
+    6981.0,
+    5124.5,
+    323.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Hospital/Hospital_Game.blend",
+  "turn": true,
+  "before": 11360,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_BankLamp": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_BankLamp",
+  "box": [
+   [
+    -16.46,
+    -16.17,
+    0.0
+   ],
+   [
+    16.46,
+    9.27,
+    38.57633
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 15348,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_CandleBox": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_CandleBox",
+  "box": [
+   [
+    -4.09,
+    -5.015,
+    0.0
+   ],
+   [
+    4.09,
+    5.0,
+    1.182
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 23300,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_CaseFolders": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_CaseFolders",
+  "box": [
+   [
+    -18.8453,
+    -15.47,
+    0.0
+   ],
+   [
+    18.8453,
+    14.95174,
+    2.5105
+   ]
+  ],
+  "instances": 4,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 3984,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_CoffeeCup": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_CoffeeCup",
+  "box": [
+   [
+    -4.58,
+    -4.58,
+    0.0
+   ],
+   [
+    8.3199,
+    4.58,
+    9.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 14380,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_DeskPhone": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_DeskPhone",
+  "box": [
+   [
+    -13.89527,
+    -9.5,
+    0.0
+   ],
+   [
+    18.6069,
+    10.3082,
+    14.96978
+   ]
+  ],
+  "instances": 2,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 11396,
+  "scenes": [
+   "Home",
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_DutyDesk": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_DutyDesk",
+  "box": [
+   [
+    -78.0,
+    -52.54,
+    0.0
+   ],
+   [
+    78.0,
+    52.5,
+    83.5
+   ]
+  ],
+  "instances": 3,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 14796,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_DutyLedger": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_DutyLedger",
+  "box": [
+   [
+    -23.5,
+    -18.22833,
+    0.0
+   ],
+   [
+    23.5,
+    15.5,
+    2.40467
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 13384,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_EighthCandle": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_EighthCandle",
+  "box": [
+   [
+    -0.36479,
+    -3.975,
+    0.00559
+   ],
+   [
+    0.36477,
+    4.47332,
+    0.73463
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 3220,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_FountainPen": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_FountainPen",
+  "box": [
+   [
+    -0.602,
+    -7.34,
+    -0.009
+   ],
+   [
+    0.602,
+    6.61,
+    1.284
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 2484,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_PickupSlip": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_PickupSlip",
+  "box": [
+   [
+    -8.0,
+    -4.2,
+    0.01974
+   ],
+   [
+    8.0,
+    4.2,
+    0.41691
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 1032,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_PlaceSetting": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_PlaceSetting",
+  "box": [
+   [
+    -17.26825,
+    -11.61,
+    -0.00441
+   ],
+   [
+    14.75,
+    11.61,
+    2.1621
+   ]
+  ],
+  "instances": 3,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 14500,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_RoundTable": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_RoundTable",
+  "box": [
+   [
+    -85.0,
+    -85.0,
+    0.0
+   ],
+   [
+    85.0,
+    85.0,
+    78.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 39220,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_SpindleChair": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_SpindleChair",
+  "box": [
+   [
+    -22.5,
+    -23.27441,
+    0.0
+   ],
+   [
+    22.5,
+    26.45,
+    96.6
+   ]
+  ],
+  "instances": 4,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 15928,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_ThreadAndCloth": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_ThreadAndCloth",
+  "box": [
+   [
+    -10.67927,
+    -8.61281,
+    0.00533
+   ],
+   [
+    10.68,
+    8.61922,
+    6.8125
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 31660,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_Toast": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_Toast",
+  "box": [
+   [
+    -5.31785,
+    -5.66892,
+    -0.01002
+   ],
+   [
+    5.30798,
+    6.48892,
+    2.31967
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 5906,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR01_WritingPad": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR01_WritingPad",
+  "box": [
+   [
+    -40.5,
+    -27.0,
+    0.0
+   ],
+   [
+    40.5,
+    27.0,
+    1.2165
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 4740,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Ceiling": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Ceiling",
+  "box": [
+   [
+    -439.0,
+    -782.0,
+    293.99997
+   ],
+   [
+    439.0,
+    712.0,
+    334.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 2300,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_ChildCorner": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_ChildCorner",
+  "box": [
+   [
+    -88.0,
+    -28.4,
+    0.0
+   ],
+   [
+    88.0,
+    23.0,
+    95.42624
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 14284,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_CoatTree": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_CoatTree",
+  "box": [
+   [
+    -41.79836,
+    -28.14813,
+    0.0
+   ],
+   [
+    41.79836,
+    28.14812,
+    189.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 9116,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_CoffeeTable": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_CoffeeTable",
+  "box": [
+   [
+    -69.0,
+    -32.0,
+    0.0
+   ],
+   [
+    69.0,
+    32.0,
+    69.27211
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 6796,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Cookware": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Cookware",
+  "box": [
+   [
+    -78.0,
+    -14.0,
+    118.99999
+   ],
+   [
+    78.0,
+    8.0,
+    205.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 8864,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_DiningBulb": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_DiningBulb",
+  "box": [
+   [
+    -7.0,
+    -7.0,
+    209.31999
+   ],
+   [
+    7.0,
+    7.0,
+    226.67999
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 528,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_DiningLamp": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_DiningLamp",
+  "box": [
+   [
+    -25.56,
+    -25.56,
+    201.0
+   ],
+   [
+    25.56,
+    25.56,
+    319.99997
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 7144,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_DiningWindow": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_DiningWindow",
+  "box": [
+   [
+    -141.0,
+    -29.66622,
+    62.50551
+   ],
+   [
+    141.0,
+    8.5,
+    272.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 20850,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_DiningWindowView": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_DiningWindowView",
+  "box": [
+   [
+    -113.0,
+    10.7,
+    86.5
+   ],
+   [
+    113.0,
+    17.5,
+    259.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 5092,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_East": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_East",
+  "box": [
+   [
+    -429.99997,
+    -5.0,
+    0.0
+   ],
+   [
+    429.99997,
+    12.0,
+    319.99997
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 10168,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Entry": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Entry",
+  "box": [
+   [
+    -429.99997,
+    -5.0,
+    0.0
+   ],
+   [
+    429.99997,
+    12.0,
+    319.99997
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 9008,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_EntryRug": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_EntryRug",
+  "box": [
+   [
+    -93.5,
+    -132.5,
+    0.0
+   ],
+   [
+    93.5,
+    132.5,
+    1.25169
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 188,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_EntryShelf": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_EntryShelf",
+  "box": [
+   [
+    -91.0,
+    -27.9,
+    0.0
+   ],
+   [
+    91.0,
+    38.0,
+    202.49998
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 14368,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_FamilyWall": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_FamilyWall",
+  "box": [
+   [
+    -114.5,
+    -14.56,
+    123.0
+   ],
+   [
+    114.5,
+    2.5,
+    232.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 7668,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Floor": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Floor",
+  "box": [
+   [
+    -430.0,
+    -770.0,
+    -11.25
+   ],
+   [
+    430.0,
+    700.0,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 53940,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_FloorLamp": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_FloorLamp",
+  "box": [
+   [
+    -28.7,
+    -28.7,
+    0.0
+   ],
+   [
+    28.7,
+    28.7,
+    167.68936
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 3268,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_FloorLight": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_FloorLight",
+  "box": [
+   [
+    -6.0,
+    -6.0,
+    136.56
+   ],
+   [
+    6.0,
+    6.0,
+    151.44
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 528,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_FrontDoor": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_FrontDoor",
+  "box": [
+   [
+    -68.0,
+    -11.7,
+    -1.0
+   ],
+   [
+    68.0,
+    9.0,
+    237.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 3924,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Gallery": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Gallery",
+  "box": [
+   [
+    -345.5,
+    -25.53791,
+    0.01
+   ],
+   [
+    370.99997,
+    1.0,
+    235.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 9212,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Hamper": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Hamper",
+  "box": [
+   [
+    -30.62449,
+    -30.31276,
+    0.0
+   ],
+   [
+    30.62449,
+    30.72944,
+    57.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 15574,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Hutch": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Hutch",
+  "box": [
+   [
+    -109.00001,
+    -33.9,
+    0.0
+   ],
+   [
+    109.00001,
+    28.5,
+    208.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 23548,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Joinery": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Joinery",
+  "box": [
+   [
+    -124.0,
+    -10.5,
+    0.0
+   ],
+   [
+    124.0,
+    110.0,
+    253.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 2032,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_KitchenGlobe": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenGlobe",
+  "box": [
+   [
+    -23.00001,
+    -23.00002,
+    295.0
+   ],
+   [
+    23.00002,
+    23.00003,
+    318.99997
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 2208,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_KitchenLamp": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenLamp",
+  "box": [
+   [
+    -25.0,
+    -25.0,
+    310.0
+   ],
+   [
+    25.0,
+    25.0,
+    319.99997
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 444,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_KitchenMat": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenMat",
+  "box": [
+   [
+    -81.0,
+    -33.0,
+    0.0
+   ],
+   [
+    81.0,
+    33.0,
+    1.3092
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 188,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_KitchenOpening": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenOpening",
+  "box": [
+   [
+    -429.99997,
+    -5.0,
+    0.0
+   ],
+   [
+    429.99997,
+    17.0,
+    319.99997
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 15516,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_KitchenWindow": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenWindow",
+  "box": [
+   [
+    -190.5,
+    -24.0146,
+    57.50551
+   ],
+   [
+    190.5,
+    8.5,
+    267.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 20902,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_KitchenWindowView": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_KitchenWindowView",
+  "box": [
+   [
+    -162.5,
+    10.7,
+    81.5
+   ],
+   [
+    162.5,
+    17.5,
+    254.49998
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 5092,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Landscape": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Landscape",
+  "box": [
+   [
+    -74.5,
+    -2.1,
+    140.0
+   ],
+   [
+    74.5,
+    1.0,
+    230.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 964,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Left": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Left",
+  "box": [
+   [
+    -735.0,
+    -5.0,
+    0.0
+   ],
+   [
+    735.0,
+    12.0,
+    319.99997
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 15732,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_LivingWindow": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_LivingWindow",
+  "box": [
+   [
+    -147.0,
+    -23.67031,
+    55.50551
+   ],
+   [
+    146.99998,
+    8.5,
+    273.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 20878,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_LivingWindowView": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_LivingWindowView",
+  "box": [
+   [
+    -118.99999,
+    10.7,
+    79.49999
+   ],
+   [
+    118.99999,
+    17.5,
+    260.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 5092,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_QuiltRack": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_QuiltRack",
+  "box": [
+   [
+    -68.0,
+    -18.5,
+    0.0
+   ],
+   [
+    68.0,
+    18.5,
+    198.45
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 15068,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Radio": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Radio",
+  "box": [
+   [
+    -34.34883,
+    -16.0,
+    0.0
+   ],
+   [
+    30.0,
+    10.5,
+    66.17441
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 1468,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Right": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Right",
+  "box": [
+   [
+    -735.0,
+    -5.0,
+    0.0
+   ],
+   [
+    735.0,
+    12.0,
+    319.99997
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 15920,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Runner": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Runner",
+  "box": [
+   [
+    -91.0,
+    -189.04298,
+    0.0
+   ],
+   [
+    91.0,
+    189.04298,
+    1.43664
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 12220,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Sewing": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Sewing",
+  "box": [
+   [
+    -99.5,
+    -38.97669,
+    0.0
+   ],
+   [
+    99.5,
+    34.0,
+    127.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 7312,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Sideboard": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Sideboard",
+  "box": [
+   [
+    -169.0,
+    -39.9,
+    0.0
+   ],
+   [
+    169.0,
+    34.5,
+    114.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 15976,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Sofa": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Sofa",
+  "box": [
+   [
+    -151.0,
+    -43.5,
+    0.0
+   ],
+   [
+    151.0,
+    43.8168,
+    103.16718
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 5880,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Stool": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Stool",
+  "box": [
+   [
+    -22.0,
+    -22.0,
+    0.3437
+   ],
+   [
+    22.0,
+    22.0,
+    50.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 912,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_H_Towel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_H_Towel",
+  "box": [
+   [
+    -29.4,
+    -5.09969,
+    25.64634
+   ],
+   [
+    29.4,
+    4.0,
+    78.35859
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 1568,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_IronRadiator": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_IronRadiator",
+  "box": [
+   [
+    -72.99998,
+    -11.22,
+    0.0
+   ],
+   [
+    77.85,
+    18.0,
+    79.83709
+   ]
+  ],
+  "instances": 2,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 8644,
+  "scenes": [
+   "Home",
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_ArchiveBox": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_ArchiveBox",
+  "box": [
+   [
+    -29.5,
+    -21.5,
+    0.0
+   ],
+   [
+    29.5,
+    20.5,
+    34.0
+   ]
+  ],
+  "instances": 6,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 872,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Bell": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Bell",
+  "box": [
+   [
+    -63.0,
+    -10.5,
+    0.0
+   ],
+   [
+    9.17,
+    10.5,
+    21.9855
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 3976,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Bench": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Bench",
+  "box": [
+   [
+    -158.5,
+    -28.5,
+    0.0
+   ],
+   [
+    158.5,
+    42.35522,
+    94.7103
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 4860,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_BenchWindow": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_BenchWindow",
+  "box": [
+   [
+    -146.0,
+    -23.0,
+    90.0
+   ],
+   [
+    146.0,
+    8.5,
+    266.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 6048,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_BenchWindowView": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_BenchWindowView",
+  "box": [
+   [
+    -139.0,
+    10.7,
+    88.5
+   ],
+   [
+    139.0,
+    17.5,
+    261.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 5092,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Ceiling": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Ceiling",
+  "box": [
+   [
+    -450.99997,
+    -842.00006,
+    317.99997
+   ],
+   [
+    451.0,
+    652.0,
+    334.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 1804,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Clock": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Clock",
+  "box": [
+   [
+    -20.0,
+    -4.36,
+    210.99998
+   ],
+   [
+    20.0,
+    2.5,
+    251.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 4992,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_CounterFiles": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_CounterFiles",
+  "box": [
+   [
+    -72.22108,
+    -17.29869,
+    0.0
+   ],
+   [
+    31.0,
+    17.0,
+    27.36338
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 3064,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Dispatch": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Dispatch",
+  "box": [
+   [
+    -167.75,
+    -43.4,
+    0.0
+   ],
+   [
+    112.5,
+    38.0,
+    181.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 14644,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_East": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_East",
+  "box": [
+   [
+    -442.0,
+    -5.0,
+    0.0
+   ],
+   [
+    442.0,
+    12.0,
+    319.99997
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 5280,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Entry": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Entry",
+  "box": [
+   [
+    -442.0,
+    -5.0,
+    0.0
+   ],
+   [
+    442.0,
+    12.0,
+    319.99997
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 4496,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Equipment": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Equipment",
+  "box": [
+   [
+    -76.0,
+    -36.4,
+    0.0
+   ],
+   [
+    76.0,
+    31.0,
+    143.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 15316,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Extinguisher": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Extinguisher",
+  "box": [
+   [
+    -21.5,
+    -26.14,
+    79.0
+   ],
+   [
+    21.5,
+    3.5,
+    167.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 1224,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Filing": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Filing",
+  "box": [
+   [
+    -36.3,
+    -27.4,
+    0.0
+   ],
+   [
+    36.3,
+    22.5,
+    187.0
+   ]
+  ],
+  "instances": 11,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 4420,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Floor": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Floor",
+  "box": [
+   [
+    -442.0,
+    -830.00006,
+    -11.25
+   ],
+   [
+    442.00003,
+    640.0,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 16536,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Fluorescent": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Fluorescent",
+  "box": [
+   [
+    -101.0,
+    -25.0,
+    270.5
+   ],
+   [
+    101.0,
+    25.0,
+    319.5
+   ]
+  ],
+  "instances": 2,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 1296,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_FrontDoor": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_FrontDoor",
+  "box": [
+   [
+    -102.0,
+    -11.7,
+    -1.0
+   ],
+   [
+    102.0,
+    9.0,
+    244.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 7096,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Keycase": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Keycase",
+  "box": [
+   [
+    -66.0,
+    -7.64,
+    103.5
+   ],
+   [
+    66.0,
+    4.0,
+    208.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 8708,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Left": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Left",
+  "box": [
+   [
+    -735.0,
+    -5.0,
+    0.0
+   ],
+   [
+    735.0,
+    12.0,
+    319.99997
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 5736,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Locker": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Locker",
+  "box": [
+   [
+    -36.0,
+    -33.0,
+    0.0
+   ],
+   [
+    36.0,
+    27.5,
+    188.0
+   ]
+  ],
+  "instances": 3,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 1652,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Maps": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Maps",
+  "box": [
+   [
+    -66.99999,
+    -2.1,
+    98.99999
+   ],
+   [
+    66.99999,
+    1.0,
+    247.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 964,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Notice": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Notice",
+  "box": [
+   [
+    -151.0,
+    -9.44,
+    95.5
+   ],
+   [
+    151.0,
+    3.5,
+    242.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 2932,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_NoticeEast": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_NoticeEast",
+  "box": [
+   [
+    -71.5,
+    -2.1,
+    106.49999
+   ],
+   [
+    71.5,
+    1.0,
+    235.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 964,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Palm": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Palm",
+  "box": [
+   [
+    -52.01485,
+    -56.45752,
+    0.0
+   ],
+   [
+    63.23266,
+    57.09566,
+    102.63499
+   ]
+  ],
+  "instances": 3,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 9084,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_PublicDesk": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_PublicDesk",
+  "box": [
+   [
+    -118.0,
+    -32.9,
+    0.0
+   ],
+   [
+    118.0,
+    27.5,
+    132.12723
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 8272,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Queue": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Queue",
+  "box": [
+   [
+    -175.0,
+    -340.0,
+    0.0
+   ],
+   [
+    175.0,
+    -120.99999,
+    101.89999
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 5016,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_ReceptionMat": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_ReceptionMat",
+  "box": [
+   [
+    -123.00001,
+    -69.5,
+    0.0
+   ],
+   [
+    123.00001,
+    69.5,
+    1.93692
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 500,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_RecordsWindow": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_RecordsWindow",
+  "box": [
+   [
+    -169.5,
+    -23.0,
+    83.0
+   ],
+   [
+    169.5,
+    8.5,
+    259.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 6048,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_RecordsWindowView": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_RecordsWindowView",
+  "box": [
+   [
+    -162.5,
+    10.7,
+    81.5
+   ],
+   [
+    162.5,
+    17.5,
+    254.49998
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 5092,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Right": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Right",
+  "box": [
+   [
+    -735.0,
+    -5.0,
+    0.0
+   ],
+   [
+    735.0,
+    12.0,
+    319.99997
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 8996,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Roster": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Roster",
+  "box": [
+   [
+    -97.5,
+    -2.1,
+    122.5
+   ],
+   [
+    97.5,
+    1.0,
+    235.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 1928,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_SquadWindow": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_SquadWindow",
+  "box": [
+   [
+    -114.0,
+    -23.0,
+    90.0
+   ],
+   [
+    114.0,
+    8.5,
+    266.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 6048,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_SquadWindowView": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_SquadWindowView",
+  "box": [
+   [
+    -106.99999,
+    10.7,
+    88.5
+   ],
+   [
+    106.99999,
+    17.5,
+    261.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 5092,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_StationSupplies": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_StationSupplies",
+  "box": [
+   [
+    -25.35,
+    -25.35,
+    0.0
+   ],
+   [
+    25.35,
+    25.35,
+    62.03513
+   ]
+  ],
+  "instances": 2,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 2696,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Swivel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Swivel",
+  "box": [
+   [
+    -35.0,
+    -33.48275,
+    0.0
+   ],
+   [
+    29.07953,
+    33.48275,
+    98.07895
+   ]
+  ],
+  "instances": 3,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 2076,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Transom": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Transom",
+  "box": [
+   [
+    -239.99998,
+    -8.0,
+    83.5
+   ],
+   [
+    239.99998,
+    8.0,
+    334.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 10044,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Tubes": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Tubes",
+  "box": [
+   [
+    -97.99998,
+    -16.7,
+    273.29999
+   ],
+   [
+    97.99998,
+    16.7,
+    278.69998
+   ]
+  ],
+  "instances": 2,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 276,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_Typewriter": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_Typewriter",
+  "box": [
+   [
+    -31.5,
+    -22.25,
+    0.0
+   ],
+   [
+    31.5,
+    22.0,
+    39.91035
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 7236,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_PR02_P_WorkDesk": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_PR02_P_WorkDesk",
+  "box": [
+   [
+    -105.5,
+    -43.4,
+    0.0
+   ],
+   [
+    105.5,
+    38.0,
+    125.29963
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Rooms/Rooms_Game.blend",
+  "turn": true,
+  "before": 13516,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH_Type": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_Type",
+  "box": [
+   [
+    -275.64999,
+    -19.9,
+    -11.6
+   ],
+   [
+    275.64999,
+    19.90003,
+    12.2
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art14/Header/Header_Game.blend",
+  "turn": true,
+  "before": 13920,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_FP08_Cradle": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP08_Cradle",
+  "box": [
+   [
+    -13.0,
+    -9.5,
+    0.0
+   ],
+   [
+    18.6069,
+    10.3082,
+    13.35
+   ]
+  ],
+  "instances": 0,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 8180,
+  "scenes": [],
+  "raw": null
+ },
+ "SM_FP08_Receiver": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP08_Receiver",
+  "box": [
+   [
+    -13.8953,
+    1.882,
+    5.5222
+   ],
+   [
+    13.8953,
+    9.118,
+    14.9698
+   ]
+  ],
+  "instances": 0,
+  "reference": "Art14/Props/Props_Game.blend",
+  "turn": true,
+  "before": 3216,
+  "scenes": [],
+  "raw": null
+ },
+ "SM_FP11_Frame": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP11_Frame",
+  "box": [
+   [
+    -68.0,
+    -9.75,
+    -1.0
+   ],
+   [
+    68.0,
+    9.0,
+    237.5
+   ]
+  ],
+  "instances": 0,
+  "reference": "Art14/Door/Door_Game.blend",
+  "turn": false,
+  "before": 248,
+  "scenes": [],
+  "raw": null
+ },
+ "SM_FP11_Knob": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP11_Knob",
+  "box": [
+   [
+    -50.77,
+    -11.7,
+    100.68
+   ],
+   [
+    -44.13,
+    -2.3,
+    107.32
+   ]
+  ],
+  "instances": 0,
+  "reference": "Art14/Door/Door_Game.blend",
+  "turn": false,
+  "before": 480,
+  "scenes": [],
+  "raw": null
+ },
+ "SM_FP11_Leaf": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP11_Leaf",
+  "box": [
+   [
+    -50.836,
+    -5.29,
+    3.975
+   ],
+   [
+    50.836,
+    7.5,
+    225.16
+   ]
+  ],
+  "instances": 0,
+  "reference": "Art14/Door/Door_Game.blend",
+  "turn": false,
+  "before": 812,
+  "scenes": [],
+  "raw": null
+ },
+ "SM_I03_Receipt": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_I03_Receipt",
+  "box": [
+   [
+    -8.0,
+    -4.2,
+    0.0218
+   ],
+   [
+    8.0,
+    4.2,
+    0.445
+   ]
+  ],
+  "instances": 0,
+  "reference": "Art14/Paper/Paper_Game.blend",
+  "turn": false,
+  "before": 416,
+  "scenes": [],
+  "raw": null
+ },
+ "SM_CH15_Carriage": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/Close/SM_CH15_Carriage",
+  "box": [
+   [
+    -34.2,
+    -21.60868,
+    7.32892
+   ],
+   [
+    30.38,
+    19.58,
+    27.5363
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Close/Game.blend",
+  "turn": false,
+  "before": 9924,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH15_PressedNickel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/Close/SM_CH15_PressedNickel",
+  "box": [
+   [
+    -22.4925,
+    -14.4875,
+    -1.06648
+   ],
+   [
+    22.4925,
+    14.4875,
+    2.378
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Close/Game.blend",
+  "turn": false,
+  "before": 3636,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH15_PrivacyScreen": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/Close/SM_CH15_PrivacyScreen",
+  "box": [
+   [
+    -6.95155,
+    -179.5,
+    -119.23752
+   ],
+   [
+    6.77494,
+    179.49162,
+    125.84715
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Close/Game.blend",
+  "turn": false,
+  "before": 40504,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH15_ReceiverBank": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/Close/SM_CH15_ReceiverBank",
+  "box": [
+   [
+    -96.96,
+    -34.50001,
+    84.14421
+   ],
+   [
+    96.95999,
+    10.00001,
+    127.82
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Close/Game.blend",
+  "turn": false,
+  "before": 11936,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH15_ShutterBrass": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/Close/SM_CH15_ShutterBrass",
+  "box": [
+   [
+    -91.5,
+    -6.56499,
+    -106.6
+   ],
+   [
+    91.5,
+    6.56501,
+    103.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Close/Game.blend",
+  "turn": false,
+  "before": 3896,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH15_WaterStation": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/Close/SM_CH15_WaterStation",
+  "box": [
+   [
+    -26.185,
+    -24.5,
+    0.0
+   ],
+   [
+    26.185,
+    25.72,
+    149.95
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Close/Game.blend",
+  "turn": false,
+  "before": 11284,
+  "scenes": [
+   "Station"
+  ],
+  "raw": null
+ },
+ "SM_CH15_ColdStore": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/Kitchen/SM_CH15_ColdStore",
+  "box": [
+   [
+    -52.64,
+    -44.83,
+    0.0
+   ],
+   [
+    46.5,
+    43.0,
+    184.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Close/Game.blend",
+  "turn": false,
+  "before": 6252,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH15_Range": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/Kitchen/SM_CH15_Range",
+  "box": [
+   [
+    -96.0,
+    -45.72001,
+    0.0
+   ],
+   [
+    119.99999,
+    38.00001,
+    247.49998
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Close/Game.blend",
+  "turn": false,
+  "before": 36352,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_CH15_TapSet": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/Kitchen/Sink/SM_CH15_TapSet",
+  "box": [
+   [
+    -169.00002,
+    -40.90001,
+    0.0
+   ],
+   [
+    169.00002,
+    35.50002,
+    122.60393
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Close/Game.blend",
+  "turn": false,
+  "before": 26626,
+  "scenes": [
+   "Home"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Beam_Lime_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Beam_Lime_Detail",
+  "box": [
+   [
+    -1376.5,
+    -235.00011,
+    -165.74998
+   ],
+   [
+    1376.5,
+    235.0,
+    165.74998
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 972,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Blackout_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Blackout_Patina_Detail",
+  "box": [
+   [
+    -360.5,
+    -6.50003,
+    -3.0
+   ],
+   [
+    360.5,
+    6.50003,
+    3.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 324,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Blackout_Wood_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Blackout_Wood_Detail",
+  "box": [
+   [
+    -352.09259,
+    -1.71729,
+    -70.90211
+   ],
+   [
+    352.09259,
+    1.71729,
+    70.90211
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 2268,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Blind_Iron_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Blind_Iron_Detail",
+  "box": [
+   [
+    -156.57979,
+    -0.59466,
+    -88.5
+   ],
+   [
+    156.57967,
+    0.59466,
+    88.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 588,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Blind_Wood_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Blind_Wood_Detail",
+  "box": [
+   [
+    -160.53125,
+    -5.92026,
+    -82.8
+   ],
+   [
+    160.53125,
+    5.9246,
+    82.8
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1836,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Chips_Stone_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Chips_Stone_Detail",
+  "box": [
+   [
+    -1434.25366,
+    -267.94183,
+    -0.6
+   ],
+   [
+    1434.24048,
+    268.02005,
+    0.6
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 15552,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Clip_Iron_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Clip_Iron_Detail",
+  "box": [
+   [
+    -1840.74133,
+    -15.76006,
+    -15.5
+   ],
+   [
+    1840.74023,
+    15.76006,
+    15.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 5712,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Conduit_Iron_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Conduit_Iron_Detail",
+  "box": [
+   [
+    -1979.99988,
+    -17.51201,
+    -3.70471
+   ],
+   [
+    1979.99988,
+    17.512,
+    3.70471
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 336,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Edging_Stone_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Edging_Stone_Detail",
+  "box": [
+   [
+    -424.02951,
+    -2119.30151,
+    -4.0
+   ],
+   [
+    424.02954,
+    2119.30273,
+    4.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 9936,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Fans_Iron_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Fans_Iron_Detail",
+  "box": [
+   [
+    -1366.40576,
+    -11.67908,
+    -35.0
+   ],
+   [
+    1366.40576,
+    11.67908,
+    35.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 474,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Fans_Wood_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Fans_Wood_Detail",
+  "box": [
+   [
+    -1412.58655,
+    -58.5337,
+    -0.5
+   ],
+   [
+    1412.64734,
+    58.54002,
+    0.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 972,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Gauze_Cloth_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Gauze_Cloth_Detail",
+  "box": [
+   [
+    -31.30486,
+    -6.15782,
+    -5.09062
+   ],
+   [
+    31.29785,
+    6.15782,
+    5.09137
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1800,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Guide_Iron": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Guide_Iron",
+  "box": [
+   [
+    -75.42175,
+    -3.50933,
+    -85.0
+   ],
+   [
+    75.42094,
+    3.50933,
+    85.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 168,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Handrail_Iron_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Handrail_Iron_Detail",
+  "box": [
+   [
+    -1549.4978,
+    -231.12201,
+    -7.54396
+   ],
+   [
+    1549.52075,
+    231.12201,
+    7.54396
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 3276,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Handrail_Wood_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Handrail_Wood_Detail",
+  "box": [
+   [
+    -1580.0,
+    -221.23177,
+    -3.31464
+   ],
+   [
+    1580.0,
+    221.23141,
+    3.31464
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 504,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Lantern_Iron_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Lantern_Iron_Detail",
+  "box": [
+   [
+    -482.75961,
+    -1651.9989,
+    -30.79031
+   ],
+   [
+    482.75961,
+    1651.9989,
+    30.79031
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1680,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Lantern_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Lantern_Patina_Detail",
+  "box": [
+   [
+    -476.00012,
+    -1672.0,
+    -190.0
+   ],
+   [
+    476.00012,
+    1672.0,
+    190.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 6480,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Notes_Cloth_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Notes_Cloth_Detail",
+  "box": [
+   [
+    -23.20627,
+    -16.79787,
+    -0.73972
+   ],
+   [
+    23.21075,
+    16.79787,
+    0.74333
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 8272,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Notes_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Notes_Patina_Detail",
+  "box": [
+   [
+    -6.87783,
+    -5.05072,
+    -0.67727
+   ],
+   [
+    6.87863,
+    5.0477,
+    0.6796
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 96,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Order_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Order_Steel_Detail",
+  "box": [
+   [
+    -98.49999,
+    -2.00001,
+    -27.0
+   ],
+   [
+    98.49999,
+    2.00001,
+    27.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 108,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Pier_Lime": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Pier_Lime",
+  "box": [
+   [
+    -801.99994,
+    -39.00007,
+    -147.5
+   ],
+   [
+    801.99994,
+    39.00007,
+    147.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 216,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Portico_Lime": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Portico_Lime",
+  "box": [
+   [
+    -393.0,
+    -97.00003,
+    -147.5
+   ],
+   [
+    393.0,
+    97.00003,
+    147.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 216,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Procedure_Ceramic_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Procedure_Ceramic_Detail",
+  "box": [
+   [
+    -198.44212,
+    -76.15673,
+    -55.03257
+   ],
+   [
+    198.4406,
+    76.15672,
+    55.03257
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 15840,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Procedure_Cloth_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Procedure_Cloth_Detail",
+  "box": [
+   [
+    -722.56964,
+    -90.35776,
+    -105.66698
+   ],
+   [
+    722.56958,
+    90.35526,
+    105.66203
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 18612,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Procedure_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Procedure_Patina",
+  "box": [
+   [
+    -730.5,
+    -27.24995,
+    -100.0
+   ],
+   [
+    730.5,
+    27.24996,
+    100.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1296,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Procedure_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Procedure_Patina_Detail",
+  "box": [
+   [
+    -721.24994,
+    -73.49995,
+    -85.99999
+   ],
+   [
+    721.24994,
+    73.50003,
+    85.99999
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 7548,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Procedure_Steel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Procedure_Steel",
+  "box": [
+   [
+    -110.00001,
+    -22.50001,
+    -2.0
+   ],
+   [
+    110.00001,
+    22.50001,
+    2.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 324,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Procedure_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Procedure_Steel_Detail",
+  "box": [
+   [
+    -79.0,
+    -3.00001,
+    -9.5
+   ],
+   [
+    79.0,
+    3.00001,
+    9.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 648,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Reeds_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Reeds_Ink_Detail",
+  "box": [
+   [
+    -1818.92114,
+    -1272.01257,
+    -46.09441
+   ],
+   [
+    1818.92139,
+    1272.01282,
+    46.08348
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 22800,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Root_Bark_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Root_Bark_Detail",
+  "box": [
+   [
+    -236.43207,
+    -239.0769,
+    -194.00267
+   ],
+   [
+    236.51068,
+    238.89499,
+    193.91669
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 4676,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Rubble_Stone_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Rubble_Stone_Detail",
+  "box": [
+   [
+    -453.88074,
+    -2121.41943,
+    -2.33913
+   ],
+   [
+    453.88071,
+    2121.44434,
+    2.33913
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 44064,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Screen_Iron_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Screen_Iron_Detail",
+  "box": [
+   [
+    -6.45759,
+    -258.2677,
+    -11.6337
+   ],
+   [
+    6.45676,
+    258.2681,
+    11.63366
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1260,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Seals_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Seals_Steel_Detail",
+  "box": [
+   [
+    -674.49976,
+    -2507.5,
+    -39.5
+   ],
+   [
+    674.49976,
+    2507.5,
+    39.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1188,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Sedge_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Sedge_Ink_Detail",
+  "box": [
+   [
+    -2505.04175,
+    -3641.0791,
+    -41.88251
+   ],
+   [
+    2505.0415,
+    3641.0791,
+    41.7178
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 21861,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Slips_Cloth_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Slips_Cloth_Detail",
+  "box": [
+   [
+    -1458.53589,
+    -182.07513,
+    -0.1482
+   ],
+   [
+    1458.54407,
+    182.06818,
+    0.14659
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 7144,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Spurs_Bark_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Spurs_Bark_Detail",
+  "box": [
+   [
+    -189.76485,
+    -189.95097,
+    -98.60709
+   ],
+   [
+    189.73323,
+    190.09637,
+    98.54648
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 2000,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Thicket_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Thicket_Ink_Detail",
+  "box": [
+   [
+    -1801.47205,
+    -2041.47583,
+    -36.46824
+   ],
+   [
+    1801.47205,
+    2041.47595,
+    36.23234
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 19200,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Threshold_Lime": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Threshold_Lime",
+  "box": [
+   [
+    -9.65008,
+    -900.0,
+    -170.5
+   ],
+   [
+    9.65008,
+    900.0,
+    170.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 432,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Threshold_Lime_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Threshold_Lime_Detail",
+  "box": [
+   [
+    -11.50008,
+    -900.0,
+    -6.0
+   ],
+   [
+    11.50008,
+    900.0,
+    6.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 216,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Threshold_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Threshold_Patina",
+  "box": [
+   [
+    -79.50008,
+    -900.0,
+    -21.75
+   ],
+   [
+    79.49994,
+    900.0,
+    21.75
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 648,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Threshold_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Threshold_Patina_Detail",
+  "box": [
+   [
+    -26.00001,
+    -155.5,
+    -28.5
+   ],
+   [
+    26.00001,
+    155.5,
+    28.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 432,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Threshold_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Threshold_Steel_Detail",
+  "box": [
+   [
+    -2085.5,
+    -457.0,
+    -93.625
+   ],
+   [
+    2085.5,
+    457.00015,
+    93.625
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1944,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Threshold_Wood": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Threshold_Wood",
+  "box": [
+   [
+    -24.97502,
+    -165.5,
+    -21.75
+   ],
+   [
+    24.97499,
+    165.5,
+    21.75
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 864,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Threshold_Wood_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Threshold_Wood_Detail",
+  "box": [
+   [
+    -10.50008,
+    -900.0,
+    -2.0
+   ],
+   [
+    10.50008,
+    900.0,
+    2.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 216,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Vents_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Vents_Steel_Detail",
+  "box": [
+   [
+    -1029.5,
+    -2.00009,
+    -12.05
+   ],
+   [
+    1029.5,
+    2.00009,
+    12.05
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 3888,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Arrival_Windbreak_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Windbreak_Ink_Detail",
+  "box": [
+   [
+    -12223.71777,
+    -12150.33887,
+    -964.73157
+   ],
+   [
+    12223.71875,
+    12150.33887,
+    964.73065
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 9880,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Basement_Ceramic_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Ceramic_Detail",
+  "box": [
+   [
+    -1813.0,
+    -554.34949,
+    -2.34939
+   ],
+   [
+    1813.0,
+    554.34949,
+    2.34939
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1536,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Basement_Cloth_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Cloth_Detail",
+  "box": [
+   [
+    -1107.75256,
+    -134.24991,
+    -82.00034
+   ],
+   [
+    1107.75134,
+    134.24991,
+    82.00998
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 8520,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Basement_Lime": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Lime",
+  "box": [
+   [
+    -2309.64966,
+    -1209.65027,
+    -170.99998
+   ],
+   [
+    2309.6499,
+    1209.64978,
+    170.99998
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 2592,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Basement_Lime_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Lime_Detail",
+  "box": [
+   [
+    -2311.5,
+    -1211.50012,
+    -7.0
+   ],
+   [
+    2311.5,
+    1211.50012,
+    7.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1080,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Basement_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Patina",
+  "box": [
+   [
+    -2310.5,
+    -1210.50012,
+    -115.0
+   ],
+   [
+    2310.5,
+    1210.49976,
+    115.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 4536,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Basement_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Patina_Detail",
+  "box": [
+   [
+    -1819.00012,
+    -987.4201,
+    -226.0
+   ],
+   [
+    1819.00012,
+    987.34857,
+    226.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 33760,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Basement_Rubber_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Rubber_Detail",
+  "box": [
+   [
+    -844.95581,
+    -29.00007,
+    -5.99194
+   ],
+   [
+    844.95667,
+    29.00007,
+    5.98968
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1536,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Basement_Steel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Steel",
+  "box": [
+   [
+    -2046.74988,
+    -853.59991,
+    -221.94998
+   ],
+   [
+    2046.74988,
+    853.59998,
+    221.94989
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 7404,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Basement_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Steel_Detail",
+  "box": [
+   [
+    -2275.0,
+    -983.88037,
+    -265.5
+   ],
+   [
+    2275.0,
+    983.89008,
+    265.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 24708,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Basement_Terrazzo": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Terrazzo",
+  "box": [
+   [
+    -2300.01001,
+    -1200.01111,
+    -189.00246
+   ],
+   [
+    2300.00952,
+    1200.01282,
+    189.00336
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1056,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Basement_Wood": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Wood",
+  "box": [
+   [
+    -1631.50012,
+    -891.32513,
+    -229.575
+   ],
+   [
+    1631.5,
+    891.32465,
+    229.57463
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 3720,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Basement_Wood_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Wood_Detail",
+  "box": [
+   [
+    -2310.5,
+    -1210.50012,
+    -51.75
+   ],
+   [
+    2310.5,
+    1210.50012,
+    51.75
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1404,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Clinic_Ceramic_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Ceramic_Detail",
+  "box": [
+   [
+    -1603.0,
+    -798.1745,
+    -9.84936
+   ],
+   [
+    1602.99976,
+    798.1748,
+    9.84936
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 960,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Clinic_Lime": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Lime",
+  "box": [
+   [
+    -2109.67969,
+    -1405.79944,
+    -180.76424
+   ],
+   [
+    2109.68774,
+    1405.79089,
+    180.76056
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 2496,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Clinic_Lime_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Lime_Detail",
+  "box": [
+   [
+    -2111.5,
+    -905.75018,
+    -6.0
+   ],
+   [
+    2111.5,
+    905.75018,
+    6.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 540,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Clinic_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Patina",
+  "box": [
+   [
+    -2111.75,
+    -906.50012,
+    -115.0
+   ],
+   [
+    2111.75,
+    906.49982,
+    115.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1188,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Clinic_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Patina_Detail",
+  "box": [
+   [
+    -2101.02588,
+    -1250.02966,
+    -134.00937
+   ],
+   [
+    2101.02271,
+    1250.02356,
+    134.00871
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 3600,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Clinic_Steel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Steel",
+  "box": [
+   [
+    -318.24994,
+    -539.75006,
+    -12.0
+   ],
+   [
+    318.24997,
+    539.75006,
+    12.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 432,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Clinic_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Steel_Detail",
+  "box": [
+   [
+    -2087.44995,
+    -915.50018,
+    -134.25
+   ],
+   [
+    2087.44995,
+    915.49982,
+    134.25
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 13824,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Clinic_Terrazzo": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Terrazzo",
+  "box": [
+   [
+    -2100.01294,
+    -1407.01355,
+    -57.50507
+   ],
+   [
+    2100.01123,
+    1407.01257,
+    57.50447
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 576,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Clinic_Wood_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Wood_Detail",
+  "box": [
+   [
+    -2110.5,
+    -905.25018,
+    -2.0
+   ],
+   [
+    2110.5,
+    905.25018,
+    2.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 540,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Court_Steel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Court_Steel",
+  "box": [
+   [
+    -785.99908,
+    -3.9992,
+    -84.5
+   ],
+   [
+    785.99908,
+    3.9992,
+    84.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 384,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Court_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Court_Steel_Detail",
+  "box": [
+   [
+    -809.99994,
+    -2.00007,
+    -28.25
+   ],
+   [
+    809.99994,
+    2.00007,
+    28.25
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 216,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Court_Stone": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Court_Stone",
+  "box": [
+   [
+    -316.5,
+    -316.5,
+    -18.0
+   ],
+   [
+    316.5,
+    316.5,
+    18.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 3456,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Duty_Cloth_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Cloth_Detail",
+  "box": [
+   [
+    -1546.00317,
+    -180.75014,
+    -73.01305
+   ],
+   [
+    1546.00171,
+    180.75014,
+    73.01287
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 25380,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Duty_Lime": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Lime",
+  "box": [
+   [
+    -3600.0,
+    -684.82532,
+    -170.0
+   ],
+   [
+    3600.0,
+    684.82507,
+    170.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 2268,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Duty_Lime_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Lime_Detail",
+  "box": [
+   [
+    -3600.0,
+    -685.75031,
+    -6.0
+   ],
+   [
+    3600.0,
+    685.75012,
+    6.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 864,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Duty_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Patina",
+  "box": [
+   [
+    -3600.0,
+    -1621.74988,
+    -115.0
+   ],
+   [
+    3600.0,
+    1621.75,
+    115.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 9720,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Duty_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Patina_Detail",
+  "box": [
+   [
+    -2559.19385,
+    -1575.99988,
+    -86.5
+   ],
+   [
+    2559.1936,
+    1576.0,
+    86.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 14920,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Duty_Steel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Steel",
+  "box": [
+   [
+    -2433.25,
+    -658.00018,
+    -93.5
+   ],
+   [
+    2433.24976,
+    658.00006,
+    93.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 3024,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Duty_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Steel_Detail",
+  "box": [
+   [
+    -2763.50024,
+    -1639.50024,
+    -131.25
+   ],
+   [
+    2763.5,
+    1639.50012,
+    131.25
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 34776,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Duty_Wood": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Wood",
+  "box": [
+   [
+    -2656.0,
+    -1420.34998,
+    -43.0
+   ],
+   [
+    2656.0,
+    1420.34973,
+    43.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 11016,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Duty_Wood_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Wood_Detail",
+  "box": [
+   [
+    -3600.0,
+    -685.25031,
+    -51.75
+   ],
+   [
+    3600.0,
+    685.25012,
+    51.75
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1188,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Ground_Moss": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Ground_Moss",
+  "box": [
+   [
+    -26000.01172,
+    -26000.01562,
+    -310.00171
+   ],
+   [
+    26000.00586,
+    26000.01172,
+    310.00555
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 432,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Ground_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Ground_Patina",
+  "box": [
+   [
+    -526.49969,
+    -3184.75,
+    -217.24998
+   ],
+   [
+    526.50024,
+    3184.75,
+    217.24998
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 5484,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Ground_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Ground_Patina_Detail",
+  "box": [
+   [
+    -534.99976,
+    -2928.75,
+    -186.0
+   ],
+   [
+    535.00024,
+    2928.75,
+    186.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1944,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Ground_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Ground_Steel_Detail",
+  "box": [
+   [
+    -530.99976,
+    -3188.0,
+    -218.24998
+   ],
+   [
+    531.00024,
+    3188.0,
+    218.24998
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 4212,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Ground_Terrazzo": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Ground_Terrazzo",
+  "box": [
+   [
+    -2400.0,
+    -4445.0,
+    -9.0
+   ],
+   [
+    2400.00049,
+    4445.00049,
+    9.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 216,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Ground_Wood": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Ground_Wood",
+  "box": [
+   [
+    -535.70001,
+    -131.50005,
+    -21.75
+   ],
+   [
+    535.70001,
+    131.50005,
+    21.75
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1728,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Inner_Ceramic_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Ceramic_Detail",
+  "box": [
+   [
+    -685.50006,
+    -424.50006,
+    -12.5
+   ],
+   [
+    685.50006,
+    424.50006,
+    12.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 648,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Inner_Cloth": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Cloth",
+  "box": [
+   [
+    -781.06897,
+    -466.00006,
+    -9.2613
+   ],
+   [
+    781.06927,
+    466.00006,
+    9.26964
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1128,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Inner_Cloth_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Cloth_Detail",
+  "box": [
+   [
+    -2954.01489,
+    -561.26117,
+    -86.00967
+   ],
+   [
+    2953.99927,
+    561.26123,
+    85.9943
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 6180,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Inner_Lime": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Lime",
+  "box": [
+   [
+    -3600.0,
+    -669.82532,
+    -170.0
+   ],
+   [
+    3600.0,
+    669.82507,
+    170.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 2700,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Inner_Lime_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Lime_Detail",
+  "box": [
+   [
+    -3600.0,
+    -670.75031,
+    -6.0
+   ],
+   [
+    3600.0,
+    670.75006,
+    6.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 864,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Inner_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Patina",
+  "box": [
+   [
+    -3600.0,
+    -736.75031,
+    -115.0
+   ],
+   [
+    3600.0,
+    736.75006,
+    115.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 11820,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Inner_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Patina_Detail",
+  "box": [
+   [
+    -3355.5,
+    -727.00031,
+    -105.74795
+   ],
+   [
+    3355.5,
+    727.06573,
+    105.70219
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 17241,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Inner_Rubber_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Rubber_Detail",
+  "box": [
+   [
+    -789.00958,
+    -470.00006,
+    -5.99131
+   ],
+   [
+    788.96271,
+    470.00006,
+    5.99217
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 2736,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Inner_Steel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Steel",
+  "box": [
+   [
+    -2391.25,
+    -400.50021,
+    -12.0
+   ],
+   [
+    2391.25,
+    400.50009,
+    12.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1080,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Inner_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Steel_Detail",
+  "box": [
+   [
+    -3357.0,
+    -723.89032,
+    -131.25
+   ],
+   [
+    3357.0,
+    723.88025,
+    131.25
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 35838,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Inner_Wood": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Wood",
+  "box": [
+   [
+    -3365.5,
+    -676.56683,
+    -21.75
+   ],
+   [
+    3365.49976,
+    676.4762,
+    21.75
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 9504,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Inner_Wood_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Wood_Detail",
+  "box": [
+   [
+    -3600.0,
+    -670.25031,
+    -2.0
+   ],
+   [
+    3600.0,
+    670.25006,
+    2.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 864,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Lobby_Ceramic_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Ceramic_Detail",
+  "box": [
+   [
+    -3058.0,
+    -1243.34949,
+    -182.34929
+   ],
+   [
+    3058.0,
+    1243.34949,
+    182.34929
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 8064,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Lobby_Cloth_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Cloth_Detail",
+  "box": [
+   [
+    -23.50266,
+    -15.5,
+    -1.21282
+   ],
+   [
+    23.49763,
+    15.5,
+    1.21824
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 8460,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Lobby_Lime": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Lime",
+  "box": [
+   [
+    -3600.00024,
+    -1700.00037,
+    -10.0
+   ],
+   [
+    3600.00024,
+    1700.00037,
+    10.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 108,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Lobby_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Patina",
+  "box": [
+   [
+    -253.49998,
+    -49.00002,
+    -3.0
+   ],
+   [
+    253.49998,
+    49.00002,
+    3.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 108,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Lobby_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Patina_Detail",
+  "box": [
+   [
+    -3064.0,
+    -1247.00024,
+    -337.5
+   ],
+   [
+    3064.0,
+    1247.00024,
+    337.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 30708,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Lobby_Steel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Steel",
+  "box": [
+   [
+    -401.5451,
+    -202.20081,
+    -211.95508
+   ],
+   [
+    401.54474,
+    202.20073,
+    211.9567
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 864,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Lobby_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Steel_Detail",
+  "box": [
+   [
+    -1259.63501,
+    -250.00005,
+    -171.22501
+   ],
+   [
+    1259.63501,
+    249.99995,
+    171.22501
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 2808,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Lobby_Terrazzo": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Terrazzo",
+  "box": [
+   [
+    -3600.01001,
+    -1700.01538,
+    -180.00536
+   ],
+   [
+    3600.0127,
+    1700.01392,
+    180.00417
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1152,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Lobby_Wood": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Wood",
+  "box": [
+   [
+    -1328.0896,
+    -242.82491,
+    -229.575
+   ],
+   [
+    1328.08777,
+    242.82863,
+    229.57875
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1080,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Lobby_Wood_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Wood_Detail",
+  "box": [
+   [
+    -76.95,
+    -2.00001,
+    -30.5
+   ],
+   [
+    76.95,
+    2.00001,
+    30.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 324,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Main_Lime": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Lime",
+  "box": [
+   [
+    -3609.69141,
+    -2050.79175,
+    -1080.0177
+   ],
+   [
+    3609.68457,
+    2050.80103,
+    1080.01794
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 30336,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Main_Lime_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Lime_Detail",
+  "box": [
+   [
+    -3611.5,
+    -1705.75024,
+    -905.99994
+   ],
+   [
+    3611.5,
+    1705.75024,
+    905.99994
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1728,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Main_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Patina",
+  "box": [
+   [
+    -3610.5,
+    -1706.50037,
+    -907.0
+   ],
+   [
+    3610.5,
+    1706.50037,
+    907.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 2700,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Main_Steel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Steel",
+  "box": [
+   [
+    -3013.0,
+    -13.50026,
+    -12.0
+   ],
+   [
+    3013.0,
+    13.50026,
+    12.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 648,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Main_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Steel_Detail",
+  "box": [
+   [
+    -3576.8999,
+    -2059.0,
+    -1043.75
+   ],
+   [
+    3576.8999,
+    2059.00024,
+    1043.75
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 61740,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Main_Stone": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Stone",
+  "box": [
+   [
+    -3650.00024,
+    -1750.00037,
+    -731.74994
+   ],
+   [
+    3650.00024,
+    1750.00037,
+    731.74994
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 540,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Main_Terrazzo": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Terrazzo",
+  "box": [
+   [
+    -3600.01318,
+    -1714.01599,
+    -957.50122
+   ],
+   [
+    3600.01367,
+    1714.01587,
+    957.5022
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 9552,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Main_Wood_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Wood_Detail",
+  "box": [
+   [
+    -3610.5,
+    -1705.25024,
+    -901.99994
+   ],
+   [
+    3610.5,
+    1705.25024,
+    901.99994
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1728,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Porter_Lime": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Lime",
+  "box": [
+   [
+    -259.67673,
+    -235.62534,
+    -159.01607
+   ],
+   [
+    259.66354,
+    235.62411,
+    159.00458
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 768,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Porter_Lime_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Lime_Detail",
+  "box": [
+   [
+    -261.50003,
+    -230.75002,
+    -6.0
+   ],
+   [
+    261.50003,
+    230.75002,
+    6.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 432,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Porter_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Patina",
+  "box": [
+   [
+    -261.75,
+    -230.25003,
+    -115.0
+   ],
+   [
+    261.75,
+    230.25002,
+    115.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 864,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Porter_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Patina_Detail",
+  "box": [
+   [
+    -251.01514,
+    -190.27682,
+    -86.00932
+   ],
+   [
+    251.01326,
+    190.27075,
+    86.01005
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1864,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Porter_Steel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Steel",
+  "box": [
+   [
+    -13.50001,
+    -84.5,
+    -12.0
+   ],
+   [
+    13.50001,
+    84.5,
+    12.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 216,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Porter_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Steel_Detail",
+  "box": [
+   [
+    -253.45,
+    -211.25002,
+    -113.74999
+   ],
+   [
+    253.44997,
+    211.25,
+    113.74999
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 3564,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Porter_Terrazzo": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Terrazzo",
+  "box": [
+   [
+    -250.01135,
+    -232.01482,
+    -57.50451
+   ],
+   [
+    250.01027,
+    232.01302,
+    57.50535
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 144,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Porter_Wood": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Wood",
+  "box": [
+   [
+    -79.0,
+    -38.00001,
+    -41.75
+   ],
+   [
+    79.0,
+    38.00001,
+    41.75
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 648,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Porter_Wood_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Wood_Detail",
+  "box": [
+   [
+    -260.50003,
+    -230.25003,
+    -51.75
+   ],
+   [
+    260.50003,
+    230.25002,
+    51.75
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 756,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Treatment_Ceramic_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Ceramic_Detail",
+  "box": [
+   [
+    -738.91461,
+    -84.61034,
+    -60.25
+   ],
+   [
+    738.93658,
+    84.61033,
+    60.25
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 25068,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Treatment_Cloth_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Cloth_Detail",
+  "box": [
+   [
+    -960.27393,
+    -832.50006,
+    -118.09383
+   ],
+   [
+    960.27234,
+    832.50006,
+    117.97495
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 17812,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Treatment_Lime": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Lime",
+  "box": [
+   [
+    -1615.0,
+    -573.32501,
+    -170.5
+   ],
+   [
+    1615.0,
+    573.32513,
+    170.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1944,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Treatment_Lime_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Lime_Detail",
+  "box": [
+   [
+    -1615.0,
+    -574.25,
+    -6.0
+   ],
+   [
+    1615.0,
+    574.25012,
+    6.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 756,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Treatment_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Patina",
+  "box": [
+   [
+    -1615.0,
+    -869.75,
+    -115.0
+   ],
+   [
+    1615.0,
+    869.75012,
+    115.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 4536,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Treatment_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Patina_Detail",
+  "box": [
+   [
+    -1408.24988,
+    -836.56165,
+    -124.24795
+   ],
+   [
+    1408.25,
+    836.50012,
+    124.20574
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 16140,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Treatment_Rubber_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Rubber_Detail",
+  "box": [
+   [
+    -49.99653,
+    -29.0,
+    -5.99053
+   ],
+   [
+    49.95219,
+    29.0,
+    5.991
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 456,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Treatment_Steel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Steel",
+  "box": [
+   [
+    -1372.99988,
+    -745.75006,
+    -93.5
+   ],
+   [
+    1373.0,
+    745.75012,
+    93.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 2544,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Treatment_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Steel_Detail",
+  "box": [
+   [
+    -1400.24988,
+    -832.88055,
+    -131.25
+   ],
+   [
+    1400.25,
+    832.89014,
+    131.25
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 20220,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Treatment_Wood": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Wood",
+  "box": [
+   [
+    -543.25006,
+    -725.34991,
+    -43.0
+   ],
+   [
+    543.25006,
+    725.34991,
+    43.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1512,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Treatment_Wood_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Wood_Detail",
+  "box": [
+   [
+    -1615.0,
+    -573.74994,
+    -51.75
+   ],
+   [
+    1615.0,
+    573.75012,
+    51.75
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1080,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Works_Cloth_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Cloth_Detail",
+  "box": [
+   [
+    -703.55048,
+    -1102.44995,
+    -104.9448
+   ],
+   [
+    703.57129,
+    1102.44983,
+    104.91396
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 19552,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Works_Lime": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Lime",
+  "box": [
+   [
+    -2300.0,
+    -764.8252,
+    -170.5
+   ],
+   [
+    2300.0,
+    764.82495,
+    170.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1944,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Works_Lime_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Lime_Detail",
+  "box": [
+   [
+    -2300.0,
+    -765.75018,
+    -6.0
+   ],
+   [
+    2300.0,
+    765.74988,
+    6.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 756,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Works_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Patina",
+  "box": [
+   [
+    -2300.0,
+    -1181.25012,
+    -115.0
+   ],
+   [
+    2300.0,
+    1181.24988,
+    115.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 4428,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Works_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Patina_Detail",
+  "box": [
+   [
+    -435.0,
+    -2.00004,
+    -85.99999
+   ],
+   [
+    435.0,
+    2.00004,
+    85.99999
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 15552,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Works_Steel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Steel",
+  "box": [
+   [
+    -1705.25,
+    -981.75006,
+    -93.5
+   ],
+   [
+    1705.25,
+    981.74994,
+    93.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 2160,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Works_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Steel_Detail",
+  "box": [
+   [
+    -1703.25,
+    -958.50006,
+    -131.25
+   ],
+   [
+    1703.25,
+    958.49994,
+    131.25
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 6588,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Works_Wood": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Wood",
+  "box": [
+   [
+    -240.5,
+    -38.00002,
+    -41.75
+   ],
+   [
+    240.5,
+    38.00002,
+    41.75
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 648,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Works_Wood_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Wood_Detail",
+  "box": [
+   [
+    -2300.0,
+    -1052.49988,
+    -51.75
+   ],
+   [
+    2300.0,
+    1052.49988,
+    51.75
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1080,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Workshop_Ceramic_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Ceramic_Detail",
+  "box": [
+   [
+    -1603.0,
+    -798.17444,
+    -9.8494
+   ],
+   [
+    1602.99976,
+    798.17511,
+    9.8494
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 960,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Workshop_Lime": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Lime",
+  "box": [
+   [
+    -2309.68994,
+    -1555.7981,
+    -180.7673
+   ],
+   [
+    2309.68213,
+    1555.79016,
+    180.76231
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 2496,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Workshop_Lime_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Lime_Detail",
+  "box": [
+   [
+    -2311.5,
+    -1205.75024,
+    -6.0
+   ],
+   [
+    2311.5,
+    1205.75024,
+    6.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 540,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Workshop_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Patina",
+  "box": [
+   [
+    -2311.75,
+    -1206.50012,
+    -115.0
+   ],
+   [
+    2311.75024,
+    1206.50012,
+    115.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1188,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Workshop_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Patina_Detail",
+  "box": [
+   [
+    -2301.02197,
+    -1400.026,
+    -134.01013
+   ],
+   [
+    2301.02368,
+    1400.02844,
+    134.01024
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 3600,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Workshop_Steel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Steel",
+  "box": [
+   [
+    -318.25006,
+    -689.75,
+    -12.0
+   ],
+   [
+    318.25006,
+    689.75,
+    12.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 432,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Workshop_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Steel_Detail",
+  "box": [
+   [
+    -2303.44995,
+    -1215.50012,
+    -134.25
+   ],
+   [
+    2303.44971,
+    1215.50012,
+    134.25
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 13824,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Workshop_Terrazzo": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Terrazzo",
+  "box": [
+   [
+    -2300.01074,
+    -1557.01233,
+    -57.50358
+   ],
+   [
+    2300.01147,
+    1557.0094,
+    57.5037
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 720,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Campus_Workshop_Wood_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Wood_Detail",
+  "box": [
+   [
+    -2310.5,
+    -1205.25012,
+    -2.0
+   ],
+   [
+    2310.5,
+    1205.25012,
+    2.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 540,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_GS_Fig_Boughs_Bark_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GS_Fig_Boughs_Bark_Detail",
+  "box": [
+   [
+    -539.85822,
+    -549.76007,
+    -370.29303
+   ],
+   [
+    539.77692,
+    549.99548,
+    370.29578
+   ]
+  ],
+  "instances": 27,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 3416,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_GS_Fig_Crown00_Leaves_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GS_Fig_Crown00_Leaves_Detail",
+  "box": [
+   [
+    -461.11893,
+    -423.69565,
+    -344.18616
+   ],
+   [
+    461.11893,
+    423.69568,
+    344.2063
+   ]
+  ],
+  "instances": 27,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 28728,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_GS_Fig_Crown01_Leaves_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GS_Fig_Crown01_Leaves_Detail",
+  "box": [
+   [
+    -611.33453,
+    -450.9216,
+    -343.28256
+   ],
+   [
+    611.33447,
+    450.92157,
+    343.03769
+   ]
+  ],
+  "instances": 27,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 28728,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_GS_Fig_Crown02_Leaves_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GS_Fig_Crown02_Leaves_Detail",
+  "box": [
+   [
+    -479.75858,
+    -520.90436,
+    -275.78363
+   ],
+   [
+    479.75861,
+    520.9043,
+    275.73999
+   ]
+  ],
+  "instances": 27,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 25992,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_GS_Fig_Crown03_Leaves_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GS_Fig_Crown03_Leaves_Detail",
+  "box": [
+   [
+    -576.98547,
+    -583.23199,
+    -315.41809
+   ],
+   [
+    576.98541,
+    583.23193,
+    315.48596
+   ]
+  ],
+  "instances": 27,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 24624,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_GS_Fig_Trunk_Bark": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GS_Fig_Trunk_Bark",
+  "box": [
+   [
+    -172.52409,
+    -178.00719,
+    -244.19449
+   ],
+   [
+    172.36629,
+    178.16487,
+    244.17361
+   ]
+  ],
+  "instances": 27,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 4992,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_GateArt_Bracken_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GateArt_Bracken_Ink_Detail",
+  "box": [
+   [
+    -761.21204,
+    -158.50336,
+    -121.19609
+   ],
+   [
+    761.21204,
+    158.50336,
+    121.15688
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 80640,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_GateArt_Bracken_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GateArt_Bracken_Patina_Detail",
+  "box": [
+   [
+    -746.53369,
+    -142.52669,
+    -114.91627
+   ],
+   [
+    746.51758,
+    142.52678,
+    114.93456
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 38730,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_GateArt_Fittings_Lime_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GateArt_Fittings_Lime_Detail",
+  "box": [
+   [
+    -236.42035,
+    -242.40965,
+    -218.42644
+   ],
+   [
+    236.43837,
+    242.40761,
+    218.42644
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 46740,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_GateArt_Garden_Lime_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GateArt_Garden_Lime_Detail",
+  "box": [
+   [
+    -318.99997,
+    -318.99997,
+    -10.5
+   ],
+   [
+    318.99997,
+    318.99997,
+    10.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 3488,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_GateArt_Leaves_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GateArt_Leaves_Ink_Detail",
+  "box": [
+   [
+    -293.84616,
+    -296.44736,
+    -14.3614
+   ],
+   [
+    293.84619,
+    296.44739,
+    14.2613
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 2592,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Couch_Steel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Couch_Steel",
+  "box": [
+   [
+    -41.00001,
+    -132.57071,
+    -49.51793
+   ],
+   [
+    41.00001,
+    132.49953,
+    49.44674
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 216,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Fittings_Nickel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Fittings_Nickel_Detail",
+  "box": [
+   [
+    -227.56911,
+    -59.07278,
+    -34.77737
+   ],
+   [
+    227.56784,
+    59.05111,
+    34.77343
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1920,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Fittings_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Fittings_Patina_Detail",
+  "box": [
+   [
+    -2312.79956,
+    -3043.71826,
+    -168.51016
+   ],
+   [
+    2312.802,
+    3043.68945,
+    168.50845
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 44760,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Fittings_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Fittings_Steel_Detail",
+  "box": [
+   [
+    -1888.09985,
+    -477.55002,
+    -167.5
+   ],
+   [
+    1888.09937,
+    477.55014,
+    167.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 5040,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Glaze_Ceramic_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Glaze_Ceramic_Detail",
+  "box": [
+   [
+    -1915.36499,
+    -560.55011,
+    -153.75
+   ],
+   [
+    1915.36511,
+    560.55017,
+    153.75
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 139776,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Glaze_Lime_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Glaze_Lime_Detail",
+  "box": [
+   [
+    -1594.17993,
+    -236.16013,
+    -153.72653
+   ],
+   [
+    1594.18005,
+    236.16013,
+    153.72653
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 52528,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Glaze_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Glaze_Patina_Detail",
+  "box": [
+   [
+    -1918.99988,
+    -236.17509,
+    -113.0
+   ],
+   [
+    1918.99988,
+    236.17516,
+    113.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 44496,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Glaze_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Glaze_Steel_Detail",
+  "box": [
+   [
+    -1767.0,
+    -78.00015,
+    -4.0
+   ],
+   [
+    1767.0,
+    78.00015,
+    4.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 864,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Linens_Cloth_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Linens_Cloth_Detail",
+  "box": [
+   [
+    -167.57693,
+    -80.40086,
+    -47.34592
+   ],
+   [
+    167.56743,
+    80.40852,
+    47.3447
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 4512,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Linens_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Linens_Patina_Detail",
+  "box": [
+   [
+    -58.5,
+    -29.0,
+    -3.0
+   ],
+   [
+    58.5,
+    29.0,
+    3.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 216,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Operating_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Operating_Patina",
+  "box": [
+   [
+    -41.0,
+    -51.0,
+    -40.0
+   ],
+   [
+    41.0,
+    51.0,
+    40.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 216,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Operating_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Operating_Patina_Detail",
+  "box": [
+   [
+    -192.0,
+    -6.25002,
+    -90.48682
+   ],
+   [
+    192.0,
+    6.25002,
+    90.48682
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 2268,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Operating_Steel": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Operating_Steel",
+  "box": [
+   [
+    -43.5,
+    -59.5,
+    -38.75
+   ],
+   [
+    43.5,
+    59.5,
+    38.75
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 216,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Runner_Ceramic_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Runner_Ceramic_Detail",
+  "box": [
+   [
+    -15.5,
+    -3.0,
+    -22.0
+   ],
+   [
+    15.5,
+    3.0,
+    22.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 216,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Runner_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Runner_Patina_Detail",
+  "box": [
+   [
+    -13.5,
+    -2.0,
+    -16.5
+   ],
+   [
+    13.5,
+    2.0,
+    16.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 864,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Runner_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Runner_Steel_Detail",
+  "box": [
+   [
+    -212.75,
+    -21.75002,
+    -37.0
+   ],
+   [
+    212.75,
+    21.75002,
+    37.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 432,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_SideDoors_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_SideDoors_Patina",
+  "box": [
+   [
+    -4232.55371,
+    -339.13388,
+    -106.49999
+   ],
+   [
+    4232.49805,
+    339.12592,
+    106.49999
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 648,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_SideDoors_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_SideDoors_Patina_Detail",
+  "box": [
+   [
+    -4230.95264,
+    -331.38516,
+    -92.49999
+   ],
+   [
+    4230.89307,
+    331.37653,
+    92.49999
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 7776,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_SideDoors_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_SideDoors_Steel_Detail",
+  "box": [
+   [
+    -4234.83252,
+    -337.57944,
+    -13.0
+   ],
+   [
+    4234.7915,
+    337.57367,
+    13.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 2592,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Struts_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Struts_Steel_Detail",
+  "box": [
+   [
+    -52.87679,
+    -17.87679,
+    -14.5
+   ],
+   [
+    52.87679,
+    17.87679,
+    14.5
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 384,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Waiting_Cloth": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Waiting_Cloth",
+  "box": [
+   [
+    -1271.92664,
+    -184.90703,
+    -30.84234
+   ],
+   [
+    1271.94641,
+    184.85724,
+    30.64929
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1128,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Waiting_Cloth_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Waiting_Cloth_Detail",
+  "box": [
+   [
+    -1804.44617,
+    -446.23254,
+    -57.30523
+   ],
+   [
+    1804.44019,
+    446.22562,
+    57.29591
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 34404,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Waiting_Lime": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Waiting_Lime",
+  "box": [
+   [
+    -167.0,
+    -29.50001,
+    -49.0
+   ],
+   [
+    167.0,
+    29.50001,
+    49.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 108,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Waiting_Patina": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Waiting_Patina",
+  "box": [
+   [
+    -363.49997,
+    -481.25003,
+    -163.25
+   ],
+   [
+    363.50003,
+    481.25003,
+    163.25
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1080,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Waiting_Patina_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Waiting_Patina_Detail",
+  "box": [
+   [
+    -363.99994,
+    -484.0,
+    -142.0
+   ],
+   [
+    364.00003,
+    484.0,
+    142.0
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 3600,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Waiting_Steel_Detail": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Waiting_Steel_Detail",
+  "box": [
+   [
+    -423.50006,
+    -478.5,
+    -131.8125
+   ],
+   [
+    423.50006,
+    478.5,
+    131.8125
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 3456,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_Opening_Waiting_Wood": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Waiting_Wood",
+  "box": [
+   [
+    -373.99997,
+    -493.625,
+    -31.25
+   ],
+   [
+    374.00003,
+    493.625,
+    31.25
+   ]
+  ],
+  "instances": 1,
+  "reference": "Art15/Models/Game.blend",
+  "turn": false,
+  "before": 1836,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": null
+ },
+ "SM_CH_Arrival_Stone_B01": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Gate/Arrival_B01/SM_CH_Arrival_Stone_B01",
+  "box": [
+   [
+    -1818.5,
+    -3777.5,
+    -189.75
+   ],
+   [
+    1818.5,
+    3777.5,
+    189.75
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 60,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "6411616783fc85ac8d0af78e20f73ac4cdc36da3c73c579cace15fcf3af14269"
+ },
+ "SM_CH_Beam": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_Beam",
+  "box": [
+   [
+    -309.10001,
+    -23.85003,
+    -24.64999
+   ],
+   [
+    309.10001,
+    23.85003,
+    31.25
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 6480,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "2bd1a0f5d15da7998684a1a1f31747818f1e660e3a3dd2dd64dd4e4fc61ba5f8"
+ },
+ "SM_CH_Chain": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_Chain",
+  "box": [
+   [
+    -153.52725,
+    -56.59874,
+    8e-05
+   ],
+   [
+    4.70526,
+    5.9936,
+    7.18135
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 13200,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "13f45d6a0d8b0998789be7312b82f8dd19814957ed58e17395851d3610cc2c1d"
+ },
+ "SM_CH_Evidence": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_Evidence",
+  "box": [
+   [
+    -21.00469,
+    -7.66219,
+    -30.36434
+   ],
+   [
+    20.98372,
+    6.1,
+    30.62755
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 63748,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "52ce1b0bab30b91f39a5a1de2ec6561431bc8ae7a454c4fdb1ce7566150e6bed"
+ },
+ "SM_CH_LeafA": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_LeafA",
+  "box": [
+   [
+    -149.2038,
+    -6.18847,
+    10.6
+   ],
+   [
+    6.18847,
+    233.14366,
+    283.55292
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 105076,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "cdaec157929dd82462eb2e03ecbe4cd5b4a439fb826e28405bdab01431e967cc"
+ },
+ "SM_CH_LeafB": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_LeafB",
+  "box": [
+   [
+    -6.18847,
+    -6.18847,
+    10.6
+   ],
+   [
+    149.20386,
+    233.1436,
+    283.55292
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 105076,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "eda08dca9f2d49a2a66526c4aa220c2de2e4dc41abb9e4d8de7f97d688a75c35"
+ },
+ "SM_CH_Mounts": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_Mounts",
+  "box": [
+   [
+    -311.45001,
+    -40.95003,
+    52.0
+   ],
+   [
+    311.45001,
+    -14.64997,
+    222.79999
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 3920,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "b9194f4f0332d3ef25a97cf69020778bfbf3924370a03ca07360f073ae4485b9"
+ },
+ "SM_CH_Padlock": {
+  "original": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_Padlock",
+  "box": [
+   [
+    -16.22219,
+    -2.64247,
+    0.0
+   ],
+   [
+    1.41991,
+    12.15403,
+    6.7
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 3568,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "d617dd4518a7e6ded295a0666ab1659e254319f01d68d11f5e6d81ab0ece68da"
+ },
+ "SM_Opening_Banks_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Banks_Ink_Detail",
+  "box": [
+   [
+    -534.23535,
+    -2467.80566,
+    -27.99398
+   ],
+   [
+    534.23535,
+    2467.80566,
+    27.99398
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 9720,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "2cc29b6a5d5bcc3c7929b9e4d9275925e38d4233a1b52e4b2adee0fd3e0919cf"
+ },
+ "SM_Opening_Cracks_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Cracks_Ink_Detail",
+  "box": [
+   [
+    -37.32316,
+    -125.98901,
+    -42.8426
+   ],
+   [
+    37.32316,
+    125.98901,
+    42.8426
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 116,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "ef316adf9239d65c6bd22a0a679839baca672e9df178693c53caf403632f0c30"
+ },
+ "SM_Opening_Fittings_Glow_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Fittings_Glow_Detail",
+  "box": [
+   [
+    -1752.59998,
+    -362.60806,
+    -55.95785
+   ],
+   [
+    1752.59998,
+    362.60806,
+    55.95785
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 1056,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "3f4075b1ee0a9877ee8f3ffd7e2a6427f560d5247b57b700a841554bf5a511a5"
+ },
+ "SM_Opening_Fittings_Ink_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Fittings_Ink_Detail",
+  "box": [
+   [
+    -229.3223,
+    -60.82229,
+    -36.85724
+   ],
+   [
+    229.3223,
+    60.82229,
+    36.85724
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 480,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "95dfd24ef65d9c4176f01931de270aab66d1d1e308e14f317fff2f096cbb3cdb"
+ },
+ "SM_Opening_Flashes_Film_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Flashes_Film_Detail",
+  "box": [
+   [
+    -1550.60364,
+    -200.61353,
+    -0.064
+   ],
+   [
+    1550.60364,
+    200.61353,
+    0.064
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 1235,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "418bc7b7b180ad632f18928f82077451273d42177c29b6c77ee7d241e5967443"
+ },
+ "SM_Opening_Glaze_Glow_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Glaze_Glow_Detail",
+  "box": [
+   [
+    -3.0,
+    -87.0,
+    -88.0
+   ],
+   [
+    3.0,
+    87.0,
+    88.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 24,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "63b3fb0ac3b13c9acf510974cfbd4f2ce65bfed7b3379ef14e41c752b17d39df"
+ },
+ "SM_Opening_Operating_Contact_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Operating_Contact_Detail",
+  "box": [
+   [
+    -92.0,
+    -153.5,
+    0.0
+   ],
+   [
+    92.0,
+    153.5,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 2,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "20a915eebdd8c0ce230f456bd568abf61a81966b5ed9c54b80e20d6eb5f2d00a"
+ },
+ "SM_Opening_Runner_Letters_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Runner_Letters_Detail",
+  "box": [
+   [
+    -78.5,
+    0.0,
+    -19.0
+   ],
+   [
+    78.5,
+    0.0,
+    19.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 2,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "db72129c5d328a9ff405de3ddc6ec7d6bf2df462d3a064190b1341372607b92e"
+ },
+ "SM_Opening_Shutter_Patina": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Shutter_Patina",
+  "box": [
+   [
+    -100.5,
+    -16.5,
+    -107.5
+   ],
+   [
+    100.5,
+    16.5,
+    107.5
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 300,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "c97adad76741cc851a46ff0c311a8571445b88ab705f9ba14fd9dd10d567b569"
+ },
+ "SM_Opening_SideDoors_Glass_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_SideDoors_Glass_Detail",
+  "box": [
+   [
+    -4229.95947,
+    -329.88968,
+    -31.5
+   ],
+   [
+    4229.95947,
+    329.88968,
+    31.5
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 144,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "a0bdd3bc7451c4561eda8f24341caf667c1d6f068c3503cf1303a5a3bb74cf30"
+ },
+ "SM_Opening_Waiting_Contact_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Waiting_Contact_Detail",
+  "box": [
+   [
+    -1871.0,
+    -314.0,
+    0.0
+   ],
+   [
+    1871.0,
+    314.0,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 14,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "6b8e6d582524674001aa94f9a900bf91e5b9ed8e77605aa855eee6b17d1276a1"
+ },
+ "SM_Opening_Waiting_Letters_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Waiting_Letters_Detail",
+  "box": [
+   [
+    -318.14999,
+    -220.14999,
+    -29.3125
+   ],
+   [
+    318.14999,
+    220.14999,
+    29.3125
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 6,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "e6cda9786adbbda0fe7dccde5b2efcdc604cbdaf69bd56993565abef503e1dc4"
+ },
+ "SM_Campus_Basement_Contact_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Basement_Contact_Detail",
+  "box": [
+   [
+    -1673.0,
+    -453.75,
+    0.0
+   ],
+   [
+    1673.0,
+    453.75,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 14,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "9c219329e2709307fb9714bf2d380ec92f9deeec436e7710354dfca417c43935"
+ },
+ "SM_Campus_Basement_Letters_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Basement_Letters_Detail",
+  "box": [
+   [
+    -1750.0,
+    -774.79999,
+    -169.75
+   ],
+   [
+    1750.0,
+    774.79999,
+    169.75
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 26,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "9e6219ccf4674b7669f97401ecc733f5b0ccecbd50105e90c719ad2cb51a20d7"
+ },
+ "SM_Campus_Clinic_Letters_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Clinic_Letters_Detail",
+  "box": [
+   [
+    -271.60001,
+    -481.60001,
+    -12.5
+   ],
+   [
+    271.60001,
+    481.60001,
+    12.5
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 8,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "213598882e9a8e40941ca8fb0bb96511a29392c8a9188b6dc4eea092bec2b625"
+ },
+ "SM_Campus_Clinic_Pane": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Clinic_Pane",
+  "box": [
+   [
+    -2084.0,
+    -1.5,
+    -90.5
+   ],
+   [
+    2084.0,
+    1.5,
+    90.5
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 120,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "cb3a2a935bd5bb479c6034e797f093839bf9dfe1df64458ceba2dfe9ef9883b1"
+ },
+ "SM_Campus_Court_Letters_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Court_Letters_Detail",
+  "box": [
+   [
+    -809.0,
+    0.0,
+    -27.25
+   ],
+   [
+    809.0,
+    0.0,
+    27.25
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 4,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "280ea64abce5b98b344f439ba4b917e198fa2eb104e62ce6a9ab75d2b8e2d363"
+ },
+ "SM_Campus_Duty_Contact_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Duty_Contact_Detail",
+  "box": [
+   [
+    -2697.5,
+    -1622.75,
+    0.0
+   ],
+   [
+    2697.5,
+    1622.75,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 28,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "058c305d329610b4c88b05a9c5a71290cd4764c6dbbe07207b0f87f4abd7b948"
+ },
+ "SM_Campus_Duty_Letters_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Duty_Letters_Detail",
+  "box": [
+   [
+    -2732.0,
+    -1635.30005,
+    -47.75
+   ],
+   [
+    2732.0,
+    1635.30005,
+    47.75
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 52,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "0442050595d7979b4db12c2b3640922f80565d733e22bd5432c66d3efc5544ad"
+ },
+ "SM_Campus_Ground_Contact_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Ground_Contact_Detail",
+  "box": [
+   [
+    -562.5,
+    -164.5,
+    0.0
+   ],
+   [
+    562.5,
+    164.5,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 4,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "d95be8d1ddf8a3b54c903409314ae6db0a63c12701668b2e3559f93aa149af05"
+ },
+ "SM_Campus_Inner_Contact_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Inner_Contact_Detail",
+  "box": [
+   [
+    -3398.5,
+    -697.0,
+    0.0
+   ],
+   [
+    3398.5,
+    697.0,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 34,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "198fdfaeee021893848718c83e93744907cfd8f81faf55bd5d212d99f5dad5ee"
+ },
+ "SM_Campus_Inner_Letters_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Inner_Letters_Detail",
+  "box": [
+   [
+    -2952.6001,
+    -655.5,
+    -88.0
+   ],
+   [
+    2952.6001,
+    655.5,
+    88.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 44,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "c3b344d38b7c55d1a4541a224d7177f6dea993fcd21a588b89d76dc808f64b5a"
+ },
+ "SM_Campus_Lobby_Contact_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Lobby_Contact_Detail",
+  "box": [
+   [
+    -306.5,
+    -79.0,
+    0.0
+   ],
+   [
+    306.5,
+    79.0,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 2,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "ed926f9ba9edd75ef9871c0a726769b26bb438c5f27209ed9b4ba5e295401a03"
+ },
+ "SM_Campus_Lobby_Letters_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Lobby_Letters_Detail",
+  "box": [
+   [
+    -831.15002,
+    -59.0,
+    -87.0625
+   ],
+   [
+    831.15002,
+    59.0,
+    87.0625
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 4,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "cdde5a13f4f10e550794a9470a4b92cb4d2e815c82bc71ba313acafb067f1eb2"
+ },
+ "SM_Campus_Main_Letters_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Main_Letters_Detail",
+  "box": [
+   [
+    -2930.0,
+    -357.20001,
+    -57.625
+   ],
+   [
+    2930.0,
+    357.20001,
+    57.625
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 12,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "71325c8ee0c50e00025f0c2aa0c31e23e34441b03c8b2adfbaacdda74a1fa9ff"
+ },
+ "SM_Campus_Main_Pane": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Main_Pane",
+  "box": [
+   [
+    -3584.0,
+    -1701.5,
+    -1000.0
+   ],
+   [
+    3584.0,
+    1701.5,
+    1000.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 2376,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "8bf4b154c45e4597b651d63d936b07df4b6df8d90b1ac429b42b0f5d47555b47"
+ },
+ "SM_Campus_Porter_Contact_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Porter_Contact_Detail",
+  "box": [
+   [
+    -129.0,
+    -65.5,
+    0.0
+   ],
+   [
+    129.0,
+    65.5,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 2,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "2e59c3556cd662fc887d4c449193966446222205efa13f35ac528735948045ae"
+ },
+ "SM_Campus_Porter_Pane": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Porter_Pane",
+  "box": [
+   [
+    -234.0,
+    -1.5,
+    -70.0
+   ],
+   [
+    234.0,
+    1.5,
+    70.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 24,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "8270f5ef7d39d4718f9596c747a929375f85916ec7ac39b263cc0f00de893a77"
+ },
+ "SM_Campus_Treatment_Contact_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Treatment_Contact_Detail",
+  "box": [
+   [
+    -1464.75,
+    -841.25,
+    0.0
+   ],
+   [
+    1464.75,
+    841.25,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 10,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "9ca15954874a26f8574bb92cab4eee38a51c6bc1d3ded1083430aa09da47a6b4"
+ },
+ "SM_Campus_Treatment_Letters_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Treatment_Letters_Detail",
+  "box": [
+   [
+    -1337.75,
+    -829.79999,
+    -47.75
+   ],
+   [
+    1337.75,
+    829.79999,
+    47.75
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 42,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "d569836aa34d11cec24bfa8677a6ef8641eaaf2230f182eca6755e22b13c3a7d"
+ },
+ "SM_Campus_Works_Contact_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Works_Contact_Detail",
+  "box": [
+   [
+    -1507.75,
+    -1151.75,
+    0.0
+   ],
+   [
+    1507.75,
+    1151.75,
+    0.0
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 6,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "abc1697c14605b2b4ef471b030e6021ec48abb4e5da949bdf56d4449d69af7a6"
+ },
+ "SM_Campus_Works_Letters_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Works_Letters_Detail",
+  "box": [
+   [
+    -1205.0,
+    -532.09998,
+    -12.5
+   ],
+   [
+    1205.0,
+    532.09998,
+    12.5
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 12,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "63e98b5f8fce1be09c654ab5d9a0a7f27ab31b1579e6638966ed6fd4833ccf86"
+ },
+ "SM_Campus_Workshop_Letters_Detail": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Workshop_Letters_Detail",
+  "box": [
+   [
+    -271.60001,
+    -631.59998,
+    -12.5
+   ],
+   [
+    271.60001,
+    631.59998,
+    12.5
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 8,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "9fccbeab4a2537ce90c1639741f97ca99421e82bd3d9bbfcca7895ddc611dc6b"
+ },
+ "SM_Campus_Workshop_Pane": {
+  "original": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Workshop_Pane",
+  "box": [
+   [
+    -2284.0,
+    -1.5,
+    -90.5
+   ],
+   [
+    2284.0,
+    1.5,
+    90.5
+   ]
+  ],
+  "instances": 1,
+  "reference": null,
+  "turn": false,
+  "before": 120,
+  "scenes": [
+   "Campus"
+  ],
+  "raw": "333e6f2e5c3e2e1042a8519895be0df8bb1da453238735516e4131d364870ca7"
+ }
+}

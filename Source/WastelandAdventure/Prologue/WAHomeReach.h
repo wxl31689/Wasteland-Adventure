@@ -34,16 +34,31 @@ namespace HomeReach
                 Channel(&FSample::Middle), Channel(&FSample::Ring), Channel(&FSample::Little)};
     }
 
+    // Zero acceleration at pickup and set-down. Use the recorded wrist residuals
+    // for the interior of a reach without letting them pull a resting object.
+    inline float Travel(float T, float A, float B)
+    {
+        const float U = FMath::Clamp((T-A)/(B-A), 0.f, 1.f);
+        return U*U*U*(10.f+U*(6.f*U-15.f));
+    }
+
+    inline float Pulse(float T, float A, float B, float C, float D)
+    {
+        return Travel(T,A,B)-Travel(T,C,D);
+    }
+
     inline float Progress(EProp Prop, float T, float A, float B, EPart Part = EPart::Approach)
     {
         const float Path = Read(Prop,Part,T,A,B).Path;
-        return FMath::Lerp(FMath::SmoothStep(A,B,T),FMath::Clamp(Path,0.f,1.f),.72f);
+        const float Weight = .67f*Pulse(T,A,A+(B-A)*.22f,A+(B-A)*.76f,B);
+        return FMath::Lerp(Travel(T,A,B),FMath::Clamp(Path,0.f,1.f),Weight);
     }
 
     inline FQuat Turn(EProp Prop, EPart Part, float T, float A, float B, float Gain)
     {
         if (T<=A || T>=B) return FQuat::Identity;
         const FSample S = Read(Prop,Part,T,A,B);
+        Gain *= Pulse(T,A,A+(B-A)*.16f,B-(B-A)*.16f,B);
         return FRotator(Gain*S.Pitch,Gain*S.Yaw,Gain*S.Roll).Quaternion();
     }
 
@@ -82,7 +97,16 @@ namespace HomeReach
             Read(Prop,EPart::Release,T,Release,Open).Bend(),.6f);
         const float Peel = FMath::SmoothStep(0.f,.69f,Free);
         const float Last = FMath::SmoothStep(.31f,1.f,Free);
-        Hand.SetMorphTarget(Pose.Open,Prepared-A+Last);
+        // Express pressure separately from the absolute hand poses. Fingertips
+        // stay in object space while the hand loads and the extensor tendons relax.
+        const FName LoadName = Prop==EProp::Cup ? TEXT("CupPressure") :
+            (Prop==EProp::Phone ? TEXT("PhonePressure") : TEXT("KnobPressure"));
+        const float Load = Pulse(T,Start+.04f,Closed+.048f,Release-.079f,Release+.06f);
+        const float Give = Pulse(T,Closed+.07f,Closed+.157f,Release-.16f,Release-.04f);
+        Hand.SetMorphTarget(LoadName,Load*(1.f-.32f*Give));
+        Hand.SetMorphTarget(TEXT("CuffFollow"),.8f*Pulse(T,Start-.26f,Start-.04f,Start,Closed)
+            + .92f*Pulse(T,Release,Open,Open+.013f,Open+.32f));
+        Hand.SetMorphTarget(Pose.Open,FMath::Max(0.f,Prepared-A+Last));
         Hand.SetMorphTarget(Pose.Touch,A-B);
         Hand.SetMorphTarget(Pose.Half,B-C);
         Hand.SetMorphTarget(Pose.Load,C-D);

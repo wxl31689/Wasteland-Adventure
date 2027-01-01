@@ -55,8 +55,8 @@ void AWAPrologueMode::BeginPlay()
         Setting->Set(Floor, ECVF_SetByCode, Prologue::ShadowTag);
         RaisedSettings.Add(FName(Name));
     };
-    Minimum(TEXT("r.ShadowQuality"), 3);
-    Minimum(TEXT("r.Shadow.MaxResolution"), 1024);
+    Minimum(TEXT("r.ShadowQuality"), 5);
+    Minimum(TEXT("r.Shadow.MaxResolution"), 2048);
     Minimum(TEXT("r.ContactShadows"), 1);
     Minimum(TEXT("r.AmbientOcclusionMaxQuality"), 65);
     Minimum(TEXT("r.AmbientOcclusionLevels"), 1);
@@ -84,15 +84,15 @@ AWAProloguePlayer::AWAProloguePlayer()
     RightHand = CreateDefaultSubobject<UWAInteractionHand>(TEXT("RightHand"));
     RightHand->SetupAttachment(GetCapsuleComponent());
     static ConstructorHelpers::FObjectFinder<USkeletalMesh> PrologueHand(
-        TEXT("/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP09_Mercer.SK_FP09_Mercer"));
+        TEXT("/Game/BenRenZaiChang/CedarHollow/Art16/SK_FP09_Mercer.SK_FP09_Mercer"));
     RightHand->SetSkeletalMesh(PrologueHand.Object);
     Receiver = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("Receiver"));
     Cradle = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("Cradle"));
     PenInHand = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("PenInHand"));
     static ConstructorHelpers::FObjectFinder<UStaticMesh> Handset(
-        TEXT("/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP08_Receiver.SM_FP08_Receiver"));
+        TEXT("/Game/BenRenZaiChang/CedarHollow/Art16/SM_FP08_Receiver.SM_FP08_Receiver"));
     static ConstructorHelpers::FObjectFinder<UStaticMesh> Base(
-        TEXT("/Game/BenRenZaiChang/CedarHollow/Art14/SM_FP08_Cradle.SM_FP08_Cradle"));
+        TEXT("/Game/BenRenZaiChang/CedarHollow/Art16/SM_FP08_Cradle.SM_FP08_Cradle"));
     Receiver->SetStaticMesh(Handset.Object);
     Cradle->SetStaticMesh(Base.Object);
     PhoneCord = CreateDefaultSubobject<UInstancedStaticMeshComponent>(TEXT("PhoneCord"));
@@ -138,6 +138,9 @@ void AWAProloguePlayer::BeginPlay()
         return Items[0];
     };
     bHome = UGameplayStatics::GetCurrentLevelName(this, true) == TEXT("L_PR02_MercerHome");
+    // Both copies of the same handset use the fitted grip. Keep the pen rig for the ledger.
+    DeskHand = RightHand->GetSkeletalMeshAsset();
+    HomeHand = LoadObject<USkeletalMesh>(nullptr,TEXT("/Game/BenRenZaiChang/CedarHollow/Art16/SK_FP13_Home.SK_FP13_Home"));
     Door = Find(TEXT("PR03_Door"));
     CloseUp = Cast<ACameraActor>(Find(TEXT("PR03_CloseUp")));
     if (bHome)
@@ -323,33 +326,30 @@ void AWAProloguePlayer::PrepareDesk()
 
 void AWAProloguePlayer::PreparePhone()
 {
-    if (!Phone.IsValid()) return;
+    if (!Phone.IsValid() || !ensure(HomeHand)) return;
     UStaticMeshComponent* Original = Phone->FindComponentByClass<UStaticMeshComponent>();
     if (!Original) return;
     for (UStaticMeshComponent* Part : { Receiver.Get(), Cradle.Get() })
     {
-        Part->SetMaterial(0, Original->GetMaterial(0));
         Part->SetWorldTransform(Phone->GetActorTransform());
     }
     if (UMaterialInstanceDynamic* Rubber = PhoneCord->CreateDynamicMaterialInstance(0))
         Rubber->SetVectorParameterValue(TEXT("Color"), FLinearColor(.009f, .007f, .006f));
     const FTransform Frame = Phone->GetActorTransform();
     const FVector Eye = Frame.TransformPosition(bHome ? FVector(26,-50,52) : FVector(25,-46,49));
-    const FVector Target = Frame.TransformPosition(FVector(0,1,bHome ? 19.75 : 14));
+    const FVector Target = Frame.TransformPosition(FVector(0,1,bHome ? 19.75 : 18.23));
     PhoneView = GetWorld()->SpawnActor<ACameraActor>(Eye, (Target-Eye).Rotation());
     if (PhoneView.IsValid())
     {
         PhoneView->GetCameraComponent()->SetConstraintAspectRatio(false);
         PhoneView->GetCameraComponent()->SetFieldOfView(61.f);
-        if (bHome)
-        {
-            // Render the two pieces even at rest to avoid a jump on pickup.
-            // Leave collision on the original phone, which remains our input target.
-            Phone->SetActorHiddenInGame(true);
-            Cradle->SetVisibility(true);
-            Receiver->SetVisibility(true);
-            AnimatePhone();
-        }
+        // Keep the same seat while idle and in motion. Preserve the tagged actor
+        // and its collision for focus checks while rendering the two pieces.
+        if (bHome) Phone->SetActorHiddenInGame(true);
+        else Original->SetHiddenInGame(true);
+        Cradle->SetVisibility(true);
+        Receiver->SetVisibility(true);
+        AnimatePhone();
     }
 }
 
@@ -357,6 +357,15 @@ FVector AWAProloguePlayer::SignaturePoint() const
 {
     // The fifth row on the right page, in the ledger's local frame.
     return Ledger->GetActorTransform().TransformPosition(FVector(-14.55, 1.45, 2.22));
+}
+
+void AWAProloguePlayer::FollowAction(const FVector& Offset, const FRotator& Look)
+{
+    if (ActionView.IsValid())
+    {
+        ActionView->SetActorLocationAndRotation(RestView.TransformPositionNoScale(Offset),
+            RestView.GetRotation()*Look.Quaternion());
+    }
 }
 
 void AWAProloguePlayer::BeginAction(EAction Next)
@@ -375,9 +384,7 @@ void AWAProloguePlayer::BeginAction(EAction Next)
         if (!Phone.IsValid() || !PhoneView.IsValid()) return;
         CastChecked<APlayerController>(Controller)->SetViewTargetWithBlend(PhoneView.Get(), .34f, VTBlend_Cubic);
         GetCharacterMovement()->StopMovementImmediately();
-        Phone->SetActorHiddenInGame(true);
-        Cradle->SetVisibility(true);
-        Receiver->SetVisibility(true);
+        if (!bHome) RightHand->SetSkeletalMesh(HomeHand.Get());
     }
     if (Next == EAction::Write && DeskPen.IsValid())
     {
@@ -386,6 +393,8 @@ void AWAProloguePlayer::BeginAction(EAction Next)
     }
     // Evaluate the grip even when the approaching hand is just outside the camera frustum.
     RightHand->VisibilityBasedAnimTickOption = EVisibilityBasedAnimTickOption::AlwaysTickPoseAndRefreshBones;
+    ActionView = Next == EAction::Answer ? PhoneView : (Next == EAction::Unlock ? DoorView : CloseUp);
+    if (ActionView.IsValid()) RestView=ActionView->GetActorTransform();
     Action = Next;
     ActionTime = 0.f;
     bContact = false;
@@ -394,20 +403,11 @@ void AWAProloguePlayer::BeginAction(EAction Next)
 
 void AWAProloguePlayer::FinishAction()
 {
+    if (ActionView.IsValid()) ActionView->SetActorTransform(RestView);
+    ActionView.Reset();
     if (Action == EAction::Answer)
     {
-        if (bHome)
-        {
-            bHomeAnswered |= bContact;
-        }
-        else
-        {
-            if (Phone.IsValid()) Phone->SetActorHiddenInGame(false);
-            Cradle->SetVisibility(false);
-            Receiver->SetVisibility(false);
-            PhoneCord->SetVisibility(false);
-            PhoneCord->ClearInstances();
-        }
+        if (bHome) bHomeAnswered |= bContact;
         if (auto* PC = Cast<APlayerController>(Controller))
             PC->SetViewTargetWithBlend(this, .29f, VTBlend_Cubic);
         LockTime = .3f;
@@ -417,8 +417,9 @@ void AWAProloguePlayer::FinishAction()
         PenInHand->SetVisibility(false);
         if (DeskPen.IsValid()) DeskPen->SetHiddenInGame(false);
     }
-    Action = EAction::None;
     RightHand->Stow();
+    if (Action == EAction::Answer && !bHome) RightHand->SetSkeletalMesh(DeskHand.Get());
+    Action = EAction::None;
     RightHand->VisibilityBasedAnimTickOption = EVisibilityBasedAnimTickOption::OnlyTickPoseWhenRendered;
 }
 
@@ -428,90 +429,84 @@ void AWAProloguePlayer::AnimatePhone()
     // Wait for the residential phone close-up, and hold the receiver at
     // the ear before reversing the reach. Keep the station cue timings.
     const float T = bHome ? FMath::Clamp((ActionTime-.20f)*.86f
-        - .58f*FMath::SmoothStep(1.52f, 2.72f, ActionTime), 0.f, 2.82f) : ActionTime;
+        - .58f*FMath::SmoothStep(1.52f, 2.72f, ActionTime), 0.f, 2.82f)
+        : ActionTime + .063f*Prologue::Envelope(ActionTime,.08f,.692f,1.33f,2.37f);
     // Clear the two posts vertically before drawing the receiver towards the ear.
-    const float Lift = Prologue::Envelope(T, bHome ? .755f : .692f, bHome ? 1.205f : 1.17f, 1.76f, 2.197f);
-    const float Pull = Prologue::Envelope(T, bHome ? .86f : .79f, bHome ? 1.326f : 1.27f, 1.64f, 2.08f);
-    const float Bank = Prologue::Envelope(T, bHome ? .913f : .822f, bHome ? 1.37f : 1.32f, 1.60f, 2.065f);
+    const float Lift = Prologue::Envelope(T, .755f, 1.205f, 1.76f, 2.197f);
+    const float Pull = Prologue::Envelope(T, .86f, 1.326f, 1.64f, 2.08f);
+    const float Bank = Prologue::Envelope(T, .913f, 1.37f, 1.60f, 2.065f);
     const FTransform Base = Phone->GetActorTransform();
     const FVector Handle(0, 5.37, 13.15);
-    // In the combined home prop the earpieces intersect the plinth by 4.198 cm.
+    // In the combined prop the earpieces intersect the plinth by 4.198 cm.
     // Keep the ear pose fixed while lifting from the measured support surface.
-    const float SeatHeight = bHome ? 4.23f : 0.f;
+    constexpr float SeatHeight = 4.23f;
     const float Listen = bHome ? Prologue::Envelope(T,1.19f,1.484f,1.484f,1.76f) : 0.f;
-    const FVector Contact = Base.TransformPosition(Handle + FVector(4.5*Pull-2.65*Listen,-37*Pull+1.3*Listen,
-        FMath::Lerp(SeatHeight,30.5f,Lift)-1.1*Listen));
+    const float Out = HomeReach::Pulse(T,.82f,1.18f,1.2f,1.5f);
+    const float In = HomeReach::Pulse(T,1.644f,1.91f,1.93f,2.107f);
+    const float Attention = HomeReach::Pulse(T,.32f,.82f,1.47f,2.334f);
+    FollowAction(FVector(1.22*Attention,.54*Out-.35*In,-.64*Attention),
+        FRotator(-.46*Attention+1.7*Out,-1.24*Out+.72*In,.58*Attention));
+    const FVector Contact = Base.TransformPosition(Handle + FVector(4.5*Pull-2.65*Listen+2.46*Out-1.71*In,-37*Pull+1.3*Listen,
+        FMath::Lerp(SeatHeight,30.5f,Lift)-1.1*Listen+1.97*Out+.83*In));
     const float Settle = bHome ? Prologue::Envelope(T,1.13f,1.46f,1.49f,1.83f) : 0.f;
-    FQuat Turn = Base.GetRotation() * FRotator(27*Bank + 2.3*Settle, -11*Pull - 3*Settle,
+    FQuat Turn = Base.GetRotation() * FRotator(27*Bank + 2.3*Settle + 3*In, -11*Pull - 3*Settle - 5*Out,
         6.5*Bank + (bHome ? 13*Bank - 3*Settle : 0)).Quaternion();
-    if (bHome)
-    {
-        // Apply the captured wrist adjustment to the whole grip once clear of both posts.
-        Turn = Turn*HomeReach::Turn(HomeReach::EProp::Phone,HomeReach::EPart::Work,T,1.04f,1.92f,.61f);
-    }
+    // Apply the wrist adjustment to the whole grip once clear of both posts.
+    Turn = Turn*HomeReach::Turn(HomeReach::EProp::Phone,HomeReach::EPart::Work,T,1.04f,1.92f,.61f);
     Receiver->SetWorldLocationAndRotation(Contact - Turn.RotateVector(Handle), Turn);
 
     // Continue the baked coil from its cut end to the moving earpiece.
     const FVector Jack(11, 6, 10.2);
     const FVector Start = Base.TransformPosition(Jack);
     const FVector End = Receiver->GetComponentTransform().TransformPosition(Jack);
-    PhoneCord->SetVisibility(bHome || Lift > .01f);
-    if (bHome || Lift > .01f)
+    PhoneCord->SetVisibility(true);
     {
-        constexpr int32 Links = 12;
-        const FVector Bow = Base.TransformVectorNoScale(FVector(7.5, 0, -4.8)) * (bHome ? .22f+.78f*Lift : Lift);
+        constexpr int32 Links = 64;
+        const FVector Axis = (End-Start).GetSafeNormal();
+        const FVector Normal = FVector::CrossProduct(Axis,Base.GetUnitAxis(EAxis::X)).GetSafeNormal();
+        const FVector Binormal = FVector::CrossProduct(Axis,Normal);
+        const double Radius = FMath::Min(.57,FVector::Distance(Start,End)*.031);
+        const float Lag = HomeReach::Pulse(T,1.08f,1.46f,1.54f,2.01f);
+        const FVector Bow = Base.TransformVectorNoScale(FVector(7.5, 0, -4.8)) * (.22f+.78f*Lift);
         FVector A = Start;
         for (int32 Index = 0; Index < Links; ++Index)
         {
             const double U = double(Index + 1) / Links;
-            const FVector B = FMath::Lerp(Start, End, U) + Bow * (4*U*(1-U));
+            const double Phase = 16*PI*U;
+            const FVector Coil = (Normal*FMath::Sin(Phase)+Binormal*FMath::Cos(Phase))*Radius*FMath::Min(1.,12.*FMath::Min(U,1.-U));
+            const FVector Sag = Base.TransformVectorNoScale(FVector(-.94*In,2.52*Lag,-1.52*Lag));
+            const FVector B = FMath::Lerp(Start, End, U) + (Bow+Sag) * (4*U*(1-U)) + Coil;
             const FTransform Link(FRotationMatrix::MakeFromZ(B-A).ToQuat(), (A+B)*.5,
-                FVector(.0062, .0062, ((B-A).Size()+.08)/100.));
+                FVector(.0034, .0034, ((B-A).Size()+.08)/100.));
             if (PhoneCord->GetInstanceCount() <= Index) PhoneCord->AddInstance(Link, true);
             else PhoneCord->UpdateInstanceTransform(Index, Link, true, Index == Links-1, true);
             A = B;
         }
     }
-    if (T >= (bHome ? .12f : .155f))
+    if (T >= .12f)
     {
         // Finish the lateral reach above the handle. The last 42 ms of
         // approach are vertical so the curling fingers miss the near rim.
-        const float Back = bHome ? 1-HomeReach::Progress(HomeReach::EProp::Phone,T,.12f,.535f)
-            + HomeReach::Progress(HomeReach::EProp::Phone,T,2.46f,2.81f,HomeReach::EPart::Release)
-            : 1-Prologue::Envelope(T,.155f,.535f,2.39f,2.81f);
-        const float Rise = bHome ? 1-Prologue::Envelope(T,.292f,.577f,2.384f,2.607f)
-            : 1-Prologue::Envelope(T,.34f,.615f,2.29f,2.57f);
-        const float Hook = bHome ? Prologue::Envelope(T,.24f,.577f,2.445f,2.75f)
-            : Prologue::Envelope(T,.25f,.508f,2.445f,2.75f);
-        const float Palm = bHome ? 69*(1-FMath::SmoothStep(.183f,.452f,T))
-            + 97*FMath::SmoothStep(2.43f,2.65f,T) : 0;
-        FQuat Wrist = Turn * FRotator(-6+7*Back,90-15*Back,24*Back+6*Rise+Palm).Quaternion();
-        if (bHome)
-        {
-            Wrist = Wrist*HomeReach::Turn(HomeReach::EProp::Phone,HomeReach::EPart::Approach,T,.12f,.504f,.55f)
-                *HomeReach::Turn(HomeReach::EProp::Phone,HomeReach::EPart::Release,T,2.46f,2.81f,.62f);
-        }
-        const float Weight = bHome ? 1-HomeReach::Progress(HomeReach::EProp::Phone,T,.577f,.747f,HomeReach::EPart::Seat) : 0;
-        const FVector Arc = bHome ? FVector(-32*Back,-26*Back,8.6*Rise+2.4*FMath::Sin(PI*Back)+.72*Weight)
-            : FVector(-36*Back,-28*Back,8.6*Rise+3*FMath::Sin(PI*Back));
+        const float Back = 1-HomeReach::Progress(HomeReach::EProp::Phone,T,.12f,.535f)
+            + HomeReach::Progress(HomeReach::EProp::Phone,T,2.46f,2.81f,HomeReach::EPart::Release);
+        const float Rise = 1-Prologue::Envelope(T,.292f,.577f,2.384f,2.607f);
+        const float Hook = Prologue::Envelope(T,.24f,.577f,2.445f,2.75f);
+        const float Palm = 69*(1-FMath::SmoothStep(.183f,.452f,T))
+            + 97*FMath::SmoothStep(2.43f,2.65f,T);
+        const FQuat Wrist = Turn * FRotator(-6+7*Back,90-15*Back,24*Back+6*Rise+Palm).Quaternion()
+            *HomeReach::Turn(HomeReach::EProp::Phone,HomeReach::EPart::Approach,T,.12f,.504f,.55f)
+            *HomeReach::Turn(HomeReach::EProp::Phone,HomeReach::EPart::Release,T,2.46f,2.81f,.62f);
+        const float Weight = 1-HomeReach::Progress(HomeReach::EProp::Phone,T,.577f,.747f,HomeReach::EPart::Seat);
+        const FVector Arc(-32*Back,-26*Back,8.6*Rise+2.4*FMath::Sin(PI*Back)+.72*Weight);
         const FVector Centre = Contact + Base.TransformVectorNoScale(Arc);
         RightHand->SetWorldLocationAndRotation(Centre-Wrist.RotateVector(FVector(9.54,0,-3.53)),Wrist);
         RightHand->SetMorphTarget(TEXT("Relax"),1-Hook);
-        if (bHome)
-        {
-            static const HomeReach::FGrip Pose{TEXT("Hook"), TEXT("PhoneTouch"), TEXT("Catch"), TEXT("PhoneLoad"), TEXT("Phone"), TEXT("Loosen")};
-            HomeReach::Grasp(*RightHand,HomeReach::EProp::Phone,Pose,Hook,T,.577f,.747f,2.233f,2.418f);
-            HomeReach::Arc(*RightHand,TEXT("Relax"),TEXT("Hook"),TEXT("PreHook1"),TEXT("PreHook2"),TEXT("PreHook3"));
-        }
-        else
-        {
-            const float Grip = Prologue::Envelope(T,.521f,.685f,2.223f,2.403f);
-            RightHand->SetMorphTarget(TEXT("Hook"),Hook-Grip);
-            RightHand->SetMorphTarget(TEXT("Phone"),Grip);
-        }
+        static const HomeReach::FGrip Pose{TEXT("Hook"), TEXT("PhoneTouch"), TEXT("Catch"), TEXT("PhoneLoad"), TEXT("Phone"), TEXT("Loosen")};
+        HomeReach::Grasp(*RightHand,HomeReach::EProp::Phone,Pose,Hook,T,.577f,.747f,2.233f,2.418f);
+        HomeReach::Arc(*RightHand,TEXT("Relax"),TEXT("Hook"),TEXT("PreHook1"),TEXT("PreHook2"),TEXT("PreHook3"));
         RightHand->SetVisibility(true);
     }
-    if (T >= (bHome ? .755f : .692f) && !bContact)
+    if (T >= .755f && !bContact)
     {
         bContact = true;
         if (!bHome) SetStep(EWAPrologueStep::Report);
@@ -525,7 +520,10 @@ void AWAProloguePlayer::AnimateWriting()
     const float T = ActionTime;
     const float Stroke = FMath::SmoothStep(.29f, .71f, T);
     const FQuat Page = Ledger->GetActorQuat() * FRotator(0, 90, 0).Quaternion();
-    const double Wave = FMath::Sin(Stroke * 14 * PI);
+    const double Wave = .76*FMath::Sin(Stroke*14*PI)+.24*FMath::Sin(Stroke*23*PI+.3);
+    const float TracePressure=HomeReach::Pulse(T,.08f,.32f,.67f,.928f);
+    FollowAction(FVector(.98*TracePressure,.67*Stroke*TracePressure,-.33*TracePressure),
+        FRotator(-.51*TracePressure,.63*TracePressure*Stroke,0));
     const FVector Nib = SignaturePoint() + Page.RotateVector(FVector(.34*Wave, 6.2*(Stroke-.5), .035));
     const FRotator Wrist = (Page * FRotator(-7, -38, 5 + 2*Wave).Quaternion()).Rotator();
     const float Approach = FMath::SmoothStep(0.f, .28f, T);
@@ -711,7 +709,12 @@ void AWAProloguePlayer::ShowMessages(const FString& Line, const FString& Cue)
 void AWAProloguePlayer::EndPlay(const EEndPlayReason::Type Reason)
 {
     if (Action != EAction::None) FinishAction();
-    if (bHome && Phone.IsValid()) Phone->SetActorHiddenInGame(false);
+    if (Phone.IsValid() && PhoneView.IsValid())
+    {
+        if (bHome) Phone->SetActorHiddenInGame(false);
+        else if (UStaticMeshComponent* Original = Phone->FindComponentByClass<UStaticMeshComponent>())
+            Original->SetHiddenInGame(false);
+    }
     if (PhoneView.IsValid()) PhoneView->Destroy();
     if (DoorView.IsValid()) DoorView->Destroy();
     if (Viewport.IsValid() && Overlay) Viewport->RemoveViewportWidgetContent(Overlay.ToSharedRef());

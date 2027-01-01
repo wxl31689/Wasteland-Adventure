@@ -76,6 +76,7 @@ private:
     TWeakObjectPtr<ACameraActor> PhoneView;
 
     UPROPERTY(Transient) TObjectPtr<USkeletalMesh> HomeHand;
+    UPROPERTY(Transient) TObjectPtr<USkeletalMesh> DeskHand;
     UPROPERTY(Transient) TObjectPtr<UStaticMeshComponent> HomeFrame;
     UPROPERTY(Transient) TObjectPtr<UStaticMeshComponent> HomeLeaf;
     UPROPERTY(Transient) TObjectPtr<UStaticMeshComponent> HomeKnob;
@@ -88,6 +89,10 @@ private:
     float ActionTime = 0.f;
     bool bContact = false;
 
+    // Relative to a fixed view at the start of the action. No camera drift on consecutive uses.
+    TWeakObjectPtr<ACameraActor> ActionView;
+    FTransform RestView;
+    void FollowAction(const FVector& Offset, const FRotator& Look);
     void BeginAction(EAction Next);
     void TickAction(float Dt);
     void FinishAction();

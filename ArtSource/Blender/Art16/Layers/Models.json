@@ -1,0 +1,2208 @@
+{
+ "SM_GateArt_Erosion_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Gate/Meshes/SM_GateArt_Erosion_Ink_Detail",
+  "before": 8715,
+  "method": "Mask contours and letter spacing",
+  "rolled": 0,
+  "sourceFaces": 7753,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2250.01354,
+    -3625.01221,
+    -193.26586
+   ],
+   [
+    2250.01354,
+    3625.01221,
+    193.26586
+   ]
+  ],
+  "tris": 7753,
+  "uv": 1,
+  "verts": 11240,
+  "geometry": "9a5f647a7547272236d58df5056e2241290083c95ecc073c456a47f183b1adee",
+  "offsetCM": 0.00024,
+  "sha": "cf48d13fd9d90570b019c0944c77d86ebda253802bb97ce970f3fa9dcaf9c8fe",
+  "beforeFrame": "c4a94c5300cf93f1716bf7f743e22e57eee0bbcb5f259c34b93797f3685d6ea0",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_GateArt_Garden_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Gate/Meshes/SM_GateArt_Garden_Ink_Detail",
+  "before": 3456,
+  "method": "Mask contours and letter spacing",
+  "rolled": 0,
+  "sourceFaces": 3456,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -311.8432,
+    -314.14907,
+    -0.3
+   ],
+   [
+    311.8432,
+    314.14907,
+    0.3
+   ]
+  ],
+  "tris": 3456,
+  "uv": 1,
+  "verts": 2304,
+  "geometry": "9e57540c3c7da98e16ee7963ed579f8f9ce9188c30a259417a73e473a2597c35",
+  "offsetCM": 1e-05,
+  "sha": "681184538ab25a66c66b9bd8d3fd7b4c27a68909edf5b501951669261f2275a6"
+ },
+ "SM_GateArt_Soles_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Gate/Meshes/SM_GateArt_Soles_Ink_Detail",
+  "before": 31500,
+  "method": "Mask contours and letter spacing",
+  "rolled": 0,
+  "sourceFaces": 31500,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1204.62904,
+    -3262.02202,
+    -0.3375
+   ],
+   [
+    1204.62904,
+    3262.02202,
+    0.3375
+   ]
+  ],
+  "tris": 31500,
+  "uv": 1,
+  "verts": 21000,
+  "geometry": "c84e682db8e0b43dc72185cb98de0d22dc59c46f9570b8e1992514128a7cbdbd",
+  "offsetCM": 0.0002,
+  "sha": "2b7bdc2b583ea8ae00058ef31bcd5685102cd76656e89d99a9c70dabe0fdfc34"
+ },
+ "SM_Arrival_CourtSeams_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_CourtSeams_Ink_Detail",
+  "before": 996,
+  "method": "Mask contours and letter spacing",
+  "rolled": 664,
+  "sourceFaces": 996,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2397.99995,
+    -1889.99996,
+    -0.06
+   ],
+   [
+    2397.99995,
+    1889.99996,
+    0.06
+   ]
+  ],
+  "tris": 2324,
+  "uv": 1,
+  "verts": 1328,
+  "geometry": "a9c927b57d1e5b29be1b3d202bd8076e782909c1847fbc638a7d36da831271f2",
+  "offsetCM": 5e-05,
+  "sha": "72ea1a76f926f692869a5bc520648d430e56ff18d5e5f701ec41c9d216e4d6c9"
+ },
+ "SM_Arrival_Drained_Rain_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Drained_Rain_Detail",
+  "before": 325,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 325,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -247.19627,
+    -94.51427,
+    0.0
+   ],
+   [
+    247.19627,
+    94.52055,
+    0.0
+   ]
+  ],
+  "tris": 325,
+  "uv": 1,
+  "verts": 350,
+  "geometry": "c408554ec8b94aa9fd195fc68c95383a0ad80191d548118398c4975128d461eb",
+  "offsetCM": 0.00328,
+  "sha": "2a35250e432827340f83922dc21b02bb20338878efcb7c6b58f2df04f4331b7e"
+ },
+ "SM_Arrival_Drip_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Drip_Ink_Detail",
+  "before": 36,
+  "method": "Mask contours and letter spacing",
+  "rolled": 24,
+  "sourceFaces": 36,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -26.0,
+    -1.0,
+    -49.5
+   ],
+   [
+    26.0,
+    1.0,
+    49.5
+   ]
+  ],
+  "tris": 84,
+  "uv": 1,
+  "verts": 48,
+  "geometry": "6472b379ba11d7fbbab97d81c7599b65dc14b39cb6380fa713c9e0bea047c7d9",
+  "offsetCM": 0.0,
+  "sha": "cdade0a1668e0196aa48e1e2d5a57c5a20e8af378355423acd056d6e328426e4"
+ },
+ "SM_Arrival_Fall_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Fall_Ink_Detail",
+  "before": 6600,
+  "method": "Mask contours and letter spacing",
+  "rolled": 0,
+  "sourceFaces": 4950,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2341.48464,
+    -3972.00241,
+    -0.55
+   ],
+   [
+    2341.48464,
+    3972.00241,
+    0.55
+   ]
+  ],
+  "tris": 4950,
+  "uv": 1,
+  "verts": 8250,
+  "geometry": "047038e6838ae5f5e9f46f879eee1709786cd5f9e019588065e14245dc41f3b5",
+  "offsetCM": 3e-05,
+  "sha": "7785e29c6b62faf663cbd87748e2b42c75ad259ef0d94fcbc00439f68dfa7239"
+ },
+ "SM_Arrival_Falling_Nickel_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Falling_Nickel_Detail",
+  "before": 60,
+  "method": "Rolled steel and stress bends",
+  "rolled": 40,
+  "sourceFaces": 60,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -24.01324,
+    -15.49916,
+    -2.625
+   ],
+   [
+    24.00313,
+    15.60216,
+    2.625
+   ]
+  ],
+  "tris": 220,
+  "uv": 1,
+  "verts": 120,
+  "geometry": "a988deeb7e3d67f26c83ee111a2ea5b6ba2c3f4911ed4c88f3fff6d6fe89a16e",
+  "offsetCM": 0.10216,
+  "sha": "f3d2b779b0327caba4a8c99b616a8ca1d3da0757cd6cf9831a82a0fd3eec09ae"
+ },
+ "SM_Arrival_Flake_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Flake_Ink_Detail",
+  "before": 432,
+  "method": "Mask contours and letter spacing",
+  "rolled": 0,
+  "sourceFaces": 432,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1508.63914,
+    -185.27948,
+    0.0
+   ],
+   [
+    1508.63914,
+    185.27948,
+    0.0
+   ]
+  ],
+  "tris": 432,
+  "uv": 1,
+  "verts": 504,
+  "geometry": "726caf0858a80b96e7f6eedfcade23901d70889d117a515be788767c9719b7fe",
+  "offsetCM": 2e-05,
+  "sha": "b33c497920092e0f84c40b441bf8d0136cf0d4064538e53c87dce91c02f61afb"
+ },
+ "SM_Arrival_Inlay_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Inlay_Ink_Detail",
+  "before": 576,
+  "method": "Mask contours and letter spacing",
+  "rolled": 384,
+  "sourceFaces": 576,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2095.22514,
+    -212.5,
+    -0.075
+   ],
+   [
+    2095.22514,
+    212.5,
+    0.075
+   ]
+  ],
+  "tris": 1344,
+  "uv": 1,
+  "verts": 768,
+  "geometry": "5384cf5c17dd91da6cd9a1aa8d354d7ff4fd9f2243f27a476ed67db38193c00c",
+  "offsetCM": 4e-05,
+  "sha": "87325355e940807c744c28bc86710975c70b684d7f5cf6f0a8254f97b32a5ba9"
+ },
+ "SM_Arrival_Intake_Letters_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Intake_Letters_Detail",
+  "before": 4,
+  "method": "Mask contours and letter spacing",
+  "rolled": 6,
+  "sourceFaces": 4,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -665.24997,
+    -0.0,
+    -20.5
+   ],
+   [
+    665.24997,
+    -0.0,
+    20.5
+   ]
+  ],
+  "tris": 12,
+  "uv": 1,
+  "verts": 14,
+  "geometry": "3393673248a859215f113dda8308c5b7d03997262c03d5bc9f77881db17b1109",
+  "offsetCM": 3e-05,
+  "sha": "2fae3beaf21cb1cd8331dad2ea32447aaf7a54dd540c8fcaec4eee9dd53c7d8e"
+ },
+ "SM_Arrival_Joint_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Joint_Ink_Detail",
+  "before": 756,
+  "method": "Mask contours and letter spacing",
+  "rolled": 504,
+  "sourceFaces": 756,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -400.99998,
+    -2100.27485,
+    -0.0725
+   ],
+   [
+    400.99998,
+    2100.27485,
+    0.0725
+   ]
+  ],
+  "tris": 1764,
+  "uv": 1,
+  "verts": 1008,
+  "geometry": "854cc97863f971435d41ba5ff542687a8479b01bb4f907535f57325044ca00fb",
+  "offsetCM": 5e-05,
+  "sha": "fb46ca569f5eac69616c9be29594c8d855848374f51fced73bf234c8708018c0"
+ },
+ "SM_Arrival_Mud_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Mud_Ink_Detail",
+  "before": 4680,
+  "method": "Mask contours and letter spacing",
+  "rolled": 0,
+  "sourceFaces": 4680,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2167.5312,
+    -3272.12868,
+    0.0
+   ],
+   [
+    2167.5312,
+    3272.12868,
+    0.0
+   ]
+  ],
+  "tris": 4680,
+  "uv": 1,
+  "verts": 5460,
+  "geometry": "0a4d9e476504bf49665a14a3c36a184d657ae3250ff9e2b7c3af549d09c3e3cc",
+  "offsetCM": 5e-05,
+  "sha": "8a8ba99206026bb6543342ebf3d2b79816a68fbe9657f84a973aeeb874404757"
+ },
+ "SM_Arrival_Order_Letters_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Order_Letters_Detail",
+  "before": 2,
+  "method": "Mask contours and letter spacing",
+  "rolled": 3,
+  "sourceFaces": 2,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -97.5,
+    -0.0,
+    -26.0
+   ],
+   [
+    97.5,
+    -0.0,
+    26.0
+   ]
+  ],
+  "tris": 6,
+  "uv": 1,
+  "verts": 7,
+  "geometry": "9d87621e02dcd1632d4344392d6b477802b410309741e2622c783817df22d48f",
+  "offsetCM": 0.0,
+  "sha": "d1521f931944b72c88902eb5af0bc7be541f79aac7e7a42177cbfb413cdf2958"
+ },
+ "SM_Arrival_Print_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Print_Ink_Detail",
+  "before": 4992,
+  "method": "Mask contours and letter spacing",
+  "rolled": 0,
+  "sourceFaces": 4992,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2168.28022,
+    -3270.11223,
+    0.0
+   ],
+   [
+    2168.28022,
+    3270.11223,
+    0.0
+   ]
+  ],
+  "tris": 4992,
+  "uv": 1,
+  "verts": 5304,
+  "geometry": "d7bc3d65e09144122a88778d719b7ca15555237d16b36820fef74e27eb7e7660",
+  "offsetCM": 7e-05,
+  "sha": "242757c5085c280a7f43771b73c0c8d09aa4be3539c4126de6111471f1384dfb"
+ },
+ "SM_Arrival_Procedure_Contact_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Procedure_Contact_Detail",
+  "before": 4,
+  "method": "Mask contours and letter spacing",
+  "rolled": 10,
+  "sourceFaces": 4,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -754.99997,
+    -51.25,
+    0.0
+   ],
+   [
+    754.99997,
+    51.25,
+    0.0
+   ]
+  ],
+  "tris": 16,
+  "uv": 1,
+  "verts": 18,
+  "geometry": "0fbd8af438b954fa45ce28bddfbde91981bac839680e59174058b817bbac3a96",
+  "offsetCM": 3e-05,
+  "sha": "39124927019d4f5c238612c1499d691f8445e28b1eaed49e8238ab546be4b1d3"
+ },
+ "SM_Arrival_Ridges_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Ridges_Ink_Detail",
+  "before": 960,
+  "method": "Mask contours and letter spacing",
+  "rolled": 1922,
+  "sourceFaces": 960,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -16500.0,
+    -16500.0,
+    -2001.35422
+   ],
+   [
+    16500.0,
+    16500.0,
+    2001.35422
+   ]
+  ],
+  "tris": 3840,
+  "uv": 1,
+  "verts": 2886,
+  "geometry": "6659020752e243d843a24b0309923d22c3b2eed68d24c86d0b20b8a1d3597e00",
+  "offsetCM": 3e-05,
+  "sha": "6540f6acfea7daecb9b814f3494e2b88bb64b8fcd95224f365cabc43060f1fab"
+ },
+ "SM_Arrival_Stains_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Stains_Ink_Detail",
+  "before": 4908,
+  "method": "Mask contours and letter spacing",
+  "rolled": 1898,
+  "sourceFaces": 4908,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1514.99891,
+    -225.16999,
+    -51.91173
+   ],
+   [
+    1514.99891,
+    225.16999,
+    51.91173
+   ]
+  ],
+  "tris": 8704,
+  "uv": 1,
+  "verts": 5170,
+  "geometry": "e76517645c50cdd66721ea3c04d67f8c870b494d9c4c2c86bde5a55e449fa282",
+  "offsetCM": 1e-05,
+  "sha": "92bf6ede07c10bf25397e7299fe280e2c2d447c64f7b3616e63a22f5a0a674fc"
+ },
+ "SM_Arrival_Threshold_Contact_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Threshold_Contact_Detail",
+  "before": 2,
+  "method": "Mask contours and letter spacing",
+  "rolled": 5,
+  "sourceFaces": 2,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -54.5,
+    -198.5,
+    0.0
+   ],
+   [
+    54.5,
+    198.5,
+    0.0
+   ]
+  ],
+  "tris": 8,
+  "uv": 1,
+  "verts": 9,
+  "geometry": "b20d36db84b2124f715abec2184fe616d0a86faaa2e764baef1d523940185eeb",
+  "offsetCM": 0.0,
+  "sha": "7499cd15c1f96da6f61f5244b322cb42746c3a14fe10126da8c60dec688d186e"
+ },
+ "SM_Arrival_Threshold_Letters_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Threshold_Letters_Detail",
+  "before": 8,
+  "method": "Mask contours and letter spacing",
+  "rolled": 16,
+  "sourceFaces": 8,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2082.89986,
+    -406.6,
+    -36.875
+   ],
+   [
+    2082.89986,
+    406.6,
+    36.875
+   ]
+  ],
+  "tris": 28,
+  "uv": 1,
+  "verts": 32,
+  "geometry": "01baa1c29daf035ff3dc0a129fa99d68d94718dcce0011ddf4b6f4a285ec053d",
+  "offsetCM": 4e-05,
+  "sha": "086cf54413388dc8c0975e471177b59592870d0b4e3dc282832d8b567fa68eca"
+ },
+ "SM_Arrival_Tread_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/Arrival/Meshes/SM_Arrival_Tread_Ink_Detail",
+  "before": 11232,
+  "method": "Mask contours and letter spacing",
+  "rolled": 0,
+  "sourceFaces": 11232,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2166.42189,
+    -3268.26744,
+    -0.045
+   ],
+   [
+    2166.42189,
+    3268.26744,
+    0.045
+   ]
+  ],
+  "tris": 11232,
+  "uv": 1,
+  "verts": 7488,
+  "geometry": "9c75f427b852598fdbdf39586d8cded0c168be7302a32b1b50e144cd06067418",
+  "offsetCM": 0.00014,
+  "sha": "c516d393a95300a7b667306521d637e5ee8212668f3387a2870838af36a5d44b"
+ },
+ "SM_CH06_FittingsRetained": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Architecture/Hospital06/SM_CH06_FittingsRetained",
+  "before": 13344,
+  "method": "Stone arris and rain erosion",
+  "rolled": 24,
+  "sourceFaces": 13344,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -405.28235,
+    -4083.22449,
+    -1380.20973
+   ],
+   [
+    404.90355,
+    -3926.58501,
+    -929.79031
+   ]
+  ],
+  "tris": 13584,
+  "uv": 1,
+  "verts": 13352,
+  "geometry": "734ea0e3cc443e738a219752885000c489ad71af6c6bf8dbf808d1e3310a2ee7",
+  "offsetCM": 0.25166,
+  "sha": "c4f3864f1978066a86b9046c08a0e2130ddd1b954b37ca199c534d54bf2015c5"
+ },
+ "SM_CH_W01_A": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Architecture/Wall01/SM_CH_W01_A",
+  "before": 51572,
+  "method": "Stone arris and rain erosion",
+  "rolled": 938,
+  "sourceFaces": 51572,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -312.21988,
+    -25.12684,
+    -5.0
+   ],
+   [
+    0.19487,
+    25.13273,
+    358.99999
+   ]
+  ],
+  "tris": 60220,
+  "uv": 2,
+  "verts": 31780,
+  "geometry": "383c39899e4ded870736ad40ec5c0737ee9997cd46da5721eacba9a51eb6b827",
+  "offsetCM": 0.21988,
+  "sha": "803326c337c92f7239b86b1b22d7bba8c27907897b1611b82aa377dc1ca8c9e7",
+  "beforeFrame": "5d22301436acf07dec75e46a096853c917fafb9690bcd789771c7a7ded73b532",
+  "frameFallback": 184,
+  "explicitFrames": true
+ },
+ "SM_CH_W01_B": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Architecture/Wall01/SM_CH_W01_B",
+  "before": 50988,
+  "method": "Stone arris and rain erosion",
+  "rolled": 918,
+  "sourceFaces": 50988,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -312.22026,
+    -25.12881,
+    -5.0
+   ],
+   [
+    0.19875,
+    25.12691,
+    358.99999
+   ]
+  ],
+  "tris": 58988,
+  "uv": 2,
+  "verts": 31176,
+  "geometry": "e93579b0b09ffd79d348bf5998e0b00c8f243c2287e4529ec1c0319ad5f3adb9",
+  "offsetCM": 0.22026,
+  "sha": "2054ce2c0e1d9b464bdf1e970bee86c4edf01cd971c1b5226bbb3c60256e984b",
+  "beforeFrame": "e39410274917aadbf391b897e8d7d059c5a231cd3da9f858e614093f1aaf067e",
+  "frameFallback": 151,
+  "explicitFrames": true
+ },
+ "SM_CH_W01_C": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Architecture/Wall01/SM_CH_W01_C",
+  "before": 45600,
+  "method": "Stone arris and rain erosion",
+  "rolled": 843,
+  "sourceFaces": 45600,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -312.22012,
+    -25.12784,
+    -5.0
+   ],
+   [
+    0.19684,
+    25.12984,
+    358.99999
+   ]
+  ],
+  "tris": 53148,
+  "uv": 2,
+  "verts": 28014,
+  "geometry": "569780fc8aa1bc382b2dc71bf00bbc82b2fe77aaa4dc592ebe9be77b67d82550",
+  "offsetCM": 0.22012,
+  "sha": "c56f42658449faeba2b02ad707ca71452ed23379a34573496fba920dc11bacae",
+  "beforeFrame": "57e92338a68edff29568649c3a62014b5a9a7d496e49b082e356f74d36f792d3",
+  "frameFallback": 161,
+  "explicitFrames": true
+ },
+ "SM_CH_W01_PierL": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Architecture/Wall01/SM_CH_W01_PierL",
+  "before": 22964,
+  "method": "Stone arris and rain erosion",
+  "rolled": 674,
+  "sourceFaces": 22964,
+  "culled": 34,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": true,
+  "box": [
+   [
+    -0.21599,
+    -24.99879,
+    -5.0
+   ],
+   [
+    122.2242,
+    25.20788,
+    358.99999
+   ]
+  ],
+  "tris": 28383,
+  "uv": 2,
+  "verts": 14910,
+  "geometry": "e83d63e4bf8ab6c34c32452c6f2b10c29e1189d32b6c1a339d93cae11bfb9e51",
+  "offsetCM": 0.22419,
+  "sha": "c2fff271b856d6667a91f994528d41f63e4ffed48602ca40a1170e651845b7f5",
+  "beforeFrame": "e1cc7def498dd45e0e32718e3850a09d26880261e5197a295178fd7cbef30167",
+  "frameFallback": 143,
+  "explicitFrames": true
+ },
+ "SM_CH_W01_PierR": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Architecture/Wall01/SM_CH_W01_PierR",
+  "before": 23760,
+  "method": "Stone arris and rain erosion",
+  "rolled": 645,
+  "sourceFaces": 23760,
+  "culled": 46,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": true,
+  "box": [
+   [
+    -0.27475,
+    -24.99993,
+    -5.0
+   ],
+   [
+    124.10997,
+    25.20585,
+    358.99999
+   ]
+  ],
+  "tris": 29366,
+  "uv": 2,
+  "verts": 15429,
+  "geometry": "88e23ab66cc50f535b44488283b531af90a6386a78242a2e4c7ecf1dde8b97b7",
+  "offsetCM": 0.27475,
+  "sha": "848e090ac8024599368b27e93fe4d8d6ce3959e73afe5259a25cc940dd8d65ab",
+  "beforeFrame": "b3dce81fd23021213ac982282e12097f844bffd165b6690a49da997684ee660c",
+  "frameFallback": 168,
+  "explicitFrames": true
+ },
+ "SM_CH_W01_Return": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Architecture/Wall01/SM_CH_W01_Return",
+  "before": 84,
+  "method": "Stone arris and rain erosion",
+  "rolled": 84,
+  "sourceFaces": 84,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -9003.99933,
+    -7004.21295,
+    -190.0
+   ],
+   [
+    9003.99857,
+    7004.25797,
+    190.0
+   ]
+  ],
+  "tris": 756,
+  "uv": 1,
+  "verts": 392,
+  "geometry": "b197386788f272b7136e3f872087b645a97fe576d343e0f0dae4b5793f56bfa3",
+  "offsetCM": 0.25797,
+  "sha": "a9f283ba1fdf610a40de5e7b5d6e4db4e5a7c37367c674a457aed4e0f7b1bef5"
+ },
+ "SM_CH_W01_Short": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Architecture/Wall01/SM_CH_W01_Short",
+  "before": 18376,
+  "method": "Stone arris and rain erosion",
+  "rolled": 550,
+  "sourceFaces": 18376,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -104.14802,
+    -25.00799,
+    -5.0
+   ],
+   [
+    0.15084,
+    25.18121,
+    358.99999
+   ]
+  ],
+  "tris": 23108,
+  "uv": 2,
+  "verts": 12162,
+  "geometry": "7d6dd87ae3f0d710541a0f35ec2eb3a16c4fb011a5d380be1021ae6a32858b3a",
+  "offsetCM": 0.18121,
+  "sha": "e4f1a76b4c3002b82e56266ea17ce531086ff7499cd7ef5f52155eb9f8981277"
+ },
+ "SM_CH_Arrival_Stone_B01": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Gate/Arrival_B01/SM_CH_Arrival_Stone_B01",
+  "before": 60,
+  "method": "Reprofiled joinery",
+  "rolled": 60,
+  "sourceFaces": 60,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1818.60809,
+    -3777.43835,
+    -189.74999
+   ],
+   [
+    1818.59474,
+    3777.66228,
+    189.74999
+   ]
+  ],
+  "tris": 540,
+  "uv": 1,
+  "verts": 280,
+  "geometry": "c25a59008aa56caf11e048ffd2b40bc1e6467c4bf29f1c93f921e6f54df995f0",
+  "offsetCM": 0.16228,
+  "sha": "7e30a058fc15fab97673ca453b799507af5995e559f5d8e8432c4360599dd291"
+ },
+ "SM_CH_Beam": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_Beam",
+  "before": 6480,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 6452,
+  "collapsed": 264,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -309.15892,
+    -24.02491,
+    -24.64999
+   ],
+   [
+    309.1619,
+    24.02498,
+    31.25
+   ]
+  ],
+  "tris": 6188,
+  "uv": 1,
+  "verts": 3152,
+  "geometry": "0860b8ac164e28705d946dc0e348dc64874afab58718deea478b76f5fe121dde",
+  "used": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "offsetCM": 0.17495,
+  "sha": "962fce15ff910aa402c84032722f24b436a4c04ad2951fb413ccc1eac12d94cc",
+  "beforeFrame": "d4f63a9eb2c617a23b74434cc7de029117d57cbf096333cc1efd52c941aece7e",
+  "frameFallback": 198,
+  "explicitFrames": true
+ },
+ "SM_CH_Chain": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_Chain",
+  "before": 13200,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 13200,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -153.52407,
+    -56.57687,
+    8e-05
+   ],
+   [
+    4.72874,
+    5.91673,
+    7.18135
+   ]
+  ],
+  "tris": 13200,
+  "uv": 1,
+  "verts": 6600,
+  "geometry": "2e713a82190b5ea1edc256a1a542a7a2ecc1c612430935b49d3d783c0971b32e",
+  "offsetCM": 0.07687,
+  "sha": "9ec90af98696a52ef7b77e3cb1e36684e7d97696e3021a7a49637feb8a89cf80"
+ },
+ "SM_CH_Evidence": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_Evidence",
+  "before": 63748,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 63732,
+  "collapsed": 0,
+  "culled": 12,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -21.11307,
+    -7.52374,
+    -30.36434
+   ],
+   [
+    20.96068,
+    6.25137,
+    30.62755
+   ]
+  ],
+  "tris": 63720,
+  "uv": 2,
+  "verts": 31992,
+  "geometry": "888271d7952833b6849377921f73ab4f8105f5176f027ae75da8f3405f7966f7",
+  "used": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "offsetCM": 0.15137,
+  "sha": "e4a9fffb6c7e755e36ddcb1a2f2258b9845448513ef372e319933ed80a68b085",
+  "beforeFrame": "6247d3bf65993ec03d07c8aadf27bef9848f93ff4b13797c16450fe44b1c3175",
+  "frameFallback": 29646,
+  "explicitFrames": true
+ },
+ "SM_CH_LeafA": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_LeafA",
+  "before": 105076,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 104308,
+  "collapsed": 268,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -149.18457,
+    -6.19086,
+    10.6
+   ],
+   [
+    6.30847,
+    233.16827,
+    283.55291
+   ]
+  ],
+  "tris": 104040,
+  "uv": 1,
+  "verts": 52332,
+  "geometry": "505fb4c070b70e15b7dd08c9e23c17944e1c1b9facc56e2f9b76e9b42e59f6a1",
+  "used": [
+   0,
+   1,
+   2
+  ],
+  "offsetCM": 0.12,
+  "sha": "0713e8011b7e116424100de34592382eed02f4c4a7e73d1ae84271da1b45655f"
+ },
+ "SM_CH_LeafB": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_LeafB",
+  "before": 105076,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 104312,
+  "collapsed": 268,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -6.30839,
+    -6.33855,
+    10.6
+   ],
+   [
+    149.18665,
+    233.26795,
+    283.55291
+   ]
+  ],
+  "tris": 104044,
+  "uv": 1,
+  "verts": 52332,
+  "geometry": "9a8b87ba0b53029ab45e1f9025be6e62e33ec56e46580eb836e00497788cc05c",
+  "used": [
+   0,
+   1,
+   2
+  ],
+  "offsetCM": 0.15008,
+  "sha": "d4e3ef31d08473dadd51101c0985d545c9e464467cc38f33ec5bc09c231dcebe"
+ },
+ "SM_CH_Mounts": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_Mounts",
+  "before": 3920,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 3920,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -311.56726,
+    -41.0562,
+    52.0
+   ],
+   [
+    311.56971,
+    -14.47501,
+    222.79999
+   ]
+  ],
+  "tris": 3920,
+  "uv": 1,
+  "verts": 2016,
+  "geometry": "8c643acd10db64e496d03f5ec582611c041faf101efb8baa4f8574415b461543",
+  "offsetCM": 0.17496,
+  "sha": "9acc228e1c00a446f90b757f3d97de9cf18cc140372c64d3c02d817495d39b27"
+ },
+ "SM_CH_Padlock": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Gate/Meshes/SM_CH_Padlock",
+  "before": 3568,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 3568,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -16.32401,
+    -2.6825,
+    0.0
+   ],
+   [
+    1.36194,
+    12.14152,
+    6.7
+   ]
+  ],
+  "tris": 3568,
+  "uv": 1,
+  "verts": 1804,
+  "geometry": "d393c2383934ce1be6a076d9e08b34e538561909f96447079fd9d5ec26581257",
+  "offsetCM": 0.10182,
+  "sha": "98e8cd27db52c1bd6417f972cc447ff51ad87adab2f9310b61c380fc154c1927"
+ },
+ "SM_Opening_Banks_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Banks_Ink_Detail",
+  "before": 9720,
+  "method": "Mask contours and letter spacing",
+  "rolled": 1530,
+  "sourceFaces": 9720,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -534.23533,
+    -2467.80567,
+    -27.99398
+   ],
+   [
+    534.23533,
+    2467.80567,
+    27.99398
+   ]
+  ],
+  "tris": 11250,
+  "uv": 1,
+  "verts": 30690,
+  "geometry": "8359a9fbd326929757b67349491d14ee7af6767147ccfd3e5d62b3a5f711be97",
+  "offsetCM": 2e-05,
+  "sha": "afc95865c59ca618aa510c3881be7d16531c4688f3e51483f4e85297a19244cd",
+  "beforeFrame": "016e9b0f943a7f639f38ef5e22e8a152ac10b53abfa1774098aec5aa422fa067",
+  "frameFallback": 9,
+  "explicitFrames": true
+ },
+ "SM_Opening_Cracks_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Cracks_Ink_Detail",
+  "before": 116,
+  "method": "Mask contours and letter spacing",
+  "rolled": 0,
+  "sourceFaces": 116,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -37.32316,
+    -125.98901,
+    -42.8426
+   ],
+   [
+    37.32316,
+    125.98901,
+    42.8426
+   ]
+  ],
+  "tris": 116,
+  "uv": 1,
+  "verts": 348,
+  "geometry": "557fb6953049b706428e05995aea1bf24131c2bfbc39ebe5e1cdb2d1b2e64aab",
+  "offsetCM": 0.0,
+  "sha": "7e72279c8425d5f550a9206bdf2f350fdc6e45545ba6e12240e325f42f86c7ab"
+ },
+ "SM_Opening_Fittings_Glow_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Fittings_Glow_Detail",
+  "before": 1056,
+  "method": "Mask contours and letter spacing",
+  "rolled": 576,
+  "sourceFaces": 1056,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1752.59991,
+    -362.60805,
+    -55.95785
+   ],
+   [
+    1752.59991,
+    362.60805,
+    55.95785
+   ]
+  ],
+  "tris": 2208,
+  "uv": 1,
+  "verts": 1632,
+  "geometry": "71262f2343f28dda766bae9ba825b2d5933abb5a4ab796b11ae7e1f62f646ffe",
+  "offsetCM": 7e-05,
+  "sha": "4302e10f3762c0c069ad25c256c84f928342a8913526cd3795865e9ebdaac7a5",
+  "beforeFrame": "6ee1cb6e48072be600c49d2097e2bca1a9132daaa0173e3302ded2fd3a59afb4",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_Opening_Fittings_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Fittings_Ink_Detail",
+  "before": 480,
+  "method": "Mask contours and letter spacing",
+  "rolled": 0,
+  "sourceFaces": 480,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -229.32229,
+    -60.82229,
+    -36.85724
+   ],
+   [
+    229.32229,
+    60.82229,
+    36.85724
+   ]
+  ],
+  "tris": 480,
+  "uv": 1,
+  "verts": 480,
+  "geometry": "6c6f897f1ab696dfd5307b7f987f0382b5bb40a07bcb093bb78994ad02a24abb",
+  "offsetCM": 1e-05,
+  "sha": "2c0ac11a1844ba697a0b08a0459732c8a45b2e868961657ff46bd111cf0617b7"
+ },
+ "SM_Opening_Flashes_Film_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Flashes_Film_Detail",
+  "before": 1235,
+  "method": "Mask contours and letter spacing",
+  "rolled": 45,
+  "sourceFaces": 1235,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1550.60358,
+    -200.61352,
+    -0.064
+   ],
+   [
+    1550.60358,
+    200.61352,
+    0.064
+   ]
+  ],
+  "tris": 1325,
+  "uv": 1,
+  "verts": 1345,
+  "geometry": "04cbf8f25dc8705da84f15ca945cd9ba06171d9f3b6a47d36a403e81baae464f",
+  "offsetCM": 6e-05,
+  "sha": "a3b5fa645bd5fc8c8e9dd4d4b0396a7ecec7db69c54657b59f89919ba971d3f7"
+ },
+ "SM_Opening_Glaze_Glow_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Glaze_Glow_Detail",
+  "before": 24,
+  "method": "Mask contours and letter spacing",
+  "rolled": 28,
+  "sourceFaces": 24,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3.0,
+    -87.0,
+    -88.0
+   ],
+   [
+    3.0,
+    87.0,
+    88.0
+   ]
+  ],
+  "tris": 80,
+  "uv": 1,
+  "verts": 44,
+  "geometry": "02a38cb9e017484c7725135ab8120745957c5345f759ce7f47cdb68358ac6223",
+  "offsetCM": 0.0,
+  "sha": "2d0e805690415da134c24970b101a808a2ccdbb262118296d5435fe1263c7fa8"
+ },
+ "SM_Opening_Operating_Contact_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Operating_Contact_Detail",
+  "before": 2,
+  "method": "Mask contours and letter spacing",
+  "rolled": 5,
+  "sourceFaces": 2,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -92.0,
+    -153.5,
+    0.0
+   ],
+   [
+    92.0,
+    153.5,
+    0.0
+   ]
+  ],
+  "tris": 8,
+  "uv": 1,
+  "verts": 9,
+  "geometry": "3d30af4bae9d416ebc1e66ae5d88d3319bc79974e0fb9b6fd12ee54eceb5c3cd",
+  "offsetCM": 0.0,
+  "sha": "0041e588052c82f296c34481b97338f53fe3adc623999d11b3064a54c81577fd"
+ },
+ "SM_Opening_Runner_Letters_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Runner_Letters_Detail",
+  "before": 2,
+  "method": "Mask contours and letter spacing",
+  "rolled": 3,
+  "sourceFaces": 2,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -78.5,
+    -0.0,
+    -19.0
+   ],
+   [
+    78.5,
+    -0.0,
+    19.0
+   ]
+  ],
+  "tris": 6,
+  "uv": 1,
+  "verts": 7,
+  "geometry": "965336d296612c16c682c1e24aa4b7b7a54b3adb5401b3dcefd9d09cb35c0abe",
+  "offsetCM": 0.0,
+  "sha": "ef8243db28eae533e7d83e6e86d925b04fc09f31d6b6678a0596e08b10ca35aa"
+ },
+ "SM_Opening_Shutter_Patina": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Shutter_Patina",
+  "before": 300,
+  "method": "Rolled steel and stress bends",
+  "rolled": 228,
+  "sourceFaces": 300,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -100.55571,
+    -16.59441,
+    -107.49999
+   ],
+   [
+    100.49959,
+    16.59668,
+    107.49999
+   ]
+  ],
+  "tris": 2076,
+  "uv": 1,
+  "verts": 1088,
+  "geometry": "a3e1055c54ac001f45b5eb4bf1000ab0658a06f687dc695b39d8509d781f97f5",
+  "offsetCM": 0.09668,
+  "sha": "8eaea989f5616c3bf109a4102dc6f1b9699bd1f9ff1e1a447accf78ee8193e4f"
+ },
+ "SM_Opening_SideDoors_Glass_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_SideDoors_Glass_Detail",
+  "before": 144,
+  "method": "Mask contours and letter spacing",
+  "rolled": 168,
+  "sourceFaces": 144,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -4229.95949,
+    -329.88968,
+    -31.5
+   ],
+   [
+    4229.95949,
+    329.88968,
+    31.5
+   ]
+  ],
+  "tris": 480,
+  "uv": 1,
+  "verts": 264,
+  "geometry": "cf2253df078bf1efcfb41d4aef99d087bb0eb896b1fa9069e9675a60377aa93a",
+  "offsetCM": 2e-05,
+  "sha": "09e27ca4c9f74a415317cd6eb80aec88ca41e50383a37510371b29fa05520078"
+ },
+ "SM_Opening_Waiting_Contact_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Waiting_Contact_Detail",
+  "before": 14,
+  "method": "Mask contours and letter spacing",
+  "rolled": 35,
+  "sourceFaces": 14,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1870.99991,
+    -313.99999,
+    0.0
+   ],
+   [
+    1870.99991,
+    313.99999,
+    0.0
+   ]
+  ],
+  "tris": 56,
+  "uv": 1,
+  "verts": 63,
+  "geometry": "a7a5c490c2932e5cf2191231fee2bf08e392c9305f36bd5ab1d3f1e1d46072e5",
+  "offsetCM": 9e-05,
+  "sha": "b0bec58866c8f2b2e89a8abe8b8857bfcaf630b7999eaecf7dd5dfb6a04bdbe7"
+ },
+ "SM_Opening_Waiting_Letters_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Arrival/Opening/Meshes/SM_Opening_Waiting_Letters_Detail",
+  "before": 6,
+  "method": "Mask contours and letter spacing",
+  "rolled": 9,
+  "sourceFaces": 6,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -318.15,
+    -220.14999,
+    -29.3125
+   ],
+   [
+    318.15,
+    220.14999,
+    29.3125
+   ]
+  ],
+  "tris": 18,
+  "uv": 1,
+  "verts": 21,
+  "geometry": "dbdd959443f849ff5c7ae8c99cb459ebd9a59d947cb3a8ab366b15bebedcbcaf",
+  "offsetCM": 1e-05,
+  "sha": "b587cdc0aba905c7dc4a3c0cc010aed2c2ea3beafd29311cdbf4c59b3296e8ef"
+ },
+ "SM_Campus_Basement_Contact_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Basement_Contact_Detail",
+  "before": 14,
+  "method": "Mask contours and letter spacing",
+  "rolled": 35,
+  "sourceFaces": 14,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1672.99995,
+    -453.74999,
+    0.0
+   ],
+   [
+    1672.99995,
+    453.74999,
+    0.0
+   ]
+  ],
+  "tris": 56,
+  "uv": 1,
+  "verts": 63,
+  "geometry": "7c1c133a6c68bdcffe28586ade87c046a0236fb95775f9304dda691399832313",
+  "offsetCM": 5e-05,
+  "sha": "8e75dc99469ce09863e7bcf86d1a35a7428d719977d17cd657ca02fc22e911e0"
+ },
+ "SM_Campus_Basement_Letters_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Basement_Letters_Detail",
+  "before": 26,
+  "method": "Mask contours and letter spacing",
+  "rolled": 27,
+  "sourceFaces": 26,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1750.0,
+    -774.79997,
+    -169.75
+   ],
+   [
+    1750.0,
+    774.79997,
+    169.75
+   ]
+  ],
+  "tris": 62,
+  "uv": 1,
+  "verts": 79,
+  "geometry": "7e9deeca4c1ea113928061f659649fef695101001dadd11fe0443b02c8c43285",
+  "offsetCM": 2e-05,
+  "sha": "ab2566ba66fbb476a205551fc21aa93e1ba334dd165ff433cde860426423449c"
+ },
+ "SM_Campus_Clinic_Letters_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Clinic_Letters_Detail",
+  "before": 8,
+  "method": "Mask contours and letter spacing",
+  "rolled": 12,
+  "sourceFaces": 8,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -271.60001,
+    -481.6,
+    -12.5
+   ],
+   [
+    271.60001,
+    481.6,
+    12.5
+   ]
+  ],
+  "tris": 24,
+  "uv": 1,
+  "verts": 28,
+  "geometry": "2ca807e561f7815c39e2860ec99609089fbc0e48dd4185c343110f385fdf335a",
+  "offsetCM": 1e-05,
+  "sha": "f8c457b08a759ac8469cbeb74c9903cf71049516763907588541913b109e0f86"
+ },
+ "SM_Campus_Clinic_Pane": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Clinic_Pane",
+  "before": 120,
+  "method": "Mask contours and letter spacing",
+  "rolled": 140,
+  "sourceFaces": 120,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2084.00002,
+    -1.5,
+    -90.5
+   ],
+   [
+    2084.00002,
+    1.5,
+    90.5
+   ]
+  ],
+  "tris": 400,
+  "uv": 1,
+  "verts": 220,
+  "geometry": "83654fe2156b0b71f84e1801db343d240f0592dda12f8c6eb1f5803f0b997ae9",
+  "offsetCM": 2e-05,
+  "sha": "30481f4642c706260affb5d7eec3b06ea32b73ef580bf0afec12846947afc56d"
+ },
+ "SM_Campus_Court_Letters_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Court_Letters_Detail",
+  "before": 4,
+  "method": "Mask contours and letter spacing",
+  "rolled": 6,
+  "sourceFaces": 4,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -809.00002,
+    -0.0,
+    -27.25
+   ],
+   [
+    809.00002,
+    -0.0,
+    27.25
+   ]
+  ],
+  "tris": 12,
+  "uv": 1,
+  "verts": 14,
+  "geometry": "efd17dcd23809cb5c1488394db1b0463291af0fb6626a174e40d5cd5158cca4f",
+  "offsetCM": 2e-05,
+  "sha": "4325d6bce228a819385ab81563828010b498439707877803e1d67a2cefdd36a9"
+ },
+ "SM_Campus_Duty_Contact_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Duty_Contact_Detail",
+  "before": 28,
+  "method": "Mask contours and letter spacing",
+  "rolled": 70,
+  "sourceFaces": 28,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2697.49985,
+    -1622.7499,
+    0.0
+   ],
+   [
+    2697.49985,
+    1622.7499,
+    0.0
+   ]
+  ],
+  "tris": 112,
+  "uv": 1,
+  "verts": 126,
+  "geometry": "b1a8372d0f527da7172553945e9c072dbb490e9b1e8eace820d04568d0f98ef2",
+  "offsetCM": 0.00015,
+  "sha": "acd97eea9a1361f690e454219aa49d9bc58a44fc5f8e33e721e38365175176ea"
+ },
+ "SM_Campus_Duty_Letters_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Duty_Letters_Detail",
+  "before": 52,
+  "method": "Mask contours and letter spacing",
+  "rolled": 24,
+  "sourceFaces": 52,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2731.99997,
+    -1635.30006,
+    -47.75
+   ],
+   [
+    2731.99997,
+    1635.30006,
+    47.75
+   ]
+  ],
+  "tris": 84,
+  "uv": 1,
+  "verts": 128,
+  "geometry": "05559b4c50373012f799e620e9b54cc1f3e262af4cbb491309448fab4995987d",
+  "offsetCM": 3e-05,
+  "sha": "86b69cb102fb85ddfb53f46c6df5e0e83bf7c879b1ad2f1e2e6d72ab43a01f45"
+ },
+ "SM_Campus_Ground_Contact_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Ground_Contact_Detail",
+  "before": 4,
+  "method": "Mask contours and letter spacing",
+  "rolled": 10,
+  "sourceFaces": 4,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -562.5,
+    -164.5,
+    0.0
+   ],
+   [
+    562.5,
+    164.5,
+    0.0
+   ]
+  ],
+  "tris": 16,
+  "uv": 1,
+  "verts": 18,
+  "geometry": "3d1e7167795ecfcd2e251ff790975ca27dc1e309d1ff50ab2695e1413ffd0e9e",
+  "offsetCM": 0.0,
+  "sha": "350108787fc96c9db7b950f15bd263f36e0e63c4a7d6f7f816a41430d44f0718"
+ },
+ "SM_Campus_Inner_Contact_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Inner_Contact_Detail",
+  "before": 34,
+  "method": "Mask contours and letter spacing",
+  "rolled": 85,
+  "sourceFaces": 34,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3398.50006,
+    -696.99998,
+    0.0
+   ],
+   [
+    3398.50006,
+    696.99998,
+    0.0
+   ]
+  ],
+  "tris": 136,
+  "uv": 1,
+  "verts": 153,
+  "geometry": "78ebdc77591389d9cc685d760d37865cdd00ca25731840d47724b57393e6b5bd",
+  "offsetCM": 6e-05,
+  "sha": "6d1f888bdcbfd0bb5e9bea45d213fb217ed80cb6673e74b49041409c03b469a0"
+ },
+ "SM_Campus_Inner_Letters_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Inner_Letters_Detail",
+  "before": 44,
+  "method": "Mask contours and letter spacing",
+  "rolled": 18,
+  "sourceFaces": 44,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2952.6001,
+    -655.49998,
+    -88.0
+   ],
+   [
+    2952.6001,
+    655.49998,
+    88.0
+   ]
+  ],
+  "tris": 68,
+  "uv": 1,
+  "verts": 106,
+  "geometry": "00e3bd791a407533374274baa6f99200c3ad0323c11feca055a15e3b98217295",
+  "offsetCM": 2e-05,
+  "sha": "9b59654410d54e638314f5c34adc7c2d1aca6a5596af5aa647b84dc0856d7dfc"
+ },
+ "SM_Campus_Lobby_Contact_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Lobby_Contact_Detail",
+  "before": 2,
+  "method": "Mask contours and letter spacing",
+  "rolled": 5,
+  "sourceFaces": 2,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -306.49998,
+    -79.0,
+    0.0
+   ],
+   [
+    306.49998,
+    79.0,
+    0.0
+   ]
+  ],
+  "tris": 8,
+  "uv": 1,
+  "verts": 9,
+  "geometry": "ee89a1101ac5506f642382681184dccb540166a5f68603f3d5ab9dc78a54f55c",
+  "offsetCM": 2e-05,
+  "sha": "e9005c8d5cbee27ebb6d4243181a5378728417fdb4c9b18480062c142ae5c72e"
+ },
+ "SM_Campus_Lobby_Letters_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Lobby_Letters_Detail",
+  "before": 4,
+  "method": "Mask contours and letter spacing",
+  "rolled": 6,
+  "sourceFaces": 4,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -831.14996,
+    -59.0,
+    -87.0625
+   ],
+   [
+    831.14996,
+    59.0,
+    87.0625
+   ]
+  ],
+  "tris": 12,
+  "uv": 1,
+  "verts": 14,
+  "geometry": "14b22d02eb1fa4df4c1eaa4cbb3f50d8f651ce9cc1374efb45b55ffd77e60d96",
+  "offsetCM": 6e-05,
+  "sha": "f41e5911f3ed93916f0a96a19e6b9fe7e646799b3da28eac637f2618b170658a"
+ },
+ "SM_Campus_Main_Letters_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Main_Letters_Detail",
+  "before": 12,
+  "method": "Mask contours and letter spacing",
+  "rolled": 20,
+  "sourceFaces": 12,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2929.99992,
+    -357.2,
+    -57.625
+   ],
+   [
+    2929.99992,
+    357.2,
+    57.625
+   ]
+  ],
+  "tris": 38,
+  "uv": 1,
+  "verts": 44,
+  "geometry": "f348f0064152028c70f7fe8f99892ae6e3036f39cd34bede59d8cb101ec06596",
+  "offsetCM": 8e-05,
+  "sha": "c05a4d32f8679e0f07e1bc2a6e155ed2c87e4f2305828ab7a61b7cfd548c7211"
+ },
+ "SM_Campus_Main_Pane": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Main_Pane",
+  "before": 2376,
+  "method": "Mask contours and letter spacing",
+  "rolled": 2772,
+  "sourceFaces": 2376,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3584.00002,
+    -1701.49994,
+    -1000.0
+   ],
+   [
+    3584.00002,
+    1701.49994,
+    1000.0
+   ]
+  ],
+  "tris": 7920,
+  "uv": 1,
+  "verts": 4356,
+  "geometry": "3faa2e5c2c3dccf200a5acb3db3deb306a959cbac29336cf6bb17ef20c421fbf",
+  "offsetCM": 6e-05,
+  "sha": "12590c2a3e28c388f1f2de8bc310dc6315560c5d64ceae9b4425f5e43a23d7c8"
+ },
+ "SM_Campus_Porter_Contact_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Porter_Contact_Detail",
+  "before": 2,
+  "method": "Mask contours and letter spacing",
+  "rolled": 5,
+  "sourceFaces": 2,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -129.0,
+    -65.5,
+    0.0
+   ],
+   [
+    129.0,
+    65.5,
+    0.0
+   ]
+  ],
+  "tris": 8,
+  "uv": 1,
+  "verts": 9,
+  "geometry": "aca75a67440ce3567b87188a1720860361d76d3bde1423c5ca92d63940e792b1",
+  "offsetCM": 0.0,
+  "sha": "3ac0982d1c9445bec2eff89ded0f63a49285219a4b024eb281eef53f5167b69b"
+ },
+ "SM_Campus_Porter_Pane": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Porter_Pane",
+  "before": 24,
+  "method": "Mask contours and letter spacing",
+  "rolled": 28,
+  "sourceFaces": 24,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -233.99999,
+    -1.5,
+    -70.0
+   ],
+   [
+    233.99999,
+    1.5,
+    70.0
+   ]
+  ],
+  "tris": 80,
+  "uv": 1,
+  "verts": 44,
+  "geometry": "04f900a96190d716cd8f68a9fe8af3cc05df18a4512f82962dfa81bdf50464a8",
+  "offsetCM": 1e-05,
+  "sha": "b4b607b07a76c5e2c45a423a03ddf03906b31e29c40087d860a037fda7f85418"
+ },
+ "SM_Campus_Treatment_Contact_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Treatment_Contact_Detail",
+  "before": 10,
+  "method": "Mask contours and letter spacing",
+  "rolled": 25,
+  "sourceFaces": 10,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1464.75,
+    -841.24994,
+    0.0
+   ],
+   [
+    1464.75,
+    841.24994,
+    0.0
+   ]
+  ],
+  "tris": 40,
+  "uv": 1,
+  "verts": 45,
+  "geometry": "7c86c829acc41c01091160844a2ab5bb6f408ec2eb40df144cb04a907db908bd",
+  "offsetCM": 6e-05,
+  "sha": "411d097f074b9b716320b3adef71be6ce95a4b21162fae6c000ad1998597a96c"
+ },
+ "SM_Campus_Treatment_Letters_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Treatment_Letters_Detail",
+  "before": 42,
+  "method": "Mask contours and letter spacing",
+  "rolled": 24,
+  "sourceFaces": 42,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1337.74996,
+    -829.79994,
+    -47.75
+   ],
+   [
+    1337.74996,
+    829.79994,
+    47.75
+   ]
+  ],
+  "tris": 74,
+  "uv": 1,
+  "verts": 108,
+  "geometry": "af60e6fd59760ea4a7ce0c5bd82900a99444979f2fa7668e3e17b7e4026413ec",
+  "offsetCM": 5e-05,
+  "sha": "98e61d680dd8e7028ec6257893c75e1f7e1fb1861b08291a9b27da3483568054"
+ },
+ "SM_Campus_Works_Contact_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Works_Contact_Detail",
+  "before": 6,
+  "method": "Mask contours and letter spacing",
+  "rolled": 15,
+  "sourceFaces": 6,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1507.74994,
+    -1151.74999,
+    0.0
+   ],
+   [
+    1507.74994,
+    1151.74999,
+    0.0
+   ]
+  ],
+  "tris": 24,
+  "uv": 1,
+  "verts": 27,
+  "geometry": "116456eadb71159a4ceb3ff7ee48725178947f0401424a36b1dc7936b3536fb7",
+  "offsetCM": 6e-05,
+  "sha": "7261aee478a6b1ddbe3c10e1a597cacfe7e07719aab0a9ffe2c1991d5f707529"
+ },
+ "SM_Campus_Works_Letters_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Works_Letters_Detail",
+  "before": 12,
+  "method": "Mask contours and letter spacing",
+  "rolled": 18,
+  "sourceFaces": 12,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1205.00002,
+    -532.09996,
+    -12.5
+   ],
+   [
+    1205.00002,
+    532.09996,
+    12.5
+   ]
+  ],
+  "tris": 36,
+  "uv": 1,
+  "verts": 42,
+  "geometry": "e42b91400917abdfc2374debdca1ce841a67bee5828f8ea0579ea45b6d97694e",
+  "offsetCM": 2e-05,
+  "sha": "d3b76eff696d06efc61e6a448d803020781f39e522b9ae04dd4e28cf7755f83d"
+ },
+ "SM_Campus_Workshop_Letters_Detail": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Workshop_Letters_Detail",
+  "before": 8,
+  "method": "Mask contours and letter spacing",
+  "rolled": 12,
+  "sourceFaces": 8,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -271.60001,
+    -631.59995,
+    -12.5
+   ],
+   [
+    271.60001,
+    631.59995,
+    12.5
+   ]
+  ],
+  "tris": 24,
+  "uv": 1,
+  "verts": 28,
+  "geometry": "543bb6c5c12aa9b375f9cf9c6f270974bc6f2dbfc5be351539703668cdd314dd",
+  "offsetCM": 3e-05,
+  "sha": "b171be9eea55251dfd307b1c43fc549b98f4768cfffb99caf41d8f4650977165"
+ },
+ "SM_Campus_Workshop_Pane": {
+  "source": "/Game/BenRenZaiChang/GateStudy/Campus/SM_Campus_Workshop_Pane",
+  "before": 120,
+  "method": "Mask contours and letter spacing",
+  "rolled": 140,
+  "sourceFaces": 120,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2284.00002,
+    -1.5,
+    -90.5
+   ],
+   [
+    2284.00002,
+    1.5,
+    90.5
+   ]
+  ],
+  "tris": 400,
+  "uv": 1,
+  "verts": 220,
+  "geometry": "71bc9ea3f4e9ebf495a903a6bcd835a4f1722cbaaa813b8fe3a119a55641bfd1",
+  "offsetCM": 2e-05,
+  "sha": "38f786f95e8fba7572858e68d01f5d2f186bea785ca875052b7ca12563910122"
+ }
+}

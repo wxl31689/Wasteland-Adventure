@@ -1,0 +1,5807 @@
+{
+ "SM_Arrival_Beam_Lime_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Beam_Lime_Detail",
+  "before": 972,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 972,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1376.66636,
+    -235.09996,
+    -165.74999
+   ],
+   [
+    1376.55649,
+    235.19399,
+    165.74999
+   ]
+  ],
+  "tris": 972,
+  "uv": 1,
+  "verts": 504,
+  "geometry": "eeae4ab77a5d48e2f674a7565c71341783015dd893280849cc832bda7b2cbb23",
+  "offsetCM": 0.19399,
+  "sha": "ffa57395f919e5c1f3d934637c81cb3138faab0343070c75c563f451548751a3"
+ },
+ "SM_Arrival_Blackout_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Blackout_Patina_Detail",
+  "before": 324,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 324,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -360.50682,
+    -6.6375,
+    -3.0
+   ],
+   [
+    360.57208,
+    6.5976,
+    3.0
+   ]
+  ],
+  "tris": 324,
+  "uv": 1,
+  "verts": 168,
+  "geometry": "a2a3dbeb0b308beaea415b04ec6da4191cf82f07fc9dcc3629307a18a8e20d5e",
+  "offsetCM": 0.13747,
+  "sha": "54af5d6b47e03d97b2bce890fdd9acee5cc0ea756b4b136f440128256efa8e0a"
+ },
+ "SM_Arrival_Blackout_Wood_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Blackout_Wood_Detail",
+  "before": 2268,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 2268,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -352.19107,
+    -1.88887,
+    -70.90212
+   ],
+   [
+    352.0761,
+    1.89032,
+    70.90212
+   ]
+  ],
+  "tris": 2268,
+  "uv": 1,
+  "verts": 1176,
+  "geometry": "3d393cae66f1c3888de9d3e63a2ec936327e61ef3b7578f9062d4100fa3b8bd2",
+  "offsetCM": 0.17303,
+  "sha": "2fadd5a6160e3f37fd8d1a32c6c0f991a10eb282e417628e39ac6cb1485c4cc9"
+ },
+ "SM_Arrival_Blind_Iron_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Blind_Iron_Detail",
+  "before": 588,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 588,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -156.62392,
+    -0.72928,
+    -88.5
+   ],
+   [
+    156.5788,
+    0.72839,
+    88.5
+   ]
+  ],
+  "tris": 588,
+  "uv": 1,
+  "verts": 392,
+  "geometry": "49b8700c06b29dc16ca12e605e734b946ce72a5c7b49f2ea986493d480e78e80",
+  "offsetCM": 0.13462,
+  "sha": "a456861e59cc94d1b6e95fa958241d7b8ce444d6e70d5d163fc99635c393f0a9"
+ },
+ "SM_Arrival_Blind_Wood_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Blind_Wood_Detail",
+  "before": 1836,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 1836,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -160.64062,
+    -6.06535,
+    -82.8
+   ],
+   [
+    160.64558,
+    6.0356,
+    82.8
+   ]
+  ],
+  "tris": 1836,
+  "uv": 1,
+  "verts": 952,
+  "geometry": "09a4ebb7ad77655296ea5b24439bade4754d312fb39153af76de1dbd026af786",
+  "offsetCM": 0.14509,
+  "sha": "5375173084743af89c9d8582ed543932753e5de2d1d9667985906a4f5e7cfd91"
+ },
+ "SM_Arrival_Chips_Stone_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Chips_Stone_Detail",
+  "before": 15552,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 15552,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1434.28879,
+    -267.95216,
+    -0.6
+   ],
+   [
+    1434.23281,
+    268.02695,
+    0.6
+   ]
+  ],
+  "tris": 15552,
+  "uv": 1,
+  "verts": 8064,
+  "geometry": "8723f9015845abd17bfe6ec5fcbf8f83323fd629c3e1bde5250735cb811c1961",
+  "offsetCM": 0.03513,
+  "sha": "c0b3c63a2a55b1e84dba2c62abbddbdeaddc46ebe1b0dd410e3b63d01d3de84f"
+ },
+ "SM_Arrival_Clip_Iron_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Clip_Iron_Detail",
+  "before": 5712,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 5712,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1840.81039,
+    -15.90084,
+    -15.5
+   ],
+   [
+    1840.75413,
+    15.90187,
+    15.5
+   ]
+  ],
+  "tris": 5712,
+  "uv": 1,
+  "verts": 3808,
+  "geometry": "8746dc9d2a0ee861a0354c2ae6cd74d41b9ca600bccdffcaa4721b7f5c12586e",
+  "offsetCM": 0.14181,
+  "sha": "146a39f474fb417ac5ea97ed665d1e779ee1a0db1cab516b1f5e22b6cdb92ac2"
+ },
+ "SM_Arrival_Conduit_Iron_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Conduit_Iron_Detail",
+  "before": 336,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 336,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1980.05047,
+    -17.49104,
+    -3.70471
+   ],
+   [
+    1980.06763,
+    17.58299,
+    3.70471
+   ]
+  ],
+  "tris": 336,
+  "uv": 1,
+  "verts": 224,
+  "geometry": "09006e559ccdf6886ca3788760c9ee24c8cee00371df729fc9c9db86a456930b",
+  "offsetCM": 0.07099,
+  "sha": "ed7fb9b26a4ea49173c5f34166c63193fe5b76cd52fce4daf1049d721a263168"
+ },
+ "SM_Arrival_Edging_Stone_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Edging_Stone_Detail",
+  "before": 9936,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 9936,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -424.03288,
+    -2119.30561,
+    -4.0
+   ],
+   [
+    424.12205,
+    2119.36722,
+    4.0
+   ]
+  ],
+  "tris": 9936,
+  "uv": 1,
+  "verts": 5152,
+  "geometry": "c1ba6d0629abf68cee239cbcb870ad3b13cc868f62996fd5da7cab151aff39ef",
+  "offsetCM": 0.09251,
+  "sha": "fe041ef2ae3c1d536bd8c9c707968f861d0e71ed4199fc341aef832d2fbc0dbc"
+ },
+ "SM_Arrival_Fans_Iron_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Fans_Iron_Detail",
+  "before": 474,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 474,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1366.42618,
+    -11.81969,
+    -35.0
+   ],
+   [
+    1366.4073,
+    11.71924,
+    35.0
+   ]
+  ],
+  "tris": 474,
+  "uv": 1,
+  "verts": 324,
+  "geometry": "2c045f45a5678552938619a2e5e0e893903bd011a5f17fb25fa18ceda0d14935",
+  "offsetCM": 0.14061,
+  "sha": "ae38e7dea0d128a4db07c9a2ddf249b588a62a5c865eb6ecac52ff19da187558"
+ },
+ "SM_Arrival_Fans_Wood_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Fans_Wood_Detail",
+  "before": 972,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 972,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1412.60071,
+    -58.53357,
+    -0.5
+   ],
+   [
+    1412.64582,
+    58.53935,
+    0.5
+   ]
+  ],
+  "tris": 972,
+  "uv": 1,
+  "verts": 504,
+  "geometry": "133aeed47a69548f04fc987950a29eb9a804c1d6b8bd66f1a5cc994d267a7bd9",
+  "offsetCM": 0.01416,
+  "sha": "9dbd41a0ab3b31491de739cc87e6a157a8bf84471ac5822a928bac2924d421e4"
+ },
+ "SM_Arrival_Gauze_Cloth_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Gauze_Cloth_Detail",
+  "before": 1800,
+  "method": "Woven drape, compressed seams",
+  "rolled": 0,
+  "sourceFaces": 1800,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -31.3044,
+    -6.774,
+    -5.09062
+   ],
+   [
+    31.54221,
+    6.2624,
+    5.36113
+   ]
+  ],
+  "tris": 1800,
+  "uv": 1,
+  "verts": 996,
+  "geometry": "2d0cb2bd5598ed094b019f1365621006a8b81f02681c5013114c6bbef73ed548",
+  "offsetCM": 0.61618,
+  "sha": "2b658d931d42c12d5b264f065f4b06108aaaa4e25be3a7bff31c579f974a4c63"
+ },
+ "SM_Arrival_Guide_Iron": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Guide_Iron",
+  "before": 168,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 168,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -75.45959,
+    -3.60923,
+    -85.0
+   ],
+   [
+    75.43621,
+    3.64038,
+    85.0
+   ]
+  ],
+  "tris": 168,
+  "uv": 1,
+  "verts": 112,
+  "geometry": "ebbb048ad90ea56b99d02072919bf5e815bc50df39c9112b20e2ee0a06000bfe",
+  "offsetCM": 0.13105,
+  "sha": "ed7cc45e6e96b8ee3b9b80d35e9c4c900489e959e3dc502ae26803aaf6aa49b4"
+ },
+ "SM_Arrival_Handrail_Iron_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Handrail_Iron_Detail",
+  "before": 3276,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 3276,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1549.50933,
+    -231.16975,
+    -7.54396
+   ],
+   [
+    1549.53203,
+    231.17127,
+    7.54396
+   ]
+  ],
+  "tris": 3276,
+  "uv": 1,
+  "verts": 2184,
+  "geometry": "fddce649812403e88c95c9dfa68506ebb9d5cb5ad32464c48af7519837ff1ae1",
+  "offsetCM": 0.04926,
+  "sha": "0709a68b0d1cd1642e626dc7aff15ce2792f6b0ec2417005a958da429135ba6a"
+ },
+ "SM_Arrival_Handrail_Wood_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Handrail_Wood_Detail",
+  "before": 504,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 504,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1580.05228,
+    -221.36953,
+    -3.31464
+   ],
+   [
+    1580.08213,
+    221.31758,
+    3.31464
+   ]
+  ],
+  "tris": 504,
+  "uv": 1,
+  "verts": 336,
+  "geometry": "529b01b1caaedd216933ab9c34b36371323204e657ec0ae02abd927eb7dab026",
+  "offsetCM": 0.13776,
+  "sha": "02341c8ed6e903d9433486ffd2f5588499c3416375df6399cb8f99fc54ac59b8"
+ },
+ "SM_Arrival_Lantern_Iron_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Lantern_Iron_Detail",
+  "before": 1680,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 1680,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -482.76553,
+    -1652.12631,
+    -30.79031
+   ],
+   [
+    482.85055,
+    1652.071,
+    30.79031
+   ]
+  ],
+  "tris": 1680,
+  "uv": 1,
+  "verts": 1120,
+  "geometry": "188152eb36eb36c211d35c038e98357737b557b77d3ddeb833e78996045e06d4",
+  "offsetCM": 0.12741,
+  "sha": "4a98301adb6ba80fc57cf5c6ac503966ddb659a93124c292d106fc595cd001e4"
+ },
+ "SM_Arrival_Lantern_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Lantern_Patina_Detail",
+  "before": 6480,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 6480,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -476.02987,
+    -1672.14184,
+    -190.0
+   ],
+   [
+    476.0695,
+    1672.14165,
+    190.0
+   ]
+  ],
+  "tris": 6480,
+  "uv": 1,
+  "verts": 3360,
+  "geometry": "71eb2e9ef6bf27fe396ff9183816eaf200ff25af78d4ccc0cb317619ce1b192b",
+  "offsetCM": 0.14184,
+  "sha": "791d205bbdb7c247086d2123ea6c3539129a67f42c8eb451e042a4504112c754"
+ },
+ "SM_Arrival_Notes_Cloth_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Notes_Cloth_Detail",
+  "before": 8272,
+  "method": "Woven drape, compressed seams",
+  "rolled": 4,
+  "sourceFaces": 8272,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -23.20571,
+    -16.79595,
+    -0.73972
+   ],
+   [
+    23.24365,
+    16.79621,
+    0.77009
+   ]
+  ],
+  "tris": 8280,
+  "uv": 1,
+  "verts": 4228,
+  "geometry": "0f17906f7824018a4e53803a08f22a0573826605d44ebccba0c9553c06ec7400",
+  "offsetCM": 0.0329,
+  "sha": "dbc697db40d40842c87c6a74432760935b6c39d55c021c25772b8d28721289db",
+  "beforeFrame": "91031f6d7ef90f88f6d77ae7a6d9ac0c95685932f6b03c437b352cb1ff6f129f",
+  "frameFallback": 62,
+  "explicitFrames": true
+ },
+ "SM_Arrival_Notes_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Notes_Patina_Detail",
+  "before": 96,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 96,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -6.86869,
+    -5.0663,
+    -0.67727
+   ],
+   [
+    6.88771,
+    5.03153,
+    0.6796
+   ]
+  ],
+  "tris": 96,
+  "uv": 1,
+  "verts": 64,
+  "geometry": "ab54af485ec99b2b4155bfaf2e72f92611f2ab97283ddc31af77fee7a7511e1a",
+  "offsetCM": 0.01617,
+  "sha": "1f58cf151a14012ad47843608e573bc555f4951f0d8ab54aa34cc723e7983f44"
+ },
+ "SM_Arrival_Order_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Order_Steel_Detail",
+  "before": 108,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 108,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -98.4998,
+    -1.99891,
+    -27.0
+   ],
+   [
+    98.5137,
+    2.11136,
+    27.0
+   ]
+  ],
+  "tris": 108,
+  "uv": 1,
+  "verts": 56,
+  "geometry": "d7d2c1aa088d87903d8f6338b5b6fab206e505873f0c1f452be35de13d533116",
+  "offsetCM": 0.11135,
+  "sha": "afbb1fca388cb019eed1fda6c987afb1a7d6ddff9e690eed3415b94211c1a8ed"
+ },
+ "SM_Arrival_Pier_Lime": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Pier_Lime",
+  "before": 216,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 216,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -802.04077,
+    -39.24035,
+    -147.5
+   ],
+   [
+    802.08302,
+    39.17159,
+    147.5
+   ]
+  ],
+  "tris": 216,
+  "uv": 1,
+  "verts": 112,
+  "geometry": "27385bfa57b2526db95633d1cae6d3c35bd9ef0da1bac72b3a17d17c562d93ed",
+  "offsetCM": 0.24028,
+  "sha": "1cb4c81af05072e84ce1b8d57ad641b0725561c436fd06376f161e43e69cb59e"
+ },
+ "SM_Arrival_Portico_Lime": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Portico_Lime",
+  "before": 216,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 216,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -393.01221,
+    -97.04641,
+    -147.5
+   ],
+   [
+    393.01229,
+    97.08568,
+    147.5
+   ]
+  ],
+  "tris": 216,
+  "uv": 1,
+  "verts": 112,
+  "geometry": "37dd548f2183ced23dedfddf68831b1f650f90fbd89189949afffe55d46df787",
+  "offsetCM": 0.08565,
+  "sha": "e717c713fb774e5f8fcf88da5bed3f8027e2d4c1870fe40993552c848e9d5f04"
+ },
+ "SM_Arrival_Procedure_Ceramic_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Procedure_Ceramic_Detail",
+  "before": 15840,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 15840,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -198.36479,
+    -76.37939,
+    -55.03258
+   ],
+   [
+    198.46364,
+    76.32604,
+    55.03258
+   ]
+  ],
+  "tris": 15840,
+  "uv": 1,
+  "verts": 10560,
+  "geometry": "f1df6c68b69c06f545e0747da561a84c52ffba0098abb3f20a8c9b17b4352aa7",
+  "offsetCM": 0.22266,
+  "sha": "194a7a9c9fd91d73c8bb3d9e982c2a78b6231fbf3692ff4749b6fa41efd1558c"
+ },
+ "SM_Arrival_Procedure_Cloth_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Procedure_Cloth_Detail",
+  "before": 18612,
+  "method": "Woven drape, compressed seams",
+  "rolled": 1552,
+  "sourceFaces": 18612,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -722.91589,
+    -91.21882,
+    -105.66698
+   ],
+   [
+    722.38388,
+    91.02691,
+    105.91276
+   ]
+  ],
+  "tris": 21716,
+  "uv": 1,
+  "verts": 11056,
+  "geometry": "8ce111af18ae732d40cd2bd58291a265e15c099d44dfd51c42e08badc099aa80",
+  "offsetCM": 0.86106,
+  "sha": "fa823a4ec6e62efc2fc779f648029d04609c8a08ac39d86b97a19446b05ed1c1",
+  "beforeFrame": "38ff55c4488fad45a31ca67f7aea18c22df05e2ebbfa58a344c722b321336e18",
+  "frameFallback": 100,
+  "explicitFrames": true
+ },
+ "SM_Arrival_Procedure_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Procedure_Patina",
+  "before": 1296,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 1296,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -730.5923,
+    -27.39049,
+    -100.0
+   ],
+   [
+    730.57599,
+    27.35636,
+    100.0
+   ]
+  ],
+  "tris": 1296,
+  "uv": 1,
+  "verts": 672,
+  "geometry": "0aa6a94da31b212cd4a3b64560a4af95289680e5387893ef86503286fdb55e63",
+  "offsetCM": 0.14054,
+  "sha": "ec55606cfe153df6e7e4a788a5421095e0985aa772f12a28c1aa7625e0a901e4"
+ },
+ "SM_Arrival_Procedure_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Procedure_Patina_Detail",
+  "before": 7548,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 7548,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -721.2348,
+    -73.64193,
+    -86.0
+   ],
+   [
+    721.24944,
+    73.642,
+    86.0
+   ]
+  ],
+  "tris": 7548,
+  "uv": 1,
+  "verts": 3928,
+  "geometry": "54b2401c4ec8435931da7918183b34f276f2117dcb9a9b5d3af65c392ccacf39",
+  "offsetCM": 0.14198,
+  "sha": "4438e2c062baccf780f049553f12facab559baa900920b63fb739beb31574d40"
+ },
+ "SM_Arrival_Procedure_Steel": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Procedure_Steel",
+  "before": 324,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 324,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -110.03094,
+    -22.55239,
+    -2.0
+   ],
+   [
+    109.99932,
+    22.5915,
+    2.0
+   ]
+  ],
+  "tris": 324,
+  "uv": 1,
+  "verts": 168,
+  "geometry": "c7426b512123f8d291750f6070f643025e39112d6d4b40047e1262e838f06c63",
+  "offsetCM": 0.09149,
+  "sha": "9b8de7383c11dee11a8e1f55bcca7002778579c31f7b4856f49227e899896cb1"
+ },
+ "SM_Arrival_Procedure_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Procedure_Steel_Detail",
+  "before": 648,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 648,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -79.06175,
+    -3.1046,
+    -9.5
+   ],
+   [
+    79.06553,
+    3.14055,
+    9.5
+   ]
+  ],
+  "tris": 648,
+  "uv": 1,
+  "verts": 336,
+  "geometry": "cb582b8bf36f7f3aa1b4f0581ad712b4b628f933f020f0a97eb6243ee9427ef7",
+  "offsetCM": 0.14054,
+  "sha": "6deedc5b09f05a4026524f2e1aa1eea1a66d96d2d22575a02208a89508a1058c"
+ },
+ "SM_Arrival_Reeds_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Reeds_Ink_Detail",
+  "before": 22800,
+  "method": "Mask contours and letter spacing",
+  "rolled": 1929,
+  "sourceFaces": 22800,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": true,
+  "box": [
+   [
+    -1818.92128,
+    -1272.01271,
+    -46.09441
+   ],
+   [
+    1818.92128,
+    1272.01271,
+    46.08348
+   ]
+  ],
+  "tris": 26650,
+  "uv": 1,
+  "verts": 38029,
+  "geometry": "565b6436be2fc710ef8ea6918ed3f68ef9a91e608a124c80630a8ec7f29082ec",
+  "offsetCM": 0.00014,
+  "sha": "5a49e768e7c9085584bd28526717e8f3ab466e7d924ea870f135e2d3801444b2"
+ },
+ "SM_Arrival_Root_Bark_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Root_Bark_Detail",
+  "before": 4676,
+  "method": "Asymmetric bough and canopy silhouette",
+  "rolled": 2641,
+  "sourceFaces": 4676,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -236.41145,
+    -239.1192,
+    -194.00268
+   ],
+   [
+    236.55376,
+    238.84528,
+    193.91669
+   ]
+  ],
+  "tris": 9958,
+  "uv": 1,
+  "verts": 7317,
+  "geometry": "e20a3a9bf101323635b28242aaf41c4256698ebe0d1f0b916dee4111d1ab64b2",
+  "offsetCM": 0.04971,
+  "sha": "d2422a8d5c25db08370f88887841d2a3d47b374df0489ce901f986491ff84202"
+ },
+ "SM_Arrival_Rubble_Stone_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Rubble_Stone_Detail",
+  "before": 44064,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 44064,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -453.80902,
+    -2121.4262,
+    -2.33913
+   ],
+   [
+    453.86443,
+    2121.4386,
+    2.33913
+   ]
+  ],
+  "tris": 44064,
+  "uv": 1,
+  "verts": 22880,
+  "geometry": "ad208c8b93d91d398de1c308170112e55e936a8a2f5daa8e9b44218d552981c1",
+  "offsetCM": 0.07172,
+  "sha": "ffd114870ed75f55f27b7efaf442ac6a19302390d858efffc9846ff6902bcb97"
+ },
+ "SM_Arrival_Screen_Iron_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Screen_Iron_Detail",
+  "before": 1260,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 1260,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -6.47608,
+    -258.26707,
+    -11.6337
+   ],
+   [
+    6.48904,
+    258.32798,
+    11.63366
+   ]
+  ],
+  "tris": 1260,
+  "uv": 1,
+  "verts": 840,
+  "geometry": "d766839155ce1b288bc85372fc9b8e0a8c3dd14782c556260bfb1ba9042d2c58",
+  "offsetCM": 0.05988,
+  "sha": "ba3ec9d76350f8522655f6739e4e9e26973ea6d799a6e59df435ab94f17e3ca7"
+ },
+ "SM_Arrival_Seals_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Seals_Steel_Detail",
+  "before": 1188,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 1188,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -674.5831,
+    -2507.63645,
+    -39.5
+   ],
+   [
+    674.53928,
+    2507.41634,
+    39.5
+   ]
+  ],
+  "tris": 1188,
+  "uv": 1,
+  "verts": 616,
+  "geometry": "2d427737360906db585de6ab574828f69457dae7d7fd21192424bdf7b275ccd6",
+  "offsetCM": 0.13645,
+  "sha": "cd3b70c0475c6db1b0573c6cf1b8f71fd79e5b11cba3f84f34e97a7ac89462c4"
+ },
+ "SM_Arrival_Sedge_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Sedge_Ink_Detail",
+  "before": 21861,
+  "method": "Mask contours and letter spacing",
+  "rolled": 520,
+  "sourceFaces": 21861,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2505.04169,
+    -3641.07895,
+    -41.88251
+   ],
+   [
+    2505.04169,
+    3641.07895,
+    41.71779
+   ]
+  ],
+  "tris": 22381,
+  "uv": 1,
+  "verts": 66103,
+  "geometry": "e58ec63e6e6d9a72f0992489282dc5c3597e884a0f94540463907e0d67bfb460",
+  "offsetCM": 0.00019,
+  "sha": "ca967e8b3aab7fa8265b6cdb880a9aa075381c759adf58e1392e735d50e88c27"
+ },
+ "SM_Arrival_Slips_Cloth_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Slips_Cloth_Detail",
+  "before": 7144,
+  "method": "Woven drape, compressed seams",
+  "rolled": 12,
+  "sourceFaces": 7144,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1458.53491,
+    -182.08779,
+    -0.1482
+   ],
+   [
+    1458.5433,
+    182.07667,
+    0.15342
+   ]
+  ],
+  "tris": 7168,
+  "uv": 1,
+  "verts": 3660,
+  "geometry": "adba3a73b833dc2fd37918b3dd76d232d43ea3c16e475d83b3b56bd1881f0ae2",
+  "offsetCM": 0.01266,
+  "sha": "ffe84b5e6f72c615189d078cc5bf929bff1c998d209cf0d62ee6b5fcd30c5608"
+ },
+ "SM_Arrival_Spurs_Bark_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Spurs_Bark_Detail",
+  "before": 2000,
+  "method": "Asymmetric bough and canopy silhouette",
+  "rolled": 750,
+  "sourceFaces": 2000,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -188.05141,
+    -192.25104,
+    -98.60709
+   ],
+   [
+    189.91909,
+    188.06049,
+    98.54648
+   ]
+  ],
+  "tris": 3500,
+  "uv": 1,
+  "verts": 2750,
+  "geometry": "5db00650b0232394de900f7022bc7b13d5c0e2df400b21c45107f039989def56",
+  "offsetCM": 2.30007,
+  "sha": "83accbe0f794a09a3ca0fb4c7e71d83673af5e6a30087a71b9e7306a6190665c"
+ },
+ "SM_Arrival_Thicket_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Thicket_Ink_Detail",
+  "before": 19200,
+  "method": "Mask contours and letter spacing",
+  "rolled": 5169,
+  "sourceFaces": 19200,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1801.47209,
+    -2041.47587,
+    -36.46823
+   ],
+   [
+    1801.47209,
+    2041.47587,
+    36.23234
+   ]
+  ],
+  "tris": 24369,
+  "uv": 1,
+  "verts": 62769,
+  "geometry": "dec8329841b4bcd8837f250ea769c4c1434d25fee625bd8d6f5896459a2ab6a8",
+  "offsetCM": 8e-05,
+  "sha": "942f583eec59217000aa6f874492ddfae7c3cf588150ee3b92cda5d201f48678"
+ },
+ "SM_Arrival_Threshold_Lime": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Threshold_Lime",
+  "before": 432,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 432,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -9.77964,
+    -900.11635,
+    -170.49999
+   ],
+   [
+    9.82275,
+    900.16356,
+    170.49999
+   ]
+  ],
+  "tris": 432,
+  "uv": 1,
+  "verts": 224,
+  "geometry": "cc889911b6bc978e7f55e962577812a78331c48f387d856650c2a8d1040df041",
+  "offsetCM": 0.17267,
+  "sha": "108462100a15aaa49c8f240c6146558e56f8a171420c11909afbabd79dc105c3"
+ },
+ "SM_Arrival_Threshold_Lime_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Threshold_Lime_Detail",
+  "before": 216,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 216,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -11.63284,
+    -900.18501,
+    -6.0
+   ],
+   [
+    11.63946,
+    900.01326,
+    6.0
+   ]
+  ],
+  "tris": 216,
+  "uv": 1,
+  "verts": 112,
+  "geometry": "c20bc2eda86a086d0716d239055ded09edbd98deba1a69dd988be6fb61add55c",
+  "offsetCM": 0.18501,
+  "sha": "410e84ba1bd964adc111233f0e10e430d7a86e45da8b3caa1ca8abb3a3123512"
+ },
+ "SM_Arrival_Threshold_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Threshold_Patina",
+  "before": 648,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 648,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -79.5599,
+    -899.9979,
+    -21.75
+   ],
+   [
+    79.58643,
+    900.11911,
+    21.75
+   ]
+  ],
+  "tris": 648,
+  "uv": 1,
+  "verts": 336,
+  "geometry": "6de127800c4527f45ddedbf5ba568f428c02f329d5c4c60c222dbfe082939bc4",
+  "offsetCM": 0.11911,
+  "sha": "41dc81f032721a43870dbda3fc3d8d42ec52beeb68ced5f34ae343036e2e9ed4"
+ },
+ "SM_Arrival_Threshold_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Threshold_Patina_Detail",
+  "before": 432,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 432,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -26.05869,
+    -155.62683,
+    -28.5
+   ],
+   [
+    26.01707,
+    155.55333,
+    28.5
+   ]
+  ],
+  "tris": 432,
+  "uv": 1,
+  "verts": 224,
+  "geometry": "e12f6b57ef6df3d95adc0ce695bcd60d47420cf471d1cbe96ba69816ce242d94",
+  "offsetCM": 0.12683,
+  "sha": "f5f3b7ecb168d649d094bf2b85a9e1b939d97813e5543749be2623d00cb2c602"
+ },
+ "SM_Arrival_Threshold_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Threshold_Steel_Detail",
+  "before": 1944,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 1944,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2085.54974,
+    -456.88577,
+    -93.625
+   ],
+   [
+    2085.49099,
+    457.09195,
+    93.625
+   ]
+  ],
+  "tris": 1944,
+  "uv": 1,
+  "verts": 1008,
+  "geometry": "309d562112f88a52a8d945d4ce43ab7f399f73ad85bfcb20da6ce920b56f6a4a",
+  "offsetCM": 0.11423,
+  "sha": "fdf20fff0f13650d1efa255de9647cc341534f8cdc64ad6e64330212646068f9"
+ },
+ "SM_Arrival_Threshold_Wood": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Threshold_Wood",
+  "before": 864,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 864,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -25.09415,
+    -165.66991,
+    -21.75
+   ],
+   [
+    24.9699,
+    165.6262,
+    21.75
+   ]
+  ],
+  "tris": 864,
+  "uv": 1,
+  "verts": 448,
+  "geometry": "7defe874372632236d4dd861f129a00b03fb9eef90aee2443cf4f9b35551beaf",
+  "offsetCM": 0.16991,
+  "sha": "5bd5c7b29bbf02618b46a00f8903aab0f76a4bbfd1386b5599787cefff8ed775"
+ },
+ "SM_Arrival_Threshold_Wood_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Threshold_Wood_Detail",
+  "before": 216,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 216,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -10.56833,
+    -900.02689,
+    -2.0
+   ],
+   [
+    10.56946,
+    900.09031,
+    2.0
+   ]
+  ],
+  "tris": 216,
+  "uv": 1,
+  "verts": 112,
+  "geometry": "f16706db9846f1a86cac16ad34ac0e2f458ea09f7cb7bb8a0f1f7bbf381f5d1d",
+  "offsetCM": 0.09031,
+  "sha": "c3361127ab5973ca63ea9b5a08e69447099d81b477b04d983df10073f4b1f016"
+ },
+ "SM_Arrival_Vents_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Vents_Steel_Detail",
+  "before": 3888,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 3888,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1029.52871,
+    -2.142,
+    -12.05
+   ],
+   [
+    1029.56629,
+    2.14199,
+    12.05
+   ]
+  ],
+  "tris": 3888,
+  "uv": 1,
+  "verts": 2016,
+  "geometry": "bf90215f298ac2f3a4b177e64a61ed9ced8214585648af5ec00ce0daf4b9fbc7",
+  "offsetCM": 0.14191,
+  "sha": "59bbe8ca848812389869df28ff25d8fe06bd5b58df2c0be8066bdaabe44b8f9b"
+ },
+ "SM_Arrival_Windbreak_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Arrival_Windbreak_Ink_Detail",
+  "before": 9880,
+  "method": "Mask contours and letter spacing",
+  "rolled": 19000,
+  "sourceFaces": 9880,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -12223.71826,
+    -12150.33875,
+    -964.7316
+   ],
+   [
+    12223.71826,
+    12150.33875,
+    964.73064
+   ]
+  ],
+  "tris": 34200,
+  "uv": 1,
+  "verts": 35720,
+  "geometry": "e45590bb676818e9f6e83a48b8a630d9fe1485feb84c1e760ba33285f34de9e7",
+  "offsetCM": 0.00049,
+  "sha": "17de10fe23de3980e038d9fe5c16e59c837e8af9f3b7f734b6f990fdbe4e093c"
+ },
+ "SM_Campus_Basement_Ceramic_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Ceramic_Detail",
+  "before": 1536,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 1536,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1813.02013,
+    -554.38542,
+    -2.34939
+   ],
+   [
+    1813.05408,
+    554.38433,
+    2.34939
+   ]
+  ],
+  "tris": 1536,
+  "uv": 1,
+  "verts": 1024,
+  "geometry": "e9265b522ee3636ac172a3e766b42aff589a1064ca0ef21c99148ee1cad498a8",
+  "offsetCM": 0.05408,
+  "sha": "a29bb6ef03608188795e61c5d6bfd054ea5bb8f88943bc3c52cc1d78cbbb2a80"
+ },
+ "SM_Campus_Basement_Cloth_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Cloth_Detail",
+  "before": 8520,
+  "method": "Woven drape, compressed seams",
+  "rolled": 96,
+  "sourceFaces": 8520,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1107.88288,
+    -135.16282,
+    -82.00034
+   ],
+   [
+    1107.78093,
+    134.33447,
+    82.2708
+   ]
+  ],
+  "tris": 8712,
+  "uv": 1,
+  "verts": 4477,
+  "geometry": "f295a122f208c914a348f738f01d4a281de6da1d960f83a3cbb701c0bf3c710d",
+  "offsetCM": 0.91291,
+  "sha": "56d14c04c6379b594fe8f73c24fd5770825f3fc210f0a8fe80fbc6f3115bbbb0",
+  "beforeFrame": "bbb516dfc8945a891f8ef1a9bace899e3a953d52976d4e4873c22bcb901cc7d1",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_Campus_Basement_Lime": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Lime",
+  "before": 2592,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 2592,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2309.84211,
+    -1209.91278,
+    -170.99999
+   ],
+   [
+    2309.66091,
+    1209.66091,
+    170.99999
+   ]
+  ],
+  "tris": 2592,
+  "uv": 1,
+  "verts": 1344,
+  "geometry": "9a22062ba857399d4fd282f46538baac7d00b39c6f534097d4864e4c2d22891b",
+  "offsetCM": 0.26251,
+  "sha": "0a4f294e6cee7d30d77c53dcc9a66d49d5a76cef57bfc0f4edec996c14890078"
+ },
+ "SM_Campus_Basement_Lime_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Lime_Detail",
+  "before": 1080,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 1080,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2311.52287,
+    -1211.71341,
+    -7.0
+   ],
+   [
+    2311.68327,
+    1211.58638,
+    7.0
+   ]
+  ],
+  "tris": 1080,
+  "uv": 1,
+  "verts": 560,
+  "geometry": "ba5d23a7a9bbcdb468e7cb7944a4c0fb91730646c0615732cc3f020b0328c214",
+  "offsetCM": 0.21329,
+  "sha": "e2ce0704238e44b85fae7bfcf871f240c6fb04513268b56e0e8e78148f21f76a"
+ },
+ "SM_Campus_Basement_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Patina",
+  "before": 4536,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 4536,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2310.52322,
+    -1210.6123,
+    -115.0
+   ],
+   [
+    2310.50072,
+    1210.49805,
+    115.0
+   ]
+  ],
+  "tris": 4536,
+  "uv": 1,
+  "verts": 2352,
+  "geometry": "4d671b9e5e8b93950d545dcce3aae23d1dbf867837f2d9b63c25f6f37dab51fc",
+  "offsetCM": 0.11218,
+  "sha": "e396149a48789d90ba080d15bd98b567b62ff80041676cab51a1840bff805534"
+ },
+ "SM_Campus_Basement_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Patina_Detail",
+  "before": 33760,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 33760,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1819.06052,
+    -987.5617,
+    -226.0
+   ],
+   [
+    1819.04831,
+    987.48989,
+    226.0
+   ]
+  ],
+  "tris": 33760,
+  "uv": 1,
+  "verts": 20528,
+  "geometry": "ebffe404a821c8256a5bde573aab3d6f6efa4217606c3e208277551def9f1bec",
+  "offsetCM": 0.1416,
+  "sha": "24a8ab2e4fb0f922f34bfd36ab5828f3a5c55b3f2eeea32383c973b9ded93034"
+ },
+ "SM_Campus_Basement_Rubber_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Rubber_Detail",
+  "before": 1536,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 1536,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -845.04099,
+    -29.14199,
+    -5.99194
+   ],
+   [
+    845.01009,
+    29.13152,
+    5.98968
+   ]
+  ],
+  "tris": 1536,
+  "uv": 1,
+  "verts": 960,
+  "geometry": "ef080352159d8179e0f6271349e46a3e833886d7b6564f338cc9c9a63844e091",
+  "offsetCM": 0.14192,
+  "sha": "f1bfb35f248521e33b0a361fce89cdd217ee04cc2b80b1d2331b960b94f6e9a9"
+ },
+ "SM_Campus_Basement_Steel": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Steel",
+  "before": 7404,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 7404,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2046.82865,
+    -853.74174,
+    -221.94998
+   ],
+   [
+    2046.72966,
+    853.47919,
+    221.94989
+   ]
+  ],
+  "tris": 7404,
+  "uv": 1,
+  "verts": 4152,
+  "geometry": "eaa6827cce08eec01fa129f504798aba058d4df7f47480598bfdcdb7dbc93373",
+  "offsetCM": 0.14183,
+  "sha": "47643e34e4ef677b4d59b08accaef8805f22a100ddc3960252ea45befdafcd2a"
+ },
+ "SM_Campus_Basement_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Steel_Detail",
+  "before": 24708,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 24708,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2275.09193,
+    -984.01842,
+    -265.5
+   ],
+   [
+    2275.09308,
+    984.03177,
+    265.5
+   ]
+  ],
+  "tris": 24708,
+  "uv": 1,
+  "verts": 13864,
+  "geometry": "e21c8cd6b15670dc5fef888d3809c6461977c12566818d61bee4cc97daab0238",
+  "offsetCM": 0.14169,
+  "sha": "3a323ce414fa030688e8c1c0085f9f004097c81db0e51a2ef13abee12ead02f1"
+ },
+ "SM_Campus_Basement_Terrazzo": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Terrazzo",
+  "before": 1056,
+  "method": "Stone arris and rain erosion",
+  "rolled": 448,
+  "sourceFaces": 1056,
+  "collapsed": 39,
+  "culled": 4,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": true,
+  "box": [
+   [
+    -2300.17548,
+    -1200.17347,
+    -189.00245
+   ],
+   [
+    2300.22392,
+    1200.2059,
+    189.26305
+   ]
+  ],
+  "tris": 3899,
+  "uv": 1,
+  "verts": 1843,
+  "geometry": "ac4793e755c82881943384a482ec4a3aa09ecd2b498495813afd8acf60e1c03f",
+  "used": [
+   0
+  ],
+  "offsetCM": 0.25969,
+  "sha": "28dbba8db85e963d2109aacf705545b559dffb397ed313ed48eb52be0e3d147b",
+  "beforeFrame": "05dc6d8de6109b2d2e88f934025c9b32545c0139c9dd54285a90b3453dbaa993",
+  "frameFallback": 166,
+  "explicitFrames": true
+ },
+ "SM_Campus_Basement_Wood": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Wood",
+  "before": 3720,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 3720,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1631.61907,
+    -891.35609,
+    -229.57499
+   ],
+   [
+    1631.62003,
+    891.30278,
+    229.57463
+   ]
+  ],
+  "tris": 3720,
+  "uv": 1,
+  "verts": 2000,
+  "geometry": "d7be7e594aab24fb2459ecd6f3e873e235e0a80225f72ac87680899e4f4bb542",
+  "offsetCM": 0.12003,
+  "sha": "625d444c2ba55e4d2a3abd484b2f44affa4e947dd3e23309d1680f4476e367e7"
+ },
+ "SM_Campus_Basement_Wood_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Basement_Wood_Detail",
+  "before": 1404,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 1404,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2310.57167,
+    -1210.51054,
+    -51.75
+   ],
+   [
+    2310.59895,
+    1210.58874,
+    51.75
+   ]
+  ],
+  "tris": 1404,
+  "uv": 1,
+  "verts": 728,
+  "geometry": "6cc5c0d887b2d00018d96f703b9b734dbcad812ca5fe754fcc454ba060a8bf7f",
+  "offsetCM": 0.09895,
+  "sha": "64b5ee72aea2d050766a69b7911b981f5ced554e87539c063b844f9598aaa60b"
+ },
+ "SM_Campus_Clinic_Ceramic_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Ceramic_Detail",
+  "before": 960,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 960,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1603.22704,
+    -798.25878,
+    -9.84936
+   ],
+   [
+    1603.05901,
+    798.22879,
+    9.84936
+   ]
+  ],
+  "tris": 960,
+  "uv": 1,
+  "verts": 640,
+  "geometry": "2b1f9d00969b0b2162add2aed6fe8b224d5eba7dca2bd0d9cacf1903c2e5f70d",
+  "offsetCM": 0.22704,
+  "sha": "f1543e329d2c18fc389119a7b606b26931addc3d6c459983cb28b20c49794612"
+ },
+ "SM_Campus_Clinic_Lime": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Lime",
+  "before": 2496,
+  "method": "Stone arris and rain erosion",
+  "rolled": 960,
+  "sourceFaces": 2496,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": true,
+  "box": [
+   [
+    -2109.82571,
+    -1405.83239,
+    -180.7639
+   ],
+   [
+    2109.91268,
+    1406.05621,
+    180.76056
+   ]
+  ],
+  "tris": 8124,
+  "uv": 1,
+  "verts": 3944,
+  "geometry": "99b831dae8ae37712f0ed94e968ed65324f808ae6c4a6b5a222d67a55d77cf3b",
+  "offsetCM": 0.26532,
+  "sha": "c0bc711d1c8aeb9001801830e7247021cfee06b213858bc2d490a3e1407d7b15"
+ },
+ "SM_Campus_Clinic_Lime_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Lime_Detail",
+  "before": 540,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 540,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2111.61442,
+    -905.83916,
+    -6.0
+   ],
+   [
+    2111.59077,
+    905.76563,
+    6.0
+   ]
+  ],
+  "tris": 540,
+  "uv": 1,
+  "verts": 280,
+  "geometry": "20545fb38020ab2708635093d771c121ab007834906542400e38db989e400fff",
+  "offsetCM": 0.11442,
+  "sha": "1f0cd70b4e2808d6503263ee950f83fafec485c5121ff4c7e84a03ea6b8b496f"
+ },
+ "SM_Campus_Clinic_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Patina",
+  "before": 1188,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 1188,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2111.76491,
+    -906.49729,
+    -115.0
+   ],
+   [
+    2111.78837,
+    906.58007,
+    115.0
+   ]
+  ],
+  "tris": 1188,
+  "uv": 1,
+  "verts": 616,
+  "geometry": "5a4d842e62f8c898a7e5c87d4b197ac5f7c9bb6e3a3d341a50f16a34d4c1fc59",
+  "offsetCM": 0.08025,
+  "sha": "12d845b433b043fe71c6cde030899e3664ed0a48bbb13734f0dc667cafea9823"
+ },
+ "SM_Campus_Clinic_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Patina_Detail",
+  "before": 3600,
+  "method": "Rolled steel and stress bends",
+  "rolled": 1048,
+  "sourceFaces": 3600,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": true,
+  "box": [
+   [
+    -2100.98362,
+    -1250.11387,
+    -134.0094
+   ],
+   [
+    2101.01929,
+    1250.13657,
+    134.00869
+   ]
+  ],
+  "tris": 8288,
+  "uv": 1,
+  "verts": 4174,
+  "geometry": "5e77d3239e75a26b4d551dfa823634a5956020a5d0e1c2c8a3e9238c29d938ad",
+  "offsetCM": 0.11301,
+  "sha": "1f03e184bc239f81a2d561eb30baa4ceb7abedb3ae6940a3fab23b840ed208e5",
+  "beforeFrame": "13d3afae6c3eacf4d4b4c4d7c40b42527751c9df8fcac579176ec9cde71c57a4",
+  "frameFallback": 47,
+  "explicitFrames": true
+ },
+ "SM_Campus_Clinic_Steel": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Steel",
+  "before": 432,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 432,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -318.32151,
+    -539.89048,
+    -12.0
+   ],
+   [
+    318.28322,
+    539.79645,
+    12.0
+   ]
+  ],
+  "tris": 432,
+  "uv": 1,
+  "verts": 224,
+  "geometry": "98bef9a0db65bd0b05cab90f98cdc29f8045c1baf28ebf6fc214c4ba75394780",
+  "offsetCM": 0.14042,
+  "sha": "48b9ae040a94ae00919c3a859135fe46a3b8a5ae7cad8a8c84847a477a25f151"
+ },
+ "SM_Campus_Clinic_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Steel_Detail",
+  "before": 13824,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 13824,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2087.45728,
+    -915.64198,
+    -134.25
+   ],
+   [
+    2087.5351,
+    915.64093,
+    134.25
+   ]
+  ],
+  "tris": 13824,
+  "uv": 1,
+  "verts": 7168,
+  "geometry": "f59283766398ab38ab6d59ceedefb9b3ebbe3ca4a7228e5e6cae69b6312987c5",
+  "offsetCM": 0.1418,
+  "sha": "272c63298627171015950eedeb8d479e3d8bbe672d6e0852a43d3bd00dd25ac0"
+ },
+ "SM_Campus_Clinic_Terrazzo": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Terrazzo",
+  "before": 576,
+  "method": "Stone arris and rain erosion",
+  "rolled": 136,
+  "sourceFaces": 576,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": true,
+  "box": [
+   [
+    -2100.19302,
+    -1407.21655,
+    -57.50507
+   ],
+   [
+    2100.14362,
+    1407.00951,
+    57.64422
+   ]
+  ],
+  "tris": 1312,
+  "uv": 1,
+  "verts": 560,
+  "geometry": "5aea1c892029c71e8f1a2d3076ad34fa8399b2b1a7938ccce6fa19b4c35a3a18",
+  "offsetCM": 0.203,
+  "sha": "be26c890914220794ca9b42663b2f692596c5bdc728891e8cb4a379e7432c760",
+  "beforeFrame": "f108c3a90e709bb3bc956c762a0e6477c591e4472db96b0ba2953249d9ba4ee2",
+  "frameFallback": 51,
+  "explicitFrames": true
+ },
+ "SM_Campus_Clinic_Wood_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Clinic_Wood_Detail",
+  "before": 540,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 540,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2110.54802,
+    -905.24693,
+    -2.0
+   ],
+   [
+    2110.55126,
+    905.35517,
+    2.0
+   ]
+  ],
+  "tris": 540,
+  "uv": 1,
+  "verts": 280,
+  "geometry": "8caa909d424338aeb6e460b077e588a324881070d61ffadae57e8e1e37f25f6b",
+  "offsetCM": 0.10499,
+  "sha": "4d01b9331eeaa9a47116d3ec52a2a061ce326879082df6d5cc1e2c051c16a9db"
+ },
+ "SM_Campus_Court_Steel": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Court_Steel",
+  "before": 384,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 384,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -785.99777,
+    -4.13534,
+    -84.5
+   ],
+   [
+    786.06334,
+    4.01685,
+    84.5
+   ]
+  ],
+  "tris": 384,
+  "uv": 1,
+  "verts": 256,
+  "geometry": "85a129a8e77b1f6ad2ccbd570970313a6708112369a05ff645f37a88bfd2063b",
+  "offsetCM": 0.13614,
+  "sha": "fa7186e4c881d12851aabdd9303f3e5af66042489edeaa52cf1b4323eb928333"
+ },
+ "SM_Campus_Court_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Court_Steel_Detail",
+  "before": 216,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 216,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -810.00357,
+    -2.12154,
+    -28.25
+   ],
+   [
+    810.00414,
+    2.13538,
+    28.25
+   ]
+  ],
+  "tris": 216,
+  "uv": 1,
+  "verts": 112,
+  "geometry": "2489bdd5169924db43643464f09195d13fc9900f71898d5eaed0ceca13ab21a6",
+  "offsetCM": 0.13531,
+  "sha": "e6380e16a349b2abf70b8ed1c7f6e32922345bb7374d4a57ae91d3fcd94d72d7"
+ },
+ "SM_Campus_Court_Stone": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Court_Stone",
+  "before": 3456,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 3456,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -316.61117,
+    -316.7613,
+    -18.0
+   ],
+   [
+    316.52906,
+    316.64329,
+    18.0
+   ]
+  ],
+  "tris": 3456,
+  "uv": 1,
+  "verts": 1792,
+  "geometry": "a864cf315d43f08133ccb8499934289599c38921c84deb8997603d4664f476c2",
+  "offsetCM": 0.2613,
+  "sha": "31ebb3ef77480723b677eab49a548f4e04a9eea47e606893685782dbed2cda5e"
+ },
+ "SM_Campus_Duty_Cloth_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Cloth_Detail",
+  "before": 25380,
+  "method": "Woven drape, compressed seams",
+  "rolled": 36,
+  "sourceFaces": 25380,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1546.29707,
+    -181.61027,
+    -73.01304
+   ],
+   [
+    1545.87307,
+    181.66416,
+    73.27664
+   ]
+  ],
+  "tris": 25452,
+  "uv": 1,
+  "verts": 12996,
+  "geometry": "1172b5da92adeb3f50e687576fa5dcc407853e436cf2fb017907186fb3b86181",
+  "offsetCM": 0.91402,
+  "sha": "5693aa067c8dfd63f04f54fe38d5bb647df3471bcb3f8578c122e4eddd6237ab",
+  "beforeFrame": "c3b371b577b9e44c491d6efba596e46df4e8ce5e6b2443e2b31f307673bbb92e",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_Campus_Duty_Lime": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Lime",
+  "before": 2268,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 2268,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3599.99847,
+    -684.89118,
+    -169.99999
+   ],
+   [
+    3600.09537,
+    685.06708,
+    169.99999
+   ]
+  ],
+  "tris": 2268,
+  "uv": 1,
+  "verts": 1176,
+  "geometry": "7d8ad0ce870ae472c1d35015a8d5810ba97e6bc4924b107ce0a9832d66227e70",
+  "offsetCM": 0.24201,
+  "sha": "f8e7fc328120259ca9f97c554f40c0c91756302412aaa790d53c188a353adaeb"
+ },
+ "SM_Campus_Duty_Lime_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Lime_Detail",
+  "before": 864,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 864,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3600.00839,
+    -685.97121,
+    -6.0
+   ],
+   [
+    3600.12627,
+    685.95972,
+    6.0
+   ]
+  ],
+  "tris": 864,
+  "uv": 1,
+  "verts": 448,
+  "geometry": "e34d1f8c9c6535a3e78a4e8961346a5a30b2063b6a7fc9f43080cae594c1a760",
+  "offsetCM": 0.2209,
+  "sha": "641091cb7a8d012b4b898c9945dcbdf81a6f54592bb9d478c0bfb167fb872727"
+ },
+ "SM_Campus_Duty_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Patina",
+  "before": 9720,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 9720,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3600.04311,
+    -1621.89159,
+    -115.0
+   ],
+   [
+    3600.07172,
+    1621.74931,
+    115.0
+   ]
+  ],
+  "tris": 9720,
+  "uv": 1,
+  "verts": 5040,
+  "geometry": "fad2b6dc32f003824c497ab0d1c26b103f934ab7710751c8828ff403fa0bd8ee",
+  "offsetCM": 0.14171,
+  "sha": "246af588bed6faf12612d27cb8bcfd09888b219ec40aaba95ed063af35904118"
+ },
+ "SM_Campus_Duty_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Patina_Detail",
+  "before": 14920,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 14920,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2559.21345,
+    -1576.14193,
+    -86.5
+   ],
+   [
+    2559.23538,
+    1576.14193,
+    86.5
+   ]
+  ],
+  "tris": 14920,
+  "uv": 1,
+  "verts": 7744,
+  "geometry": "939cfa6d36110f996127c940018f68e41237415705d4ec0e4b0f180a0b0dd891",
+  "offsetCM": 0.14205,
+  "sha": "5a778c94fd8c0701f4013fb9c6cdf71c21e7f597516a3d0313fa2f182599a69a"
+ },
+ "SM_Campus_Duty_Steel": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Steel",
+  "before": 3024,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 3024,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2433.30784,
+    -658.10099,
+    -93.5
+   ],
+   [
+    2433.29697,
+    658.14199,
+    93.5
+   ]
+  ],
+  "tris": 3024,
+  "uv": 1,
+  "verts": 1568,
+  "geometry": "8195a84edf78989e5623664c24c47c928ac53dacf9721236f775d3a043984cc7",
+  "offsetCM": 0.14193,
+  "sha": "f894b9c92a8f5e98d5297e7bbd6d4549f4dbf6ad77558c7d3a0ce8df5abecd44"
+ },
+ "SM_Campus_Duty_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Steel_Detail",
+  "before": 34776,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 34776,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2763.53741,
+    -1639.5895,
+    -131.25
+   ],
+   [
+    2763.55495,
+    1639.64195,
+    131.25
+   ]
+  ],
+  "tris": 34776,
+  "uv": 1,
+  "verts": 18032,
+  "geometry": "02e86bb74a2eb1b20a96fd6505501e9504a4dc89401fa8503c0e11890991cfc6",
+  "offsetCM": 0.14183,
+  "sha": "db13198a09fefd8020a2957b255def7cd28edc5acf8208247b5baabe3d36ec4a"
+ },
+ "SM_Campus_Duty_Wood": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Wood",
+  "before": 11016,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 11016,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2656.11877,
+    -1420.52021,
+    -43.0
+   ],
+   [
+    2656.05869,
+    1420.50562,
+    43.0
+   ]
+  ],
+  "tris": 11016,
+  "uv": 1,
+  "verts": 5712,
+  "geometry": "45ec1ef582d657e06b42b15eb13c2399244732505a44dd8723ef337f5de14cea",
+  "offsetCM": 0.17023,
+  "sha": "c60ee0044fee55055de2b6d7868d5b49f89d2aaf0e8f0887f065734425074f80"
+ },
+ "SM_Campus_Duty_Wood_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Duty_Wood_Detail",
+  "before": 1188,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 1188,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3599.99657,
+    -685.36243,
+    -51.75
+   ],
+   [
+    3600.11902,
+    685.32887,
+    51.75
+   ]
+  ],
+  "tris": 1188,
+  "uv": 1,
+  "verts": 616,
+  "geometry": "7420b7ecc32e5c84db3fb928f5ae820054930d4d496fd82083e6c4ad4e9e1432",
+  "offsetCM": 0.11902,
+  "sha": "2a832ea7400829dbcf1234160dd66264a6ef025e5c12ced7eaf5ce35bd87ccfc"
+ },
+ "SM_Campus_Ground_Moss": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Ground_Moss",
+  "before": 432,
+  "method": "Reprofiled joinery",
+  "rolled": 200,
+  "sourceFaces": 432,
+  "collapsed": 36,
+  "culled": 3,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": true,
+  "box": [
+   [
+    -26000.11902,
+    -26000.11292,
+    -310.00171
+   ],
+   [
+    26000.0946,
+    26000.18005,
+    310.00557
+   ]
+  ],
+  "tris": 1640,
+  "uv": 1,
+  "verts": 814,
+  "geometry": "2ccd9bb4bea66e4cd9855b48481e544abd65a95a0ffd2d9cb1b612c3c229daa2",
+  "used": [
+   0
+  ],
+  "offsetCM": 0.16833,
+  "sha": "42210214845f54a3d41902d2e5619b8a62dae9d403dc9e5b63f5cdfe8c078e36",
+  "beforeFrame": "0e6caf4fa855fcc59deda5c9c357d87648d5c20f25b319445aee5d3fff71f420",
+  "frameFallback": 45,
+  "explicitFrames": true
+ },
+ "SM_Campus_Ground_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Ground_Patina",
+  "before": 5484,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 5484,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -526.49951,
+    -3184.88064,
+    -217.24999
+   ],
+   [
+    526.53203,
+    3184.88922,
+    217.24999
+   ]
+  ],
+  "tris": 5484,
+  "uv": 1,
+  "verts": 3384,
+  "geometry": "d586f3429018921725f154a8ca55e3e9a83cbdd09d356dc23513b206fed31efb",
+  "offsetCM": 0.13922,
+  "sha": "c4cf3e4be8d21e13f4af8472c0d6497d8218a8a44bb1e88e23e85bcf53fb9a47"
+ },
+ "SM_Campus_Ground_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Ground_Patina_Detail",
+  "before": 1944,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 1944,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -535.09302,
+    -2928.84903,
+    -186.0
+   ],
+   [
+    535.08725,
+    2928.89175,
+    186.0
+   ]
+  ],
+  "tris": 1944,
+  "uv": 1,
+  "verts": 1008,
+  "geometry": "34e58a6f77591bb78ea66bdcf6c9700b0f900ddaad03eac0d4c94f18ae776cb0",
+  "offsetCM": 0.14175,
+  "sha": "2d532be43f08d9138d5cc149379197b1cc2968f3afeea31bebd5464efc982c01"
+ },
+ "SM_Campus_Ground_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Ground_Steel_Detail",
+  "before": 4212,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 4212,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -531.00777,
+    -3188.10349,
+    -218.24999
+   ],
+   [
+    531.05254,
+    3188.04836,
+    218.24999
+   ]
+  ],
+  "tris": 4212,
+  "uv": 1,
+  "verts": 2184,
+  "geometry": "0122357e4fc1825632cfcb51145e9139c4b6b56cf61a2bad15b03ff08aa0bfc4",
+  "offsetCM": 0.10349,
+  "sha": "8fafe000657ccb8abded3e3c90a059ce9c7057f8c3cf39c9bcc2ad3b928c942f"
+ },
+ "SM_Campus_Ground_Terrazzo": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Ground_Terrazzo",
+  "before": 216,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 216,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2400.00286,
+    -4445.04242,
+    -9.0
+   ],
+   [
+    2400.00801,
+    4445.05615,
+    9.0
+   ]
+  ],
+  "tris": 216,
+  "uv": 1,
+  "verts": 112,
+  "geometry": "e418218541b97fe343d7ea3a14b1a1b523f98b230f52a63544f860c491095857",
+  "offsetCM": 0.05566,
+  "sha": "5d9d00d4d457a3c1797c3c53faa2ac6f87f8f507f6cfa65c0bafe6a55c62eb67"
+ },
+ "SM_Campus_Ground_Wood": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Ground_Wood",
+  "before": 1728,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 1728,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -535.79941,
+    -131.63878,
+    -21.75
+   ],
+   [
+    535.81614,
+    131.67362,
+    21.75
+   ]
+  ],
+  "tris": 1728,
+  "uv": 1,
+  "verts": 896,
+  "geometry": "287e946f2d8a0668b5616961df5aef3d8f4ff23db643532733de241824af0313",
+  "offsetCM": 0.17357,
+  "sha": "f1dc54623b1ee2980297976410176441642781539b7d44972d5ba651fb6d00c5"
+ },
+ "SM_Campus_Inner_Ceramic_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Ceramic_Detail",
+  "before": 648,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 648,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -685.63514,
+    -424.7117,
+    -12.5
+   ],
+   [
+    685.62675,
+    424.52188,
+    12.5
+   ]
+  ],
+  "tris": 648,
+  "uv": 1,
+  "verts": 336,
+  "geometry": "3d6b46016e0d6e93a31551253f91cfa049f2fee6e670ed5cabab56752d195ed1",
+  "offsetCM": 0.21164,
+  "sha": "63cc5a7db40aa988739b5e63248e3989ad45870e5338039a4cca4ff2c51fba13"
+ },
+ "SM_Campus_Inner_Cloth": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Cloth",
+  "before": 1128,
+  "method": "Woven drape, compressed seams",
+  "rolled": 372,
+  "sourceFaces": 1128,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -781.31647,
+    -466.81056,
+    -9.2613
+   ],
+   [
+    781.4075,
+    466.79573,
+    9.50902
+   ]
+  ],
+  "tris": 1872,
+  "uv": 1,
+  "verts": 948,
+  "geometry": "bea56d4945434921f8987427444060dde2ee9e52a88c4a614a48073eccd13301",
+  "offsetCM": 0.8105,
+  "sha": "87f6c337c33cba464c06348d07d22a1cb80d145d72d44f3ae4492a294c7b4460"
+ },
+ "SM_Campus_Inner_Cloth_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Cloth_Detail",
+  "before": 6180,
+  "method": "Woven drape, compressed seams",
+  "rolled": 1260,
+  "sourceFaces": 6180,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2954.31614,
+    -562.15944,
+    -86.00968
+   ],
+   [
+    2954.34246,
+    562.17928,
+    85.81559
+   ]
+  ],
+  "tris": 8700,
+  "uv": 1,
+  "verts": 4501,
+  "geometry": "90cb78e9ddaaad76e0f891f26d5e7fbb39d296aedf7f4b3f88571bf056136eee",
+  "offsetCM": 0.91805,
+  "sha": "bc163d36e6b72da83110c7cce5bc7d10101896891832916e857dcaca900ab71e",
+  "beforeFrame": "c5dcc285f64deca96e52e495079c4fc1a83934dcd387be0f0c9db1191bdad622",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_Campus_Inner_Lime": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Lime",
+  "before": 2700,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 2700,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3600.00038,
+    -670.02697,
+    -169.99999
+   ],
+   [
+    3600.13733,
+    670.081,
+    169.99999
+   ]
+  ],
+  "tris": 2700,
+  "uv": 1,
+  "verts": 1400,
+  "geometry": "44e8942dba16dc7f28fe31bfff6e35ab265ee6ef20e1de581fcf43beba2ac1bf",
+  "offsetCM": 0.25593,
+  "sha": "b78acf9b79121a3932b1ce59a02095874c8889f5707e129d5b8d1aad00606eaa"
+ },
+ "SM_Campus_Inner_Lime_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Lime_Detail",
+  "before": 864,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 864,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3599.98817,
+    -670.82105,
+    -6.0
+   ],
+   [
+    3600.15259,
+    670.92357,
+    6.0
+   ]
+  ],
+  "tris": 864,
+  "uv": 1,
+  "verts": 448,
+  "geometry": "1942dfb25b8c75456f6af22f31d73f342421efcbde66472bb9bf7cfe3f0af188",
+  "offsetCM": 0.17351,
+  "sha": "0549669f9d81cbb073349fe7889063bb0d4684584f4f1637ae3a175169c03f9f"
+ },
+ "SM_Campus_Inner_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Patina",
+  "before": 11820,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 11820,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3600.01678,
+    -736.88054,
+    -115.0
+   ],
+   [
+    3600.01297,
+    736.89198,
+    115.0
+   ]
+  ],
+  "tris": 11820,
+  "uv": 1,
+  "verts": 6936,
+  "geometry": "cf8533f4ed76d157ec62dd54df0ac00e2de4ae849385891fa61b2cb353631d2f",
+  "offsetCM": 0.14192,
+  "sha": "ed3ad8936ff66916b68b2ecc6f63af1597ad1c75d3cd72333b6e7d448ee1079f"
+ },
+ "SM_Campus_Inner_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Patina_Detail",
+  "before": 17241,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 17241,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3355.52826,
+    -727.14152,
+    -105.74795
+   ],
+   [
+    3355.53589,
+    727.20532,
+    105.70219
+   ]
+  ],
+  "tris": 17241,
+  "uv": 1,
+  "verts": 10939,
+  "geometry": "a9fe41a0136d3cb4e04425f5638c99a6c924d07cfae6d8f01a39555078fb7f7b",
+  "offsetCM": 0.14121,
+  "sha": "66ac120e7c8d7eec1827d0cc8a404f55e0c2f87b62f245e6035135b87d1e9ab2"
+ },
+ "SM_Campus_Inner_Rubber_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Rubber_Detail",
+  "before": 2736,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 2736,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -789.09931,
+    -470.14194,
+    -5.99131
+   ],
+   [
+    789.04085,
+    470.14198,
+    5.99217
+   ]
+  ],
+  "tris": 2736,
+  "uv": 1,
+  "verts": 1776,
+  "geometry": "bd9be9621fc6e67fa60a6eafb2851fc18656c728adef82ba76168ee70a0e91c9",
+  "offsetCM": 0.14192,
+  "sha": "9af29612c5a8c7020ba9e30a0f0a7aabe592129fdbc836d0908027ec3b2d395e"
+ },
+ "SM_Campus_Inner_Steel": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Steel",
+  "before": 1080,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 1080,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2391.26701,
+    -400.6248,
+    -12.0
+   ],
+   [
+    2391.29181,
+    400.63939,
+    12.0
+   ]
+  ],
+  "tris": 1080,
+  "uv": 1,
+  "verts": 560,
+  "geometry": "dc2716eae35e53172353866c975501c54847d2f0dbccf4f8a109647ca092705e",
+  "offsetCM": 0.1393,
+  "sha": "2e02322cc9324c025e06f9dc0ccc57c90412b04e3bdde6772a49d11329e8f9ec"
+ },
+ "SM_Campus_Inner_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Steel_Detail",
+  "before": 35838,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 35838,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3357.02553,
+    -724.02639,
+    -131.25
+   ],
+   [
+    3357.05681,
+    724.01347,
+    131.25
+   ]
+  ],
+  "tris": 35838,
+  "uv": 1,
+  "verts": 20046,
+  "geometry": "678386dc7d85bb273b7b68441eb0fdd383e2a91050b4cad183af8d3b464f0b5a",
+  "offsetCM": 0.13607,
+  "sha": "b1f2a20bb76b40b6cfc1c34773450604715ca9adab0c15fa205e118afaba0a7e"
+ },
+ "SM_Campus_Inner_Wood": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Wood",
+  "before": 9504,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 9504,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3365.59525,
+    -676.68233,
+    -21.75
+   ],
+   [
+    3365.60402,
+    676.31221,
+    21.75
+   ]
+  ],
+  "tris": 9504,
+  "uv": 1,
+  "verts": 4928,
+  "geometry": "83e6362605cac7b3b7fcac35108db42d3c712391816302d1a5a8ec38a26236ce",
+  "offsetCM": 0.16399,
+  "sha": "9b90c24390a114deb55f6af2bc611a4b1d9d83ec6dba2fb3a8147d5612ad063f"
+ },
+ "SM_Campus_Inner_Wood_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Inner_Wood_Detail",
+  "before": 864,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 864,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3600.0515,
+    -670.35451,
+    -2.0
+   ],
+   [
+    3600.03853,
+    670.24899,
+    2.0
+   ]
+  ],
+  "tris": 864,
+  "uv": 1,
+  "verts": 448,
+  "geometry": "ecf44d01e08fca306b3a818eced591addaa6f21434b7ed9da0a8c5ca09ab3360",
+  "offsetCM": 0.1042,
+  "sha": "78bd33bc0c57b84bd70244e8a62e58fa65f95eb9f3cf93855ccbc3db8cab1dd2"
+ },
+ "SM_Campus_Lobby_Ceramic_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Ceramic_Detail",
+  "before": 8064,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 8064,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3058.08067,
+    -1243.56241,
+    -182.34929
+   ],
+   [
+    3058.11863,
+    1243.43176,
+    182.34929
+   ]
+  ],
+  "tris": 8064,
+  "uv": 1,
+  "verts": 5376,
+  "geometry": "e1f7d0f2a93f4802842430b51d1121758e085a6ba05853dcc3c974d6f85200e9",
+  "offsetCM": 0.21292,
+  "sha": "77b1d91043cc2678fc70bc233f7baf721cb94454abb726b8241650fc8b3f0622"
+ },
+ "SM_Campus_Lobby_Cloth_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Cloth_Detail",
+  "before": 8460,
+  "method": "Woven drape, compressed seams",
+  "rolled": 36,
+  "sourceFaces": 8460,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -23.50208,
+    -15.54625,
+    -1.21282
+   ],
+   [
+    23.51456,
+    15.54493,
+    1.2797
+   ]
+  ],
+  "tris": 8532,
+  "uv": 1,
+  "verts": 4356,
+  "geometry": "7a4c08e19339ed55fcfe431f3b57eb730d6bc2c5efd49c60635ff63627779ad5",
+  "offsetCM": 0.06146,
+  "sha": "868f47aac3190887675427f1b0d033cfd2478328537c95144720da7002e2f292",
+  "beforeFrame": "4a006baa63794577cb5c5b501b65e5aa1eae578fc6721046d17f6c5e7f3dfb97",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_Campus_Lobby_Lime": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Lime",
+  "before": 108,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 108,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3599.99962,
+    -1700.00591,
+    -10.0
+   ],
+   [
+    3600.13084,
+    1700.21744,
+    10.0
+   ]
+  ],
+  "tris": 108,
+  "uv": 1,
+  "verts": 56,
+  "geometry": "726c5d28d1f697d8006f9202655d0aaccfdac43384716561898eb92b6eafa343",
+  "offsetCM": 0.21707,
+  "sha": "991aeffbd7d440643466e04813e60ce6469d166ecff00a5b96b39e2737689b14"
+ },
+ "SM_Campus_Lobby_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Patina",
+  "before": 108,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 108,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -253.55453,
+    -49.08747,
+    -3.0
+   ],
+   [
+    253.5248,
+    49.11607,
+    3.0
+   ]
+  ],
+  "tris": 108,
+  "uv": 1,
+  "verts": 56,
+  "geometry": "8d79d9933d8aff88e2bfd21eed4bdddb980e6bb39d237c315f18fdff94a55dca",
+  "offsetCM": 0.11605,
+  "sha": "8f2867a04c8c6accf448e85da41563bffc53af5f3b7aff5c043fa8f24827103f"
+ },
+ "SM_Campus_Lobby_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Patina_Detail",
+  "before": 30708,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 30708,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3064.08978,
+    -1247.14193,
+    -337.5
+   ],
+   [
+    3064.09225,
+    1247.14174,
+    337.5
+   ]
+  ],
+  "tris": 30708,
+  "uv": 1,
+  "verts": 18240,
+  "geometry": "932ef0faea3c407f762c82ddad52f166d51a2706408c03db2793e213651c757d",
+  "offsetCM": 0.14169,
+  "sha": "739e48430022593ba55ab64d455a5877f06da9e689fa9d4d404f2504c5670dde"
+ },
+ "SM_Campus_Lobby_Steel": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Steel",
+  "before": 864,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 864,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -401.62554,
+    -202.33355,
+    -211.95507
+   ],
+   [
+    401.59478,
+    202.23076,
+    211.95669
+   ]
+  ],
+  "tris": 864,
+  "uv": 1,
+  "verts": 560,
+  "geometry": "c7711547f371c6ab35f6d411ae780a692938b4eb0551f6350b948fa38e7bbc94",
+  "offsetCM": 0.13274,
+  "sha": "54649180e39cfd3e106490588670621a13cc6591397e3c593664acf4fb6144ac",
+  "beforeFrame": "b0f76a8bfa26717494b8063030fe861b2da1ea6449d55a96a8b201c7ab48f352",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_Campus_Lobby_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Steel_Detail",
+  "before": 2808,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 2808,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1259.69839,
+    -249.99473,
+    -171.225
+   ],
+   [
+    1259.65595,
+    250.14114,
+    171.225
+   ]
+  ],
+  "tris": 2808,
+  "uv": 1,
+  "verts": 1456,
+  "geometry": "0d00701fccdaaebc4a268659b53c369942ca9d8fe37bc7d847faac23178dfe82",
+  "offsetCM": 0.14119,
+  "sha": "b0b7b789d68d3dcd36f1c8b808030fb0c82fd4a492c68fca21e332319b76d206"
+ },
+ "SM_Campus_Lobby_Terrazzo": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Terrazzo",
+  "before": 1152,
+  "method": "Stone arris and rain erosion",
+  "rolled": 484,
+  "sourceFaces": 1152,
+  "collapsed": 59,
+  "culled": 2,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": true,
+  "box": [
+   [
+    -3600.20103,
+    -1700.25005,
+    -180.0614
+   ],
+   [
+    3600.19302,
+    1700.25501,
+    180.00417
+   ]
+  ],
+  "tris": 4234,
+  "uv": 1,
+  "verts": 1996,
+  "geometry": "a2bf54acdd9d963791b935eae3e90a3c6ca047fd559fe93127fc4584bf32fb36",
+  "used": [
+   0
+  ],
+  "offsetCM": 0.24109,
+  "sha": "1e5fa5579e6bbc73a3b2c8c7853d8ee82cb84acb6438e679d98de38183252584",
+  "beforeFrame": "1eed9cc7045ca3f08f833aeac6f81a2a2e8bd7b50d49ec457df5cac5ef14c598",
+  "frameFallback": 146,
+  "explicitFrames": true
+ },
+ "SM_Campus_Lobby_Wood": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Wood",
+  "before": 1080,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 1080,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1328.20683,
+    -242.99929,
+    -229.57499
+   ],
+   [
+    1328.2074,
+    242.99002,
+    229.57876
+   ]
+  ],
+  "tris": 1080,
+  "uv": 1,
+  "verts": 616,
+  "geometry": "377bac33b0b439c035ead1b5596b7a3667cd45f9cc5f5bd51c83ca6b98f0cf5b",
+  "offsetCM": 0.17438,
+  "sha": "f94546cc5070704b4aa7ae289011e102ac3a1c59117cdccd6401ae9890016c80",
+  "beforeFrame": "0a5ac5fe19bfd7328c64c9967a105777347391a47c51033aff9e4990820326fb",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_Campus_Lobby_Wood_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Lobby_Wood_Detail",
+  "before": 324,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 324,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -77.06791,
+    -2.16896,
+    -30.5
+   ],
+   [
+    76.94857,
+    2.17372,
+    30.5
+   ]
+  ],
+  "tris": 324,
+  "uv": 1,
+  "verts": 168,
+  "geometry": "3b7e6a3c10e3e3c92bc6b9e8c1a28288bb74d27fc0e575856e4f14200d262c0c",
+  "offsetCM": 0.17371,
+  "sha": "7c5a361ffecb7182ff3b40245305817e2e9b833974251c593e4b01938f759252"
+ },
+ "SM_Campus_Main_Lime": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Lime",
+  "before": 30336,
+  "method": "Stone arris and rain erosion",
+  "rolled": 1072,
+  "sourceFaces": 30336,
+  "collapsed": 0,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3609.89265,
+    -2051.06583,
+    -1080.01776
+   ],
+   [
+    3609.87587,
+    2051.06411,
+    1080.01795
+   ]
+  ],
+  "tris": 32560,
+  "uv": 1,
+  "verts": 12299,
+  "geometry": "50d30886aa92cecee9d081bdc41efb9404377016b2b57f12d3550abaf901e27e",
+  "used": [
+   0
+  ],
+  "offsetCM": 0.27408,
+  "sha": "f6ce9eba9ede66c02a54f5e7f014665cb8cc2904ca96957595bb8ce85ea951e0"
+ },
+ "SM_Campus_Main_Lime_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Lime_Detail",
+  "before": 1728,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 1728,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3611.7054,
+    -1705.9082,
+    -905.99995
+   ],
+   [
+    3611.69853,
+    1706.02551,
+    905.99995
+   ]
+  ],
+  "tris": 1728,
+  "uv": 1,
+  "verts": 896,
+  "geometry": "035f3a22c4e9b7e02f4145ac0d625f5af0619db1d3f4858ffca0cb8dd2a3d7a8",
+  "offsetCM": 0.27527,
+  "sha": "fb25dfa06aa63825dcd0ec92c39fcd9b37a6eff427eeefd8fac4412cdb126317"
+ },
+ "SM_Campus_Main_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Patina",
+  "before": 2700,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 2700,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3610.58388,
+    -1706.64101,
+    -906.99997
+   ],
+   [
+    3610.59113,
+    1706.64101,
+    906.99997
+   ]
+  ],
+  "tris": 2700,
+  "uv": 1,
+  "verts": 1400,
+  "geometry": "72cde686782429c1d8fd895c1692af313da67e1fdb87eca9fc4d731a0d227445",
+  "offsetCM": 0.14064,
+  "sha": "4aaf17bf901fc8ad51d0658eebf0683ad8b94721900897f716be8b10854f5df9"
+ },
+ "SM_Campus_Main_Steel": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Steel",
+  "before": 648,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 648,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3013.06438,
+    -13.61533,
+    -12.0
+   ],
+   [
+    3013.07869,
+    13.61635,
+    12.0
+   ]
+  ],
+  "tris": 648,
+  "uv": 1,
+  "verts": 336,
+  "geometry": "77ea248c29483cde15cbeccaa00245d9738dde9ad9a44bfcdf42a390a1a88979",
+  "offsetCM": 0.11609,
+  "sha": "7fd1edac62ae2b926e68adae00baf45ab593d31e3918eaa3e946e6905895c5c5"
+ },
+ "SM_Campus_Main_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Steel_Detail",
+  "before": 61740,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 61740,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3576.98555,
+    -2059.08432,
+    -1043.75
+   ],
+   [
+    3576.98631,
+    2059.14192,
+    1043.75
+   ]
+  ],
+  "tris": 61740,
+  "uv": 1,
+  "verts": 35280,
+  "geometry": "125e45f3fb2a3a32cb06eb9d251773094f6b317aa085c46dc9542d17cbed0302",
+  "offsetCM": 0.14168,
+  "sha": "78296f612f9b63a919680aa56192fcc5a621c4f2da039897eb90c9f38f3ea879"
+ },
+ "SM_Campus_Main_Stone": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Stone",
+  "before": 540,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 540,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3650.0618,
+    -1750.17815,
+    -731.74996
+   ],
+   [
+    3650.1152,
+    1750.20638,
+    731.74996
+   ]
+  ],
+  "tris": 540,
+  "uv": 1,
+  "verts": 280,
+  "geometry": "bf14149c5ad1748094d8c45a1a2f81865e6f9382ba90000f4666f5b97f3aa24a",
+  "offsetCM": 0.20601,
+  "sha": "955d0453c3b0280f50df561545bf4b40ba7f871c28661423cd41ba3844c986bc"
+ },
+ "SM_Campus_Main_Terrazzo": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Terrazzo",
+  "before": 9552,
+  "method": "Stone arris and rain erosion",
+  "rolled": 56,
+  "sourceFaces": 9552,
+  "collapsed": 0,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3600.2243,
+    -1714.27193,
+    -957.50122
+   ],
+   [
+    3600.22964,
+    1714.29367,
+    957.50217
+   ]
+  ],
+  "tris": 9664,
+  "uv": 1,
+  "verts": 3734,
+  "geometry": "0ee61b4ed7af6af17dc589c75687593a7835bad2b73b458f79fee089b5d816be",
+  "used": [
+   0
+  ],
+  "offsetCM": 0.2778,
+  "sha": "d02c7f6df96c7be4b8143d318792320ef9f1045df48729e3ff70a301815df1cb"
+ },
+ "SM_Campus_Main_Wood_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Main_Wood_Detail",
+  "before": 1728,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 1728,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3610.61897,
+    -1705.35984,
+    -901.99995
+   ],
+   [
+    3610.6163,
+    1705.42469,
+    901.99995
+   ]
+  ],
+  "tris": 1728,
+  "uv": 1,
+  "verts": 896,
+  "geometry": "94b1af57ab308540c1c0806dd039e8039aa34ee0bb41a6dc1de430fa3965e223",
+  "offsetCM": 0.17445,
+  "sha": "1a2d40ae04c40d4b53d03f5ec09614385d81c7d9371ed40d5e5b3c9415122504"
+ },
+ "SM_Campus_Porter_Lime": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Lime",
+  "before": 768,
+  "method": "Stone arris and rain erosion",
+  "rolled": 352,
+  "sourceFaces": 768,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": true,
+  "box": [
+   [
+    -259.73623,
+    -235.79388,
+    -159.24535
+   ],
+   [
+    259.79371,
+    235.79628,
+    159.00457
+   ]
+  ],
+  "tris": 2866,
+  "uv": 1,
+  "verts": 1440,
+  "geometry": "0a1794bc4eefbbbfd8797506527a771fc7607ab79c88e11bfe70106a59531b1a",
+  "offsetCM": 0.22928,
+  "sha": "076f9225b421193a33f4bb83accb2920860fab91508b90730ff4581b257365ad"
+ },
+ "SM_Campus_Porter_Lime_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Lime_Detail",
+  "before": 432,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 432,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -261.51283,
+    -230.93984,
+    -6.0
+   ],
+   [
+    261.60042,
+    230.76069,
+    6.0
+   ]
+  ],
+  "tris": 432,
+  "uv": 1,
+  "verts": 224,
+  "geometry": "b632ab01095645f9d1df58420ef927ac8e720939bbd49077122725ad8f0e6bfa",
+  "offsetCM": 0.18982,
+  "sha": "1cec1637344354f6b7a4c6daa53061703e4c84fff0061658cd99874ea779fff8"
+ },
+ "SM_Campus_Porter_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Patina",
+  "before": 864,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 864,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -261.76074,
+    -230.34446,
+    -115.0
+   ],
+   [
+    261.75561,
+    230.24659,
+    115.0
+   ]
+  ],
+  "tris": 864,
+  "uv": 1,
+  "verts": 448,
+  "geometry": "25206d8938b364844045613f1f99ba80cde805d3bf3bdb4428e14bd8ab2101d8",
+  "offsetCM": 0.09443,
+  "sha": "5fac2e8e5862729b855f7dad56994b606965e783a03f28903361d5853810775f"
+ },
+ "SM_Campus_Porter_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Patina_Detail",
+  "before": 1864,
+  "method": "Rolled steel and stress bends",
+  "rolled": 216,
+  "sourceFaces": 1864,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": true,
+  "box": [
+   [
+    -251.01712,
+    -190.3796,
+    -86.00932
+   ],
+   [
+    251.01435,
+    190.41114,
+    86.01005
+   ]
+  ],
+  "tris": 2739,
+  "uv": 1,
+  "verts": 1562,
+  "geometry": "2e2d053e7b3b6adfd960938dadb442a30531bf7cc66b8c108563de734d99acab",
+  "offsetCM": 0.14039,
+  "sha": "e589c7cc0817a312fe0042d9542d72ae0202ad5e03eca03bef9bbda1d33dbf4d"
+ },
+ "SM_Campus_Porter_Steel": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Steel",
+  "before": 216,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 216,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -13.50038,
+    -84.60185,
+    -12.0
+   ],
+   [
+    13.50202,
+    84.50152,
+    12.0
+   ]
+  ],
+  "tris": 216,
+  "uv": 1,
+  "verts": 112,
+  "geometry": "6cf0b0dacc50f8e6d86adcb613b6cbf6300360e900c6fa430991c157dcf55873",
+  "offsetCM": 0.10185,
+  "sha": "24d937819dfe35567274ae87105f1a7f05ddb7f5fd956e52be2b86cef4d46150"
+ },
+ "SM_Campus_Porter_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Steel_Detail",
+  "before": 3564,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 3564,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -253.43411,
+    -211.39126,
+    -113.74999
+   ],
+   [
+    253.52459,
+    211.37838,
+    113.74999
+   ]
+  ],
+  "tris": 3564,
+  "uv": 1,
+  "verts": 1848,
+  "geometry": "2597bdc0e772ad90317a8940b0646226880b1b9a6bea6467ef5bf923368f4da1",
+  "offsetCM": 0.14124,
+  "sha": "4ea87984f8496c2b801c0b97f6e0c1194cb0636fd75413043e99b12f0f70508f"
+ },
+ "SM_Campus_Porter_Terrazzo": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Terrazzo",
+  "before": 144,
+  "method": "Stone arris and rain erosion",
+  "rolled": 48,
+  "sourceFaces": 144,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": true,
+  "box": [
+   [
+    -250.09625,
+    -232.25837,
+    -57.50451
+   ],
+   [
+    250.1241,
+    232.28106,
+    57.6888
+   ]
+  ],
+  "tris": 395,
+  "uv": 1,
+  "verts": 190,
+  "geometry": "e268455845333068848d85c32062850d1afcfe05245a3906597e75acdf7e327e",
+  "offsetCM": 0.26804,
+  "sha": "745620007a1356cc084eae3063c9a4999b4b2e4912370558245575104b4602b5"
+ },
+ "SM_Campus_Porter_Wood": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Wood",
+  "before": 648,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 648,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -79.03239,
+    -38.08677,
+    -41.75
+   ],
+   [
+    79.014,
+    38.08227,
+    41.75
+   ]
+  ],
+  "tris": 648,
+  "uv": 1,
+  "verts": 336,
+  "geometry": "9302c45d69cc1644959445e011d924fe467c4acd3ab99c7e0b2110b33533e8d0",
+  "offsetCM": 0.08676,
+  "sha": "dbd1d1fc3e18145c9404ebb33b6c6466f6a96771e168989a2644b8b3fe1010b4"
+ },
+ "SM_Campus_Porter_Wood_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Porter_Wood_Detail",
+  "before": 756,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 756,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -260.60553,
+    -230.28333,
+    -51.75
+   ],
+   [
+    260.45668,
+    230.41828,
+    51.75
+   ]
+  ],
+  "tris": 756,
+  "uv": 1,
+  "verts": 392,
+  "geometry": "75d2cf21d772aaafebb66f379ec2ff701650f9c82a9f483abe7697ab23bc0e72",
+  "offsetCM": 0.16826,
+  "sha": "c8806776166660c469b2e8669a2cfee4b4cfe754e9165a78c439e0875d4747b3"
+ },
+ "SM_Campus_Treatment_Ceramic_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Ceramic_Detail",
+  "before": 25068,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 25068,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -738.97662,
+    -84.79486,
+    -60.25
+   ],
+   [
+    739.16068,
+    84.78402,
+    60.25
+   ]
+  ],
+  "tris": 25068,
+  "uv": 1,
+  "verts": 16696,
+  "geometry": "1e83fbeebf50cca8775fced6d9a121144f93bf5a53d3f05ee751d569dc9224ec",
+  "offsetCM": 0.2241,
+  "sha": "a6b3ab7e410d0f2aff01d9c28d354af2941c5938a52a55cb7b855b878b1cd8c7"
+ },
+ "SM_Campus_Treatment_Cloth_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Cloth_Detail",
+  "before": 17812,
+  "method": "Woven drape, compressed seams",
+  "rolled": 2474,
+  "sourceFaces": 17812,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -960.58025,
+    -833.37612,
+    -118.09384
+   ],
+   [
+    960.61573,
+    833.4074,
+    117.7181
+   ]
+  ],
+  "tris": 22760,
+  "uv": 1,
+  "verts": 11609,
+  "geometry": "bbb319dede61d458e7ca78630f7257a67c809465903c86df89429d90081f44d8",
+  "offsetCM": 0.90734,
+  "sha": "dc4980bc901082cb1ac5e7449265f838f5c548c91f8cbf473cd2721db4182437",
+  "beforeFrame": "aeb8fa8d184ff7f1b271b5386cd865e8d182e83613f268c50b139fb593bac93f",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_Campus_Treatment_Lime": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Lime",
+  "before": 1944,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 1944,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1615.13042,
+    -573.60101,
+    -170.49999
+   ],
+   [
+    1615.18822,
+    573.41185,
+    170.49999
+   ]
+  ],
+  "tris": 1944,
+  "uv": 1,
+  "verts": 1008,
+  "geometry": "0f5b16627ccfb2b399887f1c6bb56e64bbf8b4536c48e19aa1d66ef81f252bd5",
+  "offsetCM": 0.276,
+  "sha": "815761c76ad4ec4ae63742a5e60f89436e9f534fb7e8614c824f17d53ac88070"
+ },
+ "SM_Campus_Treatment_Lime_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Lime_Detail",
+  "before": 756,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 756,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1615.21626,
+    -574.5019,
+    -6.0
+   ],
+   [
+    1615.00015,
+    574.3957,
+    6.0
+   ]
+  ],
+  "tris": 756,
+  "uv": 1,
+  "verts": 392,
+  "geometry": "512d6625ead01a8fde0760e58a65927948392397caea083ea014ef2e15b74230",
+  "offsetCM": 0.2519,
+  "sha": "47ba5cc952198e9826eca2d58f14fa404b248d227ef9e27f21914f0de2c9a84e"
+ },
+ "SM_Campus_Treatment_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Patina",
+  "before": 4536,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 4536,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1615.02285,
+    -869.81306,
+    -115.0
+   ],
+   [
+    1615.04917,
+    869.87276,
+    115.0
+   ]
+  ],
+  "tris": 4536,
+  "uv": 1,
+  "verts": 2352,
+  "geometry": "eb3687473f7527d06e84b08e10d3e58f883df2fc5af77962145f7e3e0fd47d25",
+  "offsetCM": 0.12264,
+  "sha": "236041c9d0494b82188d3add5bc448443e4ef295866e280d17b3646284161b93"
+ },
+ "SM_Campus_Treatment_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Patina_Detail",
+  "before": 16140,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 16140,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1408.27618,
+    -836.70311,
+    -124.24794
+   ],
+   [
+    1408.29697,
+    836.62834,
+    124.20574
+   ]
+  ],
+  "tris": 16140,
+  "uv": 1,
+  "verts": 9024,
+  "geometry": "b2cd0e5eccec2e948c2520e5e0ab0e05ad0668e6fd277b90506e0dfb27726cc3",
+  "offsetCM": 0.14146,
+  "sha": "b956e34647314530f32082a03285ca13982c0708a528cd1aa49632437333f026"
+ },
+ "SM_Campus_Treatment_Rubber_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Rubber_Detail",
+  "before": 456,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 456,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -49.99167,
+    -29.14032,
+    -5.99053
+   ],
+   [
+    50.04478,
+    29.11186,
+    5.991
+   ]
+  ],
+  "tris": 456,
+  "uv": 1,
+  "verts": 296,
+  "geometry": "b71f4e5c3ffd161a975eb42702d6479a518fc405682a0b8150c8e1e780d4500d",
+  "offsetCM": 0.14032,
+  "sha": "8596854cd743f2adfd20b9f860a4376ba47cac44636db2343d13396ccb24ad84"
+ },
+ "SM_Campus_Treatment_Steel": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Steel",
+  "before": 2544,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 2544,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1372.96829,
+    -745.88509,
+    -93.5
+   ],
+   [
+    1373.01474,
+    745.8909,
+    93.5
+   ]
+  ],
+  "tris": 2544,
+  "uv": 1,
+  "verts": 1376,
+  "geometry": "1317758b0240c5b7d940268cccd808d27bf7f1a5072202bec2fbb82e11b9547d",
+  "offsetCM": 0.14078,
+  "sha": "cc8061bdd92d6833adbd8aa39eb1c083391672c2afb5c1ba78b0fd818ab5d609"
+ },
+ "SM_Campus_Treatment_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Steel_Detail",
+  "before": 20220,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 20220,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1400.24929,
+    -833.0225,
+    -131.25
+   ],
+   [
+    1400.25053,
+    833.03175,
+    131.25
+   ]
+  ],
+  "tris": 20220,
+  "uv": 1,
+  "verts": 11444,
+  "geometry": "4685244d7fac057d2c888fefeb57ba1bcb52bf46c289fcd0a92ab591143fe089",
+  "offsetCM": 0.14195,
+  "sha": "10ffa7a0ce3ced656351a24d837781b02c579fbebc6891d60be960a45fab4b21"
+ },
+ "SM_Campus_Treatment_Wood": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Wood",
+  "before": 1512,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 1512,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -543.21098,
+    -725.48728,
+    -43.0
+   ],
+   [
+    543.29906,
+    725.52438,
+    43.0
+   ]
+  ],
+  "tris": 1512,
+  "uv": 1,
+  "verts": 784,
+  "geometry": "8078689900f8f66aefb196762319e0d83c8aaac1900ad90912c9831a912f5803",
+  "offsetCM": 0.17447,
+  "sha": "fed13305250e1fd364c0bec0005a7a97cc6ca054407d13c5d7561edb2c39ec5d"
+ },
+ "SM_Campus_Treatment_Wood_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Treatment_Wood_Detail",
+  "before": 1080,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 1080,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1615.02399,
+    -573.80924,
+    -51.75
+   ],
+   [
+    1615.11993,
+    573.92497,
+    51.75
+   ]
+  ],
+  "tris": 1080,
+  "uv": 1,
+  "verts": 560,
+  "geometry": "b15b3a7a835201746208fa41ca0359ad5ff174701d1178c3f3a15c6e4efa4358",
+  "offsetCM": 0.17485,
+  "sha": "c092883918997b4e772f33f9712047663e307c327d35aa69adb1a31a66d8e80d"
+ },
+ "SM_Campus_Works_Cloth_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Cloth_Detail",
+  "before": 19552,
+  "method": "Woven drape, compressed seams",
+  "rolled": 3872,
+  "sourceFaces": 19552,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -703.88756,
+    -1103.29895,
+    -104.9448
+   ],
+   [
+    703.91779,
+    1103.35255,
+    104.88156
+   ]
+  ],
+  "tris": 27296,
+  "uv": 1,
+  "verts": 13856,
+  "geometry": "e98a7b09a8da50ea8d13ae7793c47fc20afea98d97d318727459e3d70232829b",
+  "offsetCM": 0.90272,
+  "sha": "d66d4a38d2f27b15c1308f97dca2ee305b1edaa5fd8c8192f621e7b2e30254cb"
+ },
+ "SM_Campus_Works_Lime": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Lime",
+  "before": 1944,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 1944,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2300.21973,
+    -764.94341,
+    -170.49999
+   ],
+   [
+    2300.15793,
+    764.93211,
+    170.49999
+   ]
+  ],
+  "tris": 1944,
+  "uv": 1,
+  "verts": 1008,
+  "geometry": "e427bae2f053df0afd8bb048d7e27a40daeb016c7358b2c15a528e0f0a63b872",
+  "offsetCM": 0.21973,
+  "sha": "bb3f8b8d0b483df27d27da5e573b51241fa624a90a18b02bce183d0d584fd305"
+ },
+ "SM_Campus_Works_Lime_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Lime_Detail",
+  "before": 756,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 756,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2300.05264,
+    -765.87491,
+    -6.0
+   ],
+   [
+    2300.20618,
+    765.7392,
+    6.0
+   ]
+  ],
+  "tris": 756,
+  "uv": 1,
+  "verts": 392,
+  "geometry": "4d56e4d08b90cce50ced1bd044c526cb467228ab3ad1a251ff3a80caca12a608",
+  "offsetCM": 0.20618,
+  "sha": "8a868316d1cf5892e97d139ac13c8c613441797554a06400c2ae0a5ca1784c54"
+ },
+ "SM_Campus_Works_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Patina",
+  "before": 4428,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 4428,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2299.99962,
+    -1181.38418,
+    -115.0
+   ],
+   [
+    2300.02575,
+    1181.38542,
+    115.0
+   ]
+  ],
+  "tris": 4428,
+  "uv": 1,
+  "verts": 2296,
+  "geometry": "2b4c6f33e908fb2c1f1c112ae2f390b833746e9a0196208a77d1892e48c9b2e7",
+  "offsetCM": 0.13554,
+  "sha": "3acdf202342c306508462e1e5e6a213b4a849922f45637249dd19dc38b87879a"
+ },
+ "SM_Campus_Works_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Patina_Detail",
+  "before": 15552,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 15552,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -435.08692,
+    -2.142,
+    -86.0
+   ],
+   [
+    434.99804,
+    2.142,
+    86.0
+   ]
+  ],
+  "tris": 15552,
+  "uv": 1,
+  "verts": 8064,
+  "geometry": "abd6fb4c9009722cce505987f1a16b6ef8bf2c110f99bfe97d23bef2b93a2f2b",
+  "offsetCM": 0.14196,
+  "sha": "0ad63cedcb7133a3f925f9b822912480523cd7ceb801ffe9f6835aab74401af8"
+ },
+ "SM_Campus_Works_Steel": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Steel",
+  "before": 2160,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 2160,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1705.29442,
+    -981.89144,
+    -93.5
+   ],
+   [
+    1705.27954,
+    981.87933,
+    93.5
+   ]
+  ],
+  "tris": 2160,
+  "uv": 1,
+  "verts": 1120,
+  "geometry": "becd185e40f6755dc28a81e15c543a7cc6a3722318117ecdd14853f4b8a7290c",
+  "offsetCM": 0.14138,
+  "sha": "05e85bfaae592ba4427369c3cac2cfe7e7e3c5c290a1230027298602b8480216"
+ },
+ "SM_Campus_Works_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Steel_Detail",
+  "before": 6588,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 6588,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1703.30582,
+    -958.63838,
+    -131.25
+   ],
+   [
+    1703.31097,
+    958.64191,
+    131.25
+   ]
+  ],
+  "tris": 6588,
+  "uv": 1,
+  "verts": 3416,
+  "geometry": "b503bba35ed33ee9ce4ad926aa5db657182c1047f96c945e1dfa55faf0acd977",
+  "offsetCM": 0.14197,
+  "sha": "7ca229a68f6e5ab05411f09ca55be60539fb4e9dada05ff0de815875a1b42943"
+ },
+ "SM_Campus_Works_Wood": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Wood",
+  "before": 648,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 648,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -240.61999,
+    -38.16061,
+    -41.75
+   ],
+   [
+    240.39578,
+    38.11827,
+    41.75
+   ]
+  ],
+  "tris": 648,
+  "uv": 1,
+  "verts": 336,
+  "geometry": "08054251db05e3c9a8e876c468f11019969cc5078e9ae20e338a3b14c84113d4",
+  "offsetCM": 0.16059,
+  "sha": "c949615a3cf33414757012d55b7afa04772fbf5488a88909667f8f4dbf7a14e3"
+ },
+ "SM_Campus_Works_Wood_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Works_Wood_Detail",
+  "before": 1080,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 1080,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2300.0906,
+    -1052.54068,
+    -51.75
+   ],
+   [
+    2300.08984,
+    1052.40717,
+    51.75
+   ]
+  ],
+  "tris": 1080,
+  "uv": 1,
+  "verts": 560,
+  "geometry": "2f871f39b6d8d597ce044b423eb4be40956fb8f2e7a7ac2c3c145f906f75824b",
+  "offsetCM": 0.09271,
+  "sha": "515d87a52dd17aed5db756203734247bc5ee78ffa2296128d8768ae4cfffb0b1"
+ },
+ "SM_Campus_Workshop_Ceramic_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Ceramic_Detail",
+  "before": 960,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 960,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1602.94571,
+    -798.25821,
+    -9.8494
+   ],
+   [
+    1603.05424,
+    798.17448,
+    9.8494
+   ]
+  ],
+  "tris": 960,
+  "uv": 1,
+  "verts": 640,
+  "geometry": "1ed8d0a02cecc384caf8c0ef0b0d256dae7facc1f571f9faf42fe1891267142a",
+  "offsetCM": 0.08377,
+  "sha": "7439ce3dfcfe15f4169a2c6d89c78f6fe0179caa473a316fb6a9a5de65011900"
+ },
+ "SM_Campus_Workshop_Lime": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Lime",
+  "before": 2496,
+  "method": "Stone arris and rain erosion",
+  "rolled": 960,
+  "sourceFaces": 2496,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": true,
+  "box": [
+   [
+    -2309.83868,
+    -1555.94397,
+    -180.76655
+   ],
+   [
+    2309.88674,
+    1555.95713,
+    180.76231
+   ]
+  ],
+  "tris": 8123,
+  "uv": 1,
+  "verts": 3944,
+  "geometry": "7cf3568b5ce4d9ba81899ed8f2b3e2244d11c1f5299d770441006e04bb495db4",
+  "offsetCM": 0.20461,
+  "sha": "cad7c04117af1532d5a95f354987de8fa0a3c69852fc890b00341bd8df0cb8e1",
+  "beforeFrame": "e89318a458639789912a33d6941e5293a2f7c44e5afa0943dd671ac4a499d1af",
+  "frameFallback": 84,
+  "explicitFrames": true
+ },
+ "SM_Campus_Workshop_Lime_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Lime_Detail",
+  "before": 540,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 540,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2311.51218,
+    -1206.00653,
+    -6.0
+   ],
+   [
+    2311.49998,
+    1205.85947,
+    6.0
+   ]
+  ],
+  "tris": 540,
+  "uv": 1,
+  "verts": 280,
+  "geometry": "ff11f62d3af270d902f1b41cda77dada934f7d642128de6b1b9c9b97bf4991ff",
+  "offsetCM": 0.25629,
+  "sha": "81f2c2f31c4af7bd05122927c70d814a43bb3ee9a4a13c3cba1f8860b98c2d0e"
+ },
+ "SM_Campus_Workshop_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Patina",
+  "before": 1188,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 1188,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2311.74145,
+    -1206.64186,
+    -115.0
+   ],
+   [
+    2311.76682,
+    1206.5979,
+    115.0
+   ]
+  ],
+  "tris": 1188,
+  "uv": 1,
+  "verts": 616,
+  "geometry": "64996c0de5663ad4b939c0dfa6596c40ddc1c4f9471e088d55b957534f13d90e",
+  "offsetCM": 0.14174,
+  "sha": "d7c8b5cf7e9160a67196d169d55753b4b126e0f1786f3b5d0580d29cc08a72b1"
+ },
+ "SM_Campus_Workshop_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Patina_Detail",
+  "before": 3600,
+  "method": "Rolled steel and stress bends",
+  "rolled": 1048,
+  "sourceFaces": 3600,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": true,
+  "box": [
+   [
+    -2300.97027,
+    -1400.1668,
+    -134.01012
+   ],
+   [
+    2301.08223,
+    1399.98703,
+    134.01022
+   ]
+  ],
+  "tris": 8288,
+  "uv": 1,
+  "verts": 4174,
+  "geometry": "5c85f43e45f3fc793c717293d971e17fb5aa811ce24df3a1c27368bdeb5091cb",
+  "offsetCM": 0.1408,
+  "sha": "9479cea77fd5f1daabe1bf2d417da4d75620167b1adf38b47e64442bd29d1c20",
+  "beforeFrame": "33b607380cd31af629ae1efd3ec997eaaab747f530395b8b4117ae16607dc5bf",
+  "frameFallback": 50,
+  "explicitFrames": true
+ },
+ "SM_Campus_Workshop_Steel": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Steel",
+  "before": 432,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 432,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -318.28043,
+    -689.77394,
+    -12.0
+   ],
+   [
+    318.28179,
+    689.84675,
+    12.0
+   ]
+  ],
+  "tris": 432,
+  "uv": 1,
+  "verts": 224,
+  "geometry": "15a97df3919f7ce5d68c51a2ab8334f116685840448742c7210a970980c1c85d",
+  "offsetCM": 0.09675,
+  "sha": "f4a951a59384ba1a3577eefeea505326ef8006aa53c20ef39d8edf994ec115b1"
+ },
+ "SM_Campus_Workshop_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Steel_Detail",
+  "before": 13824,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 13824,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2303.49808,
+    -1215.63921,
+    -134.25
+   ],
+   [
+    2303.46699,
+    1215.64035,
+    134.25
+   ]
+  ],
+  "tris": 13824,
+  "uv": 1,
+  "verts": 7168,
+  "geometry": "5d097e2cc224060c9ae5f86c69819277105a04de24895893de7cc10124677a0a",
+  "offsetCM": 0.14023,
+  "sha": "21dc474096a9d6ed74edc5b510e35713d6f82be373581b572d02ca944c5f5822"
+ },
+ "SM_Campus_Workshop_Terrazzo": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Terrazzo",
+  "before": 720,
+  "method": "Stone arris and rain erosion",
+  "rolled": 576,
+  "sourceFaces": 720,
+  "collapsed": 0,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2300.18482,
+    -1557.0982,
+    -57.50358
+   ],
+   [
+    2300.20294,
+    1557.20701,
+    57.5037
+   ]
+  ],
+  "tris": 1872,
+  "uv": 1,
+  "verts": 882,
+  "geometry": "e1882a8d09da66ad70632508559766d4052191c8e4116018af6e9a2591db30f8",
+  "used": [
+   0
+  ],
+  "offsetCM": 0.19761,
+  "sha": "f25bfee4606ca70d54e3174706d24a1dfbe88c7a61d2aab46c5e98741eea7c6d"
+ },
+ "SM_Campus_Workshop_Wood_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Campus_Workshop_Wood_Detail",
+  "before": 540,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 540,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2310.55927,
+    -1205.24368,
+    -2.0
+   ],
+   [
+    2310.54134,
+    1205.35879,
+    2.0
+   ]
+  ],
+  "tris": 540,
+  "uv": 1,
+  "verts": 280,
+  "geometry": "07060659785e3665423ed0ff9c1b7927213b30bb9f09df9a1375835f29269669",
+  "offsetCM": 0.10867,
+  "sha": "04000e5915cc1e0a4cb2f8985f1eb7c43daf3801c74557027e642774df9bf06f"
+ },
+ "SM_GS_Fig_Boughs_Bark_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GS_Fig_Boughs_Bark_Detail",
+  "before": 3416,
+  "method": "Asymmetric bough and canopy silhouette",
+  "rolled": 3318,
+  "sourceFaces": 3416,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -539.21518,
+    -551.56069,
+    -370.29305
+   ],
+   [
+    539.88185,
+    552.48699,
+    370.29576
+   ]
+  ],
+  "tris": 10052,
+  "uv": 1,
+  "verts": 6734,
+  "geometry": "77aa30044d3a46e63176cf7a3300623fbc93a072dfc1786582afeee909d2e75e",
+  "offsetCM": 2.49151,
+  "sha": "9496a43fbe3fc09d2e47110a85c98e765a088117b717c136fe97edd63a8c85fd"
+ },
+ "SM_GS_Fig_Crown00_Leaves_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GS_Fig_Crown00_Leaves_Detail",
+  "before": 28728,
+  "method": "Asymmetric bough and canopy silhouette",
+  "rolled": 0,
+  "sourceFaces": 28728,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -461.0395,
+    -425.45266,
+    -346.40861
+   ],
+   [
+    461.12638,
+    425.38214,
+    342.98625
+   ]
+  ],
+  "tris": 28728,
+  "uv": 1,
+  "verts": 41496,
+  "geometry": "290749d48f28b96ed3c9ddc82a01a52d2fd755b774eddef35f07aca779b0cb75",
+  "offsetCM": 2.22245,
+  "sha": "2dba6d683e6335289c8b417850f98edf65ef5867b2607f41520b3c05bcf39af9"
+ },
+ "SM_GS_Fig_Crown01_Leaves_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GS_Fig_Crown01_Leaves_Detail",
+  "before": 28728,
+  "method": "Asymmetric bough and canopy silhouette",
+  "rolled": 0,
+  "sourceFaces": 28728,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -611.82613,
+    -450.77953,
+    -344.25275
+   ],
+   [
+    606.6,
+    450.52447,
+    342.17744
+   ]
+  ],
+  "tris": 28728,
+  "uv": 1,
+  "verts": 41496,
+  "geometry": "b1d9b2e035dfbf7702daa64e2c1343330c2f7fe88aa02b0a2071f1423438e739",
+  "offsetCM": 4.73447,
+  "sha": "9bb3523937a3229d570c02faa5b6bca76011883fcc5cbfe1665a659a5312b092"
+ },
+ "SM_GS_Fig_Crown02_Leaves_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GS_Fig_Crown02_Leaves_Detail",
+  "before": 25992,
+  "method": "Asymmetric bough and canopy silhouette",
+  "rolled": 0,
+  "sourceFaces": 25992,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -477.30508,
+    -518.06126,
+    -273.62368
+   ],
+   [
+    481.5556,
+    522.74108,
+    275.32167
+   ]
+  ],
+  "tris": 25992,
+  "uv": 1,
+  "verts": 37544,
+  "geometry": "e541c6aab0bd2fc74c049e1ebe74005a6c79dd6b6342c1420a2f2283111cfe06",
+  "offsetCM": 2.8431,
+  "sha": "26d1339b66be9a59fc5adbec0eadfa1cdd7f4806f5be67ecce8f46aa340c2ada"
+ },
+ "SM_GS_Fig_Crown03_Leaves_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GS_Fig_Crown03_Leaves_Detail",
+  "before": 24624,
+  "method": "Asymmetric bough and canopy silhouette",
+  "rolled": 0,
+  "sourceFaces": 24624,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -579.78539,
+    -581.40802,
+    -317.51208
+   ],
+   [
+    577.92964,
+    580.33977,
+    315.2549
+   ]
+  ],
+  "tris": 24624,
+  "uv": 1,
+  "verts": 35568,
+  "geometry": "298b8a2498fa4c5ff1343f29feb1309963afd866983af9421cdbc41ac1c69866",
+  "offsetCM": 2.89216,
+  "sha": "67bb2771c473d3e94c3f1e5f4fd9b6c2c1b662ab705d20472b55df4aa6d6e20c"
+ },
+ "SM_GS_Fig_Trunk_Bark": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GS_Fig_Trunk_Bark",
+  "before": 4992,
+  "method": "Asymmetric bough and canopy silhouette",
+  "rolled": 1920,
+  "sourceFaces": 4992,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -172.39525,
+    -178.10659,
+    -244.19448
+   ],
+   [
+    172.49551,
+    178.21956,
+    244.17362
+   ]
+  ],
+  "tris": 8832,
+  "uv": 1,
+  "verts": 5664,
+  "geometry": "62561a6ff6c9657f320bfc97df91caa9a05ca2117628ca08bf9bc8ffeae6e02a",
+  "offsetCM": 0.12922,
+  "sha": "376c71c0a8f1dd050f264cb12903d9bc47c4414f797ec32e64d56f75356fee84"
+ },
+ "SM_GateArt_Bracken_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GateArt_Bracken_Ink_Detail",
+  "before": 80640,
+  "method": "Mask contours and letter spacing",
+  "rolled": 0,
+  "sourceFaces": 80640,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -761.21202,
+    -158.50331,
+    -121.19609
+   ],
+   [
+    761.21202,
+    158.50331,
+    121.15688
+   ]
+  ],
+  "tris": 80640,
+  "uv": 1,
+  "verts": 75600,
+  "geometry": "0b22edbaf55f138e38452f14bac42829689a0351d6fd38c4dcc14ea461f695ca",
+  "offsetCM": 5e-05,
+  "sha": "eb96b141ec2b2f34f40952c2ca9de42ba9707a911d1184c660c79040e95686a6"
+ },
+ "SM_GateArt_Bracken_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GateArt_Bracken_Patina_Detail",
+  "before": 38730,
+  "method": "Rolled steel and stress bends",
+  "rolled": 1650,
+  "sourceFaces": 38730,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -746.53859,
+    -142.35928,
+    -114.91627
+   ],
+   [
+    746.51909,
+    142.6294,
+    114.93455
+   ]
+  ],
+  "tris": 59200,
+  "uv": 1,
+  "verts": 41905,
+  "geometry": "87cfc8746ad5b8042497ba4d45620ebb51f3484a0d6125f1558c3f1616f66fb3",
+  "offsetCM": 0.16741,
+  "sha": "52d5f841bdc69bad73b9900b7da09cbe2e869d496420a57f0575dcb62bdd9402"
+ },
+ "SM_GateArt_Fittings_Lime_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GateArt_Fittings_Lime_Detail",
+  "before": 46740,
+  "method": "Stone arris and rain erosion",
+  "rolled": 357,
+  "sourceFaces": 46740,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -236.42459,
+    -242.68672,
+    -218.42644
+   ],
+   [
+    236.40072,
+    242.35377,
+    218.42644
+   ]
+  ],
+  "tris": 51694,
+  "uv": 1,
+  "verts": 39236,
+  "geometry": "fcd9452ef38b4222e59768984669a1befe030445b4e3b9a4cdca0e0087254dd4",
+  "offsetCM": 0.27707,
+  "sha": "65bb72487ba1f862b1381397bf0dd72d0e7253e8c81840473c891ed62a9b9761"
+ },
+ "SM_GateArt_Garden_Lime_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GateArt_Garden_Lime_Detail",
+  "before": 3488,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 3488,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -318.94047,
+    -319.12506,
+    -10.5
+   ],
+   [
+    319.10963,
+    319.07978,
+    10.5
+   ]
+  ],
+  "tris": 3488,
+  "uv": 1,
+  "verts": 1825,
+  "geometry": "b4d55a617dd6b69d52314f5d53f8b52a70bf5da03ca295a63090c9ef0c910b81",
+  "offsetCM": 0.12509,
+  "sha": "6e327e15322b65a0e64fe2813991edc7ba683b619f578be6a5b5c69efad70672"
+ },
+ "SM_GateArt_Leaves_Ink_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_GateArt_Leaves_Ink_Detail",
+  "before": 2592,
+  "method": "Mask contours and letter spacing",
+  "rolled": 0,
+  "sourceFaces": 2592,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -293.84618,
+    -296.44737,
+    -14.3614
+   ],
+   [
+    293.84618,
+    296.44737,
+    14.2613
+   ]
+  ],
+  "tris": 2592,
+  "uv": 1,
+  "verts": 3552,
+  "geometry": "0ad800a834cd55edc735a49fc397b82890a5dc5a286139aaa24f1b28d0fab248",
+  "offsetCM": 2e-05,
+  "sha": "4e8bf29118fa044666133c0bfe9128cc11c13e1befe94ea3a74b15cb10b2b481"
+ },
+ "SM_Opening_Couch_Steel": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Couch_Steel",
+  "before": 216,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 216,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -41.06339,
+    -132.67795,
+    -49.51792
+   ],
+   [
+    41.0798,
+    132.58193,
+    49.44674
+   ]
+  ],
+  "tris": 216,
+  "uv": 1,
+  "verts": 112,
+  "geometry": "fde8d73ce3f21b98210b505be1ca1dfbc573a29e35d3d9e3d6ba846997108ad5",
+  "offsetCM": 0.10724,
+  "sha": "b572b7ed16e849721b11fc2fb3f2657b34618b0103d4d24f195c4e7cd0e253dd"
+ },
+ "SM_Opening_Fittings_Nickel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Fittings_Nickel_Detail",
+  "before": 1920,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 1920,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -227.52249,
+    -59.1949,
+    -34.77737
+   ],
+   [
+    227.50359,
+    58.94524,
+    34.77342
+   ]
+  ],
+  "tris": 1920,
+  "uv": 1,
+  "verts": 1440,
+  "geometry": "18f5099e7bde1323a1330f40f41129b5a8c112be8c6173c71b285cea238ea3dc",
+  "offsetCM": 0.12212,
+  "sha": "c4e8c62defc416f51a1f69e83f454c46dd72a22cae34b924f3420f289accb5b0"
+ },
+ "SM_Opening_Fittings_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Fittings_Patina_Detail",
+  "before": 44760,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 44760,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2312.83627,
+    -3043.85967,
+    -168.51016
+   ],
+   [
+    2312.8643,
+    3043.81943,
+    168.50846
+   ]
+  ],
+  "tris": 44760,
+  "uv": 1,
+  "verts": 33182,
+  "geometry": "1fca90c91d7819ea77aaa7ad6de631a7a3576b0aa38097ed503ff445986d164a",
+  "offsetCM": 0.14141,
+  "sha": "0f495c857e012121b5cd9da7949b95a5adba0c2705d7eb86317607575855437c"
+ },
+ "SM_Opening_Fittings_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Fittings_Steel_Detail",
+  "before": 5040,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 5040,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1888.1382,
+    -477.67587,
+    -167.5
+   ],
+   [
+    1888.16319,
+    477.65651,
+    167.5
+   ]
+  ],
+  "tris": 5040,
+  "uv": 1,
+  "verts": 3708,
+  "geometry": "6bf72e9861cab7551d27690c116983432dc4c8c6b9b04116c436c5aa877eafa6",
+  "offsetCM": 0.12585,
+  "sha": "d5df343970f34185da1b452f3588b2ea22c98ea798208bea205705f27088f9f6",
+  "beforeFrame": "ad347b1665819dec96e5cb6404f7c07cc2b41a8129c71c00af96a6cc5db852f5",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_Opening_Glaze_Ceramic_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Glaze_Ceramic_Detail",
+  "before": 139776,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 139776,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1915.58399,
+    -560.73871,
+    -153.75
+   ],
+   [
+    1915.50808,
+    560.82578,
+    153.75
+   ]
+  ],
+  "tris": 139776,
+  "uv": 1,
+  "verts": 79872,
+  "geometry": "82952e1db87988c5b2f57b52c5def74155fca6348d9436a82396bb704cbf9e8e",
+  "offsetCM": 0.27561,
+  "sha": "a17333eeb8ac0c3baec9aaeffa8f50f4e693f2112eb4f605f6b6d9b16c83acea"
+ },
+ "SM_Opening_Glaze_Lime_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Glaze_Lime_Detail",
+  "before": 52528,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 52528,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1594.13805,
+    -236.43994,
+    -153.72653
+   ],
+   [
+    1594.34185,
+    236.43956,
+    153.72653
+   ]
+  ],
+  "tris": 52528,
+  "uv": 1,
+  "verts": 30016,
+  "geometry": "d077bc4261a4a7f9b8b2ea9899d24ea47fc6c4b3be48a3abb0c4139d32d0f3ec",
+  "offsetCM": 0.27981,
+  "sha": "be862627214e7f1a4f670b768c018e756a9ff7c7edced1dd50141aee81c42e84"
+ },
+ "SM_Opening_Glaze_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Glaze_Patina_Detail",
+  "before": 44496,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 44496,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1919.05136,
+    -236.31697,
+    -113.0
+   ],
+   [
+    1919.00578,
+    236.31697,
+    113.0
+   ]
+  ],
+  "tris": 44496,
+  "uv": 1,
+  "verts": 23072,
+  "geometry": "6d549d1c2bab2ee86004de8050dd4db888cc63e6683769baaa38c3a868aee417",
+  "offsetCM": 0.14188,
+  "sha": "da2a27e8b94098124d3386c686ea15af593e5aef7bfa207efcadae9ac2caf2a1"
+ },
+ "SM_Opening_Glaze_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Glaze_Steel_Detail",
+  "before": 864,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 864,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1767.02881,
+    -78.14124,
+    -4.0
+   ],
+   [
+    1767.05418,
+    78.13112,
+    4.0
+   ]
+  ],
+  "tris": 864,
+  "uv": 1,
+  "verts": 448,
+  "geometry": "121d80a6ad7deb99957d0bf0a5d0c28dfbdd805a281c664319c0c9ba6e3b3264",
+  "offsetCM": 0.14109,
+  "sha": "ec967e0d119032d927ef64761ab358598858980efd257961fd42f9b1960c7e24"
+ },
+ "SM_Opening_Linens_Cloth_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Linens_Cloth_Detail",
+  "before": 4512,
+  "method": "Woven drape, compressed seams",
+  "rolled": 140,
+  "sourceFaces": 4512,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -167.8274,
+    -80.43427,
+    -47.34592
+   ],
+   [
+    167.52515,
+    80.70285,
+    47.61468
+   ]
+  ],
+  "tris": 4792,
+  "uv": 1,
+  "verts": 2444,
+  "geometry": "f165fae5c833d30a29a49f779783550cc2f32ea8ed07a96b78d717b4d89ab42b",
+  "offsetCM": 0.29433,
+  "sha": "996aedca6c0e50bf5be232bfb21ca372ef9d7f325e62d2cc6fccb9eda4fe9656"
+ },
+ "SM_Opening_Linens_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Linens_Patina_Detail",
+  "before": 216,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 216,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -58.57446,
+    -29.13984,
+    -3.0
+   ],
+   [
+    58.51043,
+    29.13775,
+    3.0
+   ]
+  ],
+  "tris": 216,
+  "uv": 1,
+  "verts": 112,
+  "geometry": "eba810d6198b5b0bc73ef36ec7cadf726960296e4b1600db40fd24969e8a8835",
+  "offsetCM": 0.13984,
+  "sha": "36b4a2cbe4f643ede562992385b9fae9627554ee546aee88df5b74ae835d4ced"
+ },
+ "SM_Opening_Operating_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Operating_Patina",
+  "before": 216,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 216,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -41.0807,
+    -51.12115,
+    -40.0
+   ],
+   [
+    41.07299,
+    51.11886,
+    40.0
+   ]
+  ],
+  "tris": 216,
+  "uv": 1,
+  "verts": 112,
+  "geometry": "5f2808484fcee96b4b26c9298c38c611d6950bb341e45cd2db9bd6fc795c0ab4",
+  "offsetCM": 0.12115,
+  "sha": "3596b3e4b21250d27415a9579ddfec1bcfdded9a3e905a5b96108a70f3f14b56"
+ },
+ "SM_Opening_Operating_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Operating_Patina_Detail",
+  "before": 2268,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 2268,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -192.05186,
+    -6.38988,
+    -90.48682
+   ],
+   [
+    192.07748,
+    6.37465,
+    90.48682
+   ]
+  ],
+  "tris": 2268,
+  "uv": 1,
+  "verts": 1176,
+  "geometry": "9c2975b753074786ffae009e9b845ae00db9d679f3d1ccfeaddc0ec5e885af4d",
+  "offsetCM": 0.13986,
+  "sha": "5ca6cbf8d496ec996ba079b68e5567fee7ac156479413ab9c56908bba92a1fec"
+ },
+ "SM_Opening_Operating_Steel": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Operating_Steel",
+  "before": 216,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 216,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -43.55535,
+    -59.5413,
+    -38.75
+   ],
+   [
+    43.55707,
+    59.63731,
+    38.75
+   ]
+  ],
+  "tris": 216,
+  "uv": 1,
+  "verts": 112,
+  "geometry": "43300e44e86942c6f5e2470b8ab5a868ddbbddf3202c8be0627f26608019b2e2",
+  "offsetCM": 0.13731,
+  "sha": "5970e9a97505db322c6a9f7697cf9482251df0774d2a23c9644fae8869e47956"
+ },
+ "SM_Opening_Runner_Ceramic_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Runner_Ceramic_Detail",
+  "before": 216,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 216,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -15.71859,
+    -3.07626,
+    -22.0
+   ],
+   [
+    15.56841,
+    3.19669,
+    22.0
+   ]
+  ],
+  "tris": 216,
+  "uv": 1,
+  "verts": 112,
+  "geometry": "932ac3c0dbc22e52084e3fb6d7ab447147fc4133d0fb6f5cdb84aa45554052e9",
+  "offsetCM": 0.21859,
+  "sha": "1ae0a7ee931cd22a3a889bee4031ab07220fe4923d0354841fb748292cdea545"
+ },
+ "SM_Opening_Runner_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Runner_Patina_Detail",
+  "before": 864,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 864,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -13.53776,
+    -2.14198,
+    -16.5
+   ],
+   [
+    13.51643,
+    2.142,
+    16.5
+   ]
+  ],
+  "tris": 864,
+  "uv": 1,
+  "verts": 448,
+  "geometry": "19e328e32a6a3104d6d745f2304f8a3f919bd6dea26a6674a7b9cb1c05ca9fa4",
+  "offsetCM": 0.142,
+  "sha": "0f2e5bef59f5283962bf1090edc957519d6cd7c0a4089ed8759d2358ddb4d9f5"
+ },
+ "SM_Opening_Runner_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Runner_Steel_Detail",
+  "before": 432,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 432,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -212.7665,
+    -21.86468,
+    -37.0
+   ],
+   [
+    212.81893,
+    21.85036,
+    37.0
+   ]
+  ],
+  "tris": 432,
+  "uv": 1,
+  "verts": 224,
+  "geometry": "02628035150f97cc7bbe06d3b0918427111c3698cb8066126f158351e2eed22b",
+  "offsetCM": 0.11466,
+  "sha": "067450d037dd6a85e975a9725068b55eac2f80726541d44f51a27c1922fe4f47"
+ },
+ "SM_Opening_SideDoors_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_SideDoors_Patina",
+  "before": 648,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 648,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -4232.55768,
+    -339.26072,
+    -106.49999
+   ],
+   [
+    4232.49588,
+    339.11221,
+    106.49999
+   ]
+  ],
+  "tris": 648,
+  "uv": 1,
+  "verts": 336,
+  "geometry": "b0c2c8860bf83695a0e1a04301c2c2192318b819268cb5bb2e27d4410e5d3f7a",
+  "offsetCM": 0.12684,
+  "sha": "1e38f10d5af84eef24d1fb50dfe1dd05db23ecb859385d6a5938056f952585c5"
+ },
+ "SM_Opening_SideDoors_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_SideDoors_Patina_Detail",
+  "before": 7776,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 7776,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -4230.94292,
+    -331.51088,
+    -92.5
+   ],
+   [
+    4230.95665,
+    331.51824,
+    92.5
+   ]
+  ],
+  "tris": 7776,
+  "uv": 1,
+  "verts": 4032,
+  "geometry": "d0d59e1b04e17da583905a2c78c2d296464886a51f6a040203c2f7bea30ae107",
+  "offsetCM": 0.14171,
+  "sha": "baff605c2b0aee8552dd101e61b866aa24ae3dad4b2c564d13642bd57ec1ffc1"
+ },
+ "SM_Opening_SideDoors_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_SideDoors_Steel_Detail",
+  "before": 2592,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 2592,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -4234.84306,
+    -337.45477,
+    -13.0
+   ],
+   [
+    4234.82742,
+    337.71,
+    13.0
+   ]
+  ],
+  "tris": 2592,
+  "uv": 1,
+  "verts": 1344,
+  "geometry": "ad9ba317190301c42c48e364c19528bdb2e88464d89e34905202b9b824e609e9",
+  "offsetCM": 0.13633,
+  "sha": "f51c8a375014c81121ea379107b48d32f34203b374fc68f18c99aa02fa22ac51"
+ },
+ "SM_Opening_Struts_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Struts_Steel_Detail",
+  "before": 384,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 384,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -52.92036,
+    -17.89097,
+    -14.5
+   ],
+   [
+    52.91567,
+    17.90244,
+    14.5
+   ]
+  ],
+  "tris": 384,
+  "uv": 1,
+  "verts": 256,
+  "geometry": "6fdf7272b2c0b432dcfebfad69396a881f68dd7947e0b617464da225baf7a204",
+  "offsetCM": 0.04357,
+  "sha": "da43c6dda057aace3d0fb711b4446dbe6d7f2719aae6828dfdf01f8562b8db0a"
+ },
+ "SM_Opening_Waiting_Cloth": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Waiting_Cloth",
+  "before": 1128,
+  "method": "Woven drape, compressed seams",
+  "rolled": 344,
+  "sourceFaces": 1128,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1271.93813,
+    -185.52458,
+    -30.84234
+   ],
+   [
+    1271.93651,
+    185.23785,
+    30.77522
+   ]
+  ],
+  "tris": 1816,
+  "uv": 1,
+  "verts": 920,
+  "geometry": "27dd991c3ef42d86899438ac6c343b1d92240c1faf304298c6550a3c37f75923",
+  "offsetCM": 0.61755,
+  "sha": "13793ae502ccef874d23b39b5806d13619a328ee2aa8c64d573b770caea93495"
+ },
+ "SM_Opening_Waiting_Cloth_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Waiting_Cloth_Detail",
+  "before": 34404,
+  "method": "Woven drape, compressed seams",
+  "rolled": 418,
+  "sourceFaces": 34404,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1804.43287,
+    -446.78721,
+    -57.30523
+   ],
+   [
+    1804.44908,
+    446.23265,
+    57.53899
+   ]
+  ],
+  "tris": 35240,
+  "uv": 1,
+  "verts": 17986,
+  "geometry": "b3fa5be238c306ec8a85d8c4e72a71db365f240d5d9886c369dc76708583caae",
+  "offsetCM": 0.55467,
+  "sha": "ee6ae0292ee026729c48bca9252050ad97cc1bc3290870acd88511907d4fe300"
+ },
+ "SM_Opening_Waiting_Lime": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Waiting_Lime",
+  "before": 108,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 108,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -167.17843,
+    -29.64997,
+    -49.0
+   ],
+   [
+    167.08957,
+    29.56989,
+    49.0
+   ]
+  ],
+  "tris": 108,
+  "uv": 1,
+  "verts": 56,
+  "geometry": "969add921b37d562c5f40c2f1ad21f6316ef3ab4d84df402ffed82111a2c0f27",
+  "offsetCM": 0.17843,
+  "sha": "11cb132da895c08c62584b337d75c77ef7cf0d2acd780ce6397199ebbb78431d"
+ },
+ "SM_Opening_Waiting_Patina": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Waiting_Patina",
+  "before": 1080,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 1080,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -363.57834,
+    -481.35815,
+    -163.24999
+   ],
+   [
+    363.58385,
+    481.39195,
+    163.24999
+   ]
+  ],
+  "tris": 1080,
+  "uv": 1,
+  "verts": 560,
+  "geometry": "e4fdbd548af7c87803e25ae39585ff2bf9290bc853208804e51111bc1f92fb63",
+  "offsetCM": 0.14192,
+  "sha": "1feaaedd7053d3938f05ab7e0c9e885c505d8bda877b72e0de7bb3866fc83a20"
+ },
+ "SM_Opening_Waiting_Patina_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Waiting_Patina_Detail",
+  "before": 3600,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 3600,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -364.03725,
+    -484.14197,
+    -142.0
+   ],
+   [
+    364.01746,
+    484.13281,
+    142.0
+   ]
+  ],
+  "tris": 3600,
+  "uv": 1,
+  "verts": 2008,
+  "geometry": "d50a36423d6965427858a4c6d90db24306073db13b3f61c7327501908d2ee400",
+  "offsetCM": 0.14197,
+  "sha": "e5524c208f5140f1091201428538beb2c45565d13ea26a26b1dc66412056ba8b"
+ },
+ "SM_Opening_Waiting_Steel_Detail": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Waiting_Steel_Detail",
+  "before": 3456,
+  "method": "Rolled steel and stress bends",
+  "rolled": 0,
+  "sourceFaces": 3456,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -423.53725,
+    -478.63727,
+    -131.8125
+   ],
+   [
+    423.55261,
+    478.64051,
+    131.8125
+   ]
+  ],
+  "tris": 3456,
+  "uv": 1,
+  "verts": 1792,
+  "geometry": "68bb5aca987d7346986fecafe6e909896e8d9eacb8a025d2f218eb42cdec9f88",
+  "offsetCM": 0.14051,
+  "sha": "e68cf664e16d10781d3834eafe95adfa50dd6462b5437a39f01a5c51d2e008bd"
+ },
+ "SM_Opening_Waiting_Wood": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/SM_Opening_Waiting_Wood",
+  "before": 1836,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 1836,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -374.09499,
+    -493.79587,
+    -31.25
+   ],
+   [
+    374.11935,
+    493.73503,
+    31.25
+   ]
+  ],
+  "tris": 1836,
+  "uv": 1,
+  "verts": 952,
+  "geometry": "6a4e4f4fcdafdb1393fa6c687f56993375d8406f81772ef75b5115154d8b88ec",
+  "offsetCM": 0.17087,
+  "sha": "2217d61af71c2b89b6f41a6ed8ecebeced9135bc4d4e0edeff0282a25df5de66"
+ }
+}

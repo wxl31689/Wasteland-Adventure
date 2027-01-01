@@ -5,7 +5,7 @@
 UWAInteractionHand::UWAInteractionHand()
 {
     static ConstructorHelpers::FObjectFinder<USkeletalMesh> Mesh(
-        TEXT("/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP08_Mercer.SK_FP08_Mercer"));
+        TEXT("/Game/BenRenZaiChang/CedarHollow/Art16/SK_FP08_Mercer.SK_FP08_Mercer"));
     SetSkeletalMesh(Mesh.Object);
     SetAbsolute(true, true, true);
     SetCollisionEnabled(ECollisionEnabled::NoCollision);
@@ -21,9 +21,11 @@ void UWAInteractionHand::Reach(FName Pose, FVector Contact, FRotator Rotation, F
 {
     const float Travel = (1.f - Approach) + Retreat;
     // A raised arc clears the table. With the grip closed, follow the moving prop exactly.
-    Rotation.Roll += 13.f * Travel;
+    const float Lead = FMath::Sin(PI*FMath::Clamp(Approach,0.f,1.f));
+    const float Recover = FMath::Sin(PI*FMath::Clamp(Retreat,0.f,1.f));
+    Rotation.Roll += 13.f * Travel + 8.f*Lead - 11.f*Recover;
     Rotation.Yaw += 9.f * Travel;
-    const FVector Arc(0, 0, 5.0 * FMath::Sin(PI * Travel));
+    const FVector Arc(.83*Lead-.7*Recover, .45*Recover, 5.0*Lead+3.2*Recover);
     const FVector Wrist = Contact - Rotation.RotateVector(GripOffset) + Withdrawal * Travel + Arc;
     SetWorldLocationAndRotation(Wrist, Rotation);
     SetMorphTarget(TEXT("Relax"), 1.f - Grip);

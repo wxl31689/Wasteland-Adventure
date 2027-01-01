@@ -1,14 +1,15 @@
-"""D3D12 PIE. Launch in L_PR02_MercerHome. Capture actual transforms for Hands11/Scripts/Contact.py."""
+"""D3D12 PIE. Launch in L_PR02_MercerHome. Pass -Art16 to verify the replacement assets and capture motion for Contact16.py."""
 import unreal as u
 import time,json,struct,math,hashlib,traceback
 from pathlib import Path
 root=Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
 flags=u.SystemLibrary.get_command_line().lower().split()
+art16='-art16' in flags
 detail='-art14detail' in flags
 only_kitchen='-art15kitchen' in flags
 close=only_kitchen or '-art15close' in flags
-art14=detail or close or '-art14' in flags or '-art14campus' in flags
-out=root/'Saved/Verification'/('Art14' if art14 else 'FP13')/time.strftime('PIE_%Y%m%d_%H%M%S')
+art14=art16 or detail or close or '-art14' in flags or '-art14campus' in flags
+out=root/'Saved/Verification'/('Art16' if art16 else 'Art14' if art14 else 'FP13')/time.strftime('PIE_%Y%m%d_%H%M%S')
 out.mkdir(parents=True)
 ed=u.get_editor_subsystem(u.UnrealEditorSubsystem)
 levels=u.get_editor_subsystem(u.LevelEditorSubsystem)
@@ -17,7 +18,7 @@ V=u.Vector
 clock=time.monotonic
 start=clock()
 data={'version':u.SystemLibrary.get_engine_version(),'checks':[],'pictures':{},'levels':{},'path':[]}
-def log(s):u.log(('ART14 ' if art14 else 'FP13 ')+str(s))
+def log(s):u.log(('ART16 ' if art16 else 'ART14 ' if art14 else 'FP13 ')+str(s))
 def save():
     (out/'Result.json').write_text(json.dumps(data,indent=1,ensure_ascii=False),encoding='utf-8')
 def vec(o):return [round(t,6) for t in (o.x,o.y,o.z)]
@@ -156,7 +157,12 @@ def sample():
         leaf=prop('HomeLeaf')
         row.extend([vec(leaf.get_world_location()),rot(leaf.get_world_rotation())])
     frames=data['traces'][name]['frames']
-    if not frames or frames[-1][0]<row[0]:frames.append(row)
+    if not frames or frames[-1][0]<row[0]:
+        frames.append(row)
+        if art16:
+            capture=data['traces'][name]
+            keys=capture['correctives']
+            capture['load'].append([round(h.get_morph_target(k),6) for k in keys])
 
 def perform(name):
     global trace
@@ -184,6 +190,8 @@ def perform(name):
         assert obj.is_visible() and prop('Cradle').is_visible() and prop('PhoneCord').is_visible()
         assert math.dist(seat,vec(obj.get_world_location()))<.02
     record=dict(poses=poses,rest=rest,rotation=rot(base.get_actor_rotation()),frames=[])
+    if art16:
+        record.update(correctives=['CupPressure','KnobPressure','PhonePressure','PageSupport','CuffFollow'],load=[])
     data.setdefault('traces',{})[name]=record
     # PNG readback can stall a frame for 0.3 s. Resolve each 40–58 ms finger stage.
     cmd('slomo 0.14')
@@ -195,8 +203,9 @@ def perform(name):
     assert math.dist(seat,vec(obj.get_world_location()))<.02,(name,rest,vec(obj.get_world_location()))
     asset=h.get_editor_property('skeletal_mesh_asset')
     record['mesh']=asset.get_name()
-    assert record['mesh']=='SK_FP13_Home' and len(asset.get_all_morph_target_names())==42
+    assert record['mesh']=='SK_FP13_Home' and len(asset.get_all_morph_target_names())==(47 if art16 else 42)
     assert set(poses)<=set(map(str,asset.get_all_morph_target_names()))
+    if art16:assert set(record['correctives'])<=set(map(str,asset.get_all_morph_target_names()))
     if name=='Cup':
         state('before touch','breakfast',True)
         yield from press('Q',.035,.025)
@@ -213,7 +222,7 @@ def perform(name):
             if name=='Slip':assert not base.get_editor_property('hidden') and not pawn.get_editor_property('has_slip')
             if name=='Phone':
                 assert base.get_editor_property('hidden') and prop('Cradle').is_visible()
-                assert prop('PhoneCord').is_visible() and prop('PhoneCord').get_instance_count()==12
+                assert prop('PhoneCord').is_visible() and prop('PhoneCord').get_instance_count()==(64 if art16 else 12)
                 assert obj.get_world_location().z>rest[2]+8
             if name=='Door':
                 assert base.get_editor_property('hidden') and base.get_actor_enable_collision()
@@ -227,13 +236,21 @@ def perform(name):
     if name!='Door':yield from settle(.42)
     assert not h.is_visible() and all(h.get_morph_target(k)<.001 for k in poses)
     rows=record['frames']
+    if art16:
+        keys=record['correctives']
+        active={'Cup':'CupPressure','Door':'KnobPressure','Phone':'PhonePressure','Slip':'PageSupport'}[name]
+        assert len(rows)==len(record['load'])
+        maxima={k:max(v) for k,v in zip(keys,zip(*record['load']))}
+        assert all(h.get_morph_target(k)<.001 for k in keys),(name,'residual')
+        assert all(.45<maxima[k]<=1.001 if k in (active,'CuffFollow') else maxima[k]==0 for k in keys),maxima
+        record['pressurePeaks']=maxima
     record['max']=[max(v[3][i] for v in rows) for i in range(len(poses))]
     assert len(rows)>45 and min(record['max'])>.30,(name,len(rows),record['max'])
     if name=='Door':
         assert abs(prop('HomeLeaf').get_world_rotation().yaw-record['rotation'][1]-14)<.03
         assert abs(prop('HomeKnob').get_world_rotation().pitch)<.03
     if name=='Phone':
-        assert prop('PhoneCord').is_visible() and prop('PhoneCord').get_instance_count()==12
+        assert prop('PhoneCord').is_visible() and prop('PhoneCord').get_instance_count()==(64 if art16 else 12)
         assert base.get_editor_property('hidden') and obj.is_visible() and prop('Cradle').is_visible()
         assert not any(m.get_collision_enabled()!=u.CollisionEnabled.NO_COLLISION
                        for m in (prop('PhoneCord'),obj,prop('Cradle')))
@@ -256,6 +273,10 @@ def check_art(room,row):
     manifest=json.loads((test_dir/'Art14Maps.json').read_bytes())[room]
     release=json.loads((test_dir/'Art15Maps.json').read_bytes())[room]
     assert release['verified'] and release['before']==manifest['after']
+    if art16:
+        next_release=json.loads((test_dir/'Art16Maps.json').read_bytes())[room]
+        assert next_release['verified'] and next_release['before']==release['after']
+        release=next_release
     path=Path('Asylum') if room=='Campus' else Path('Prologue/Rooms02')
     row['sha256']=digest(root/'Content/Maps'/path/(game.get_name()+'.umap'))
     assert row['sha256']==release['after'].upper()
@@ -276,6 +297,55 @@ def check_art(room,row):
         assert len(match)==1,(label,pos,len(match))
         return match[0]
     def pkg(obj):return obj.get_path_name().split('.')[0]
+    if art16:
+        base='/Game/BenRenZaiChang/CedarHollow/Art16/'
+        proxies=0
+        row['following']=[]
+        for spec in release['changes'].values():
+            name=spec['label']
+            pos=spec['pose'][0]
+            c=component(name,pos)
+            if spec['proxy']:
+                assert not c.is_visible() and pkg(c.static_mesh)==spec['source'],name
+                assert c.get_collision_enabled()==u.CollisionEnabled.QUERY_AND_PHYSICS,name
+                c=component(spec['proxy'],pos)
+                assert c.get_collision_enabled()==u.CollisionEnabled.NO_COLLISION,name
+                proxies+=1
+            if room=='Home' and name=='PR02_121_PickupSlip':
+                assert pkg(c.static_mesh)==base+'SM_I03_Receipt'
+                assert c.get_owner()==act('Slip') and c.get_editor_property('force_mip_streaming')
+            else:
+                assert pkg(c.static_mesh)==spec['render'] and spec['render'].startswith(base),name
+                assert [pkg(m) for m in c.get_materials()]==spec['mats'],name
+            if room=='Station' and name=='PR02_127_DeskPhone':
+                assert c.get_owner()==act('Phone') and c.get_owner().get_actor_enable_collision()
+                assert not c.is_visible() and c.get_editor_property('hidden_in_game')
+                assert prop('Receiver').is_visible() and prop('Cradle').is_visible()
+            else:assert c.is_visible(),name
+            if spec['follow'] or name in ('CH15_PressedNickel','CH15_ShutterBrass'):
+                owner=c.get_owner().get_attach_parent_actor()
+                assert owner and owner.get_actor_label()==('Opening_Shutter_Patina' if name!='CH15_PressedNickel' else 'Arrival_Falling_Nickel_Detail'),name
+                key=spec['proxy'] or name
+                followed[key]=(owner.static_mesh_component,c,vec(c.get_world_location()))
+                data.setdefault('following',{})[key]=dict(frames=0,travel_cm=0,error_cm=0,error_deg=0)
+                row['following'].append(key)
+        row['surfaces']=len(release['changes'])
+        row['collisionPairs']=proxies
+        row['screenPercentage']=u.SystemLibrary.get_console_variable_float_value('r.ScreenPercentage')
+        assert row['screenPercentage']==100,row
+        assert (row['surfaces'],proxies)=={'Home':(62,0),'Station':(81,0),'Campus':(451,7)}[room]
+        log(('loaded',room,row['surfaces'],proxies,row['screenPercentage']))
+        if room=='Campus':
+            assert len(row['following'])==3
+            for label,ver in [('RP_GatePillar_A','B01'),('RP_GatePillar_B','A03')]:
+                assert meshes[label].static_mesh.get_name()=='SM_CH_GatePillar_'+ver
+        else:
+            row['hand']=hand().get_skeletal_mesh_asset().get_path_name()
+            assert row['hand'].startswith(base+('SK_FP13_Home.' if room=='Home' else 'SK_FP09_Mercer.'))
+            for key in (['Receiver','Cradle','HomeFrame','HomeLeaf','HomeKnob'] if room=='Home' else ['Receiver','Cradle']):
+                assert prop(key).static_mesh.get_path_name().startswith(base),key
+        save()
+        return
     proxies=0
     for aid,spec in release['changes'].items():
         pos=spec['pose'][0]
@@ -414,7 +484,7 @@ def campus():
     yield from press('E',.09,.464)
     stage(5)
     tray,=[c for c in pawn.get_components_by_class(u.SkeletalMeshComponent) if c.get_name()=='TrayHand']
-    assert '/Art14/SK_FP08_Mercer.' in tray.get_skeletal_mesh_asset().get_path_name()
+    assert ('/Art16/SK_FP08_Mercer.' if art16 else '/Art14/SK_FP08_Mercer.') in tray.get_skeletal_mesh_asset().get_path_name()
     assert tray.is_visible() and tray.get_morph_target('Paper')>.84
     yield from shot('Tray')
     cmd('slomo 1')
@@ -423,10 +493,13 @@ def campus():
     for key,distance in [('CH15_ShutterBrass',203.9),('CH15_PressedNickel',90)]:
         result=data['following'][key]
         assert result['frames']>40 and result['travel_cm']>distance,(key,result)
+    if art16:
+        leaf,=[v for k,v in data['following'].items() if k.startswith('CH16_')]
+        assert leaf['travel_cm']>203.9 and leaf['frames']>40,leaf
     followed.clear()
 
 def play():
-    global game,pc,pawn
+    global game,pc,pawn,trace
     if art14:
         data['initial_boost']=u.SystemLibrary.get_console_variable_float_value('r.Streaming.Boost')
     if '-art14campus' in flags:
@@ -523,9 +596,40 @@ def play():
     distance=math.dist(vec(pawn.get_actor_location())[:2],vec(act('Phone').get_actor_location())[:2])
     log(('station phone distance cm',distance))
     assert distance<190.,distance
-    yield from press(duration=1.12,after=2.15)
+    if art16:
+        target=act('Phone')
+        receiver=prop('Receiver')
+        origin=vec(target.get_actor_location())
+        seat=vec(receiver.get_world_location())
+        assert math.dist(seat,[*origin[:2],origin[2]+4.23])<.02
+        assert receiver.is_visible() and prop('Cradle').is_visible() and prop('PhoneCord').get_instance_count()==64
+        capture=dict(poses=data['traces']['Phone']['poses'],rest=origin,rotation=rot(target.get_actor_rotation()),
+            frames=[],correctives=data['traces']['Phone']['correctives'],load=[])
+        data['traces']['StationPhone']=capture
+        trace=('StationPhone',receiver,capture['poses'])
+        cmd('slomo 0.32')
+        yield from settle(.038)
+        cmd('Input.+key E')
+        yield from settle(.30)
+        assert math.dist(vec(receiver.get_world_location()),seat)<.02
+        capture['mesh']=hand().get_skeletal_mesh_asset().get_name()
+        assert capture['mesh']=='SK_FP13_Home'
+        yield from settle(.738)
+        assert receiver.is_visible() and hand().is_visible() and hand().get_morph_target('Phone')>.97
+        assert hand().get_morph_target('PhonePressure')>.4
+        yield from shot('StationAnswer')
+        cmd('Input.-key E')
+        yield from settle(2.0)
+        trace=None
+        cmd('slomo 1')
+        yield from settle(.34)
+        assert len(capture['frames'])==len(capture['load']) and len(capture['frames'])>50
+        assert math.dist(vec(receiver.get_world_location()),seat)<.02
+        assert hand().get_skeletal_mesh_asset().get_name()=='SK_FP09_Mercer' and not hand().is_visible()
+        assert receiver.is_visible() and prop('Cradle').is_visible() and prop('PhoneCord').get_instance_count()==64
+    else:yield from press(duration=1.12,after=2.15)
     state('station report heard','report',False,True)
-    assert not act('Phone').get_editor_property('hidden') and not prop('Receiver').is_visible()
+    assert not act('Phone').get_editor_property('hidden') and prop('Receiver').is_visible()==art16
     yield from face(0.,-24.)
     yield from press()
     state('inspect log','report',True,True)
@@ -546,7 +650,7 @@ def play():
 
 def tick(dt):
     try:
-        if clock()-start>530:raise TimeoutError('PIE exceeded time limit')
+        if clock()-start>(760 if art16 else 530):raise TimeoutError('PIE exceeded time limit')
         sample()
         next(flow)
         return
@@ -558,7 +662,7 @@ def tick(dt):
         if data.get('complete'):log('PLAY_OK')
     except Exception:
         data['error']=traceback.format_exc()
-        u.log_error(('ART14' if art14 else 'FP13')+' FAILED '+data['error'])
+        u.log_error(('ART16' if art16 else 'ART14' if art14 else 'FP13')+' FAILED '+data['error'])
         if ed.get_game_world():levels.editor_request_end_play()
     u.unregister_slate_post_tick_callback(handle)
     save()

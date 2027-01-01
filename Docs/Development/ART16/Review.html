@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cedar Hollow · 动作与场景审片</title>
+<style>
+:root{color-scheme:dark;--paper:#efebdf;--green:#abe0cb;--line:#333b3b}*{box-sizing:border-box}body{margin:0;background:#0c1112;color:var(--paper);font:15px/1.65 "Microsoft YaHei",sans-serif}
+main{width:min(97%,1510px);margin:auto;padding:24px}header,nav,footer,.menu{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1.15rem}header,footer{justify-content:space-between}h1{font:normal 2em Georgia,serif;letter-spacing:.04em;margin:0}small,.number{color:var(--green);font:13px/1.5 Consolas,monospace;letter-spacing:.05em}
+nav{margin:16px 0 12px;border-block:1px solid var(--line);padding-block:12px;gap:.55rem}button,a{color:#c7cdca;text-decoration:none}button{cursor:pointer;border:1px solid var(--line);background:#171f20;padding:.6rem .95rem;border-radius:5px;font:inherit}button:hover,button:focus-visible,a:hover{color:white;border-color:var(--green)}button[aria-pressed=true]{color:#111d1a;background:var(--green);border-color:var(--green)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 19em;gap:24px;align-items:start}.frame{display:block;text-align:center;border:1px solid var(--line);background:#050708;border-radius:8px;overflow:hidden}img{display:block;width:100%;height:min(63vh,780px);object-fit:contain}
+aside{background:#12191a;border:1px solid var(--line);border-radius:7px;padding:18px}aside h2{margin:.5rem 0;font-size:1.3em}p{color:#b7bebb;margin:.5em 0 1.2em}.menu{gap:6px}.menu button{font-size:.95em;padding:.48rem .8rem}footer{margin-top:14px}input{width:100%;accent-color:var(--green);margin:16px 0 2px}.sub{font-size:13px;color:#9fa9a6}
+@media(max-width:890px){main{padding:12px}.layout{display:flex;flex-direction:column;gap:14px}.frame,aside{width:100%}img{height:50vh}}
+</style></head>
+<body><main>
+<header><h1>Cedar Hollow</h1><small>ART16 &nbsp; / &nbsp; 第一人称动作与场景审片</small></header>
+<nav aria-label="素材组" id="sets"></nav>
+<div class="layout">
+<section><a id="open" class="frame" target="_blank" rel="noopener"><img alt="" id="frame"></a>
+<input type="range" min="0" value="0" id="range" aria-label="切换画面">
+<footer><button id="prev">← 上一张</button><span class="number" id="info"></span><button id="next">下一张 →</button></footer></section>
+<aside><small id="kind"></small><h2 id="title" aria-live="polite"></h2><p id="reason"></p><div id="list" class="menu"></div>
+<p class="sub">点击大图查看原始 PNG。方向键切换画面。动作图片按剧情顺序排列，间隔不等，实际速度以正常试玩为准。</p>
+<a href="Direction.md">造型与动作说明 ↗</a></aside></div></main>
+<script>
+const groups=[["拿杯子", "UE 5.9 · D3D12 PIE", "手掌朝向杯壁，手指依次收拢。对比握紧、举起和落桌后的拇指位置。", [["CupOpen", "伸手"], ["CupWrap", "拢指"], ["Cup", "持杯"], ["CupPeel", "松开"], ["CupPalm", "收手"]]], ["取货单", "UE 5.9 · D3D12 PIE", "指腹先按住纸角，翻看时掌心朝上，用另外几根手指托住纸面。", [["SlipPress", "按住"], ["SlipTuck", "托住纸角"], ["Slip", "拿起"], ["SlipFlip", "翻腕"], ["SlipBack", "查看背面"], ["SlipPocket", "收起"]]], ["接电话", "UE 5.9 · D3D12 PIE", "检查听筒越过支架的距离和放回时的落点。最后一张来自警局。", [["PhoneOpen", "接近听筒"], ["PhoneCatch", "握住"], ["Phone", "拿起"], ["PhoneEar", "靠近耳边"], ["PhoneSet", "放回"], ["PhonePalm", "放开"], ["StationAnswer", "警局接听"]]], ["开门", "UE 5.9 · D3D12 PIE", "观察虎口、圆把与黄铜底板。门打开后，手要沿原门轴跟随。", [["DoorOpen", "接近"], ["DoorSeat", "贴合"], ["Door", "握紧"], ["DoorTurn", "旋转"], ["DoorPull", "带动门扇"], ["DoorPalm", "收回"]]], ["住宅", "UE 5.9 · D3D12 PIE", "注意餐桌边缘、椅背、木纹和窗外远景。最后一张是玩家进入早餐桌时看到的画面。", [["Home_01_Morning", "早晨"], ["Home_03_Kitchen", "厨房"], ["Home_06_Living", "起居室"], ["Table", "早餐桌"]]], ["警局", "UE 5.9 · D3D12 PIE", "检查值班台、台灯和电话的年代感，比较接听与签字的手势。", [["Station_01_SignOut", "值班台"], ["Station_03_Records", "档案区"], ["Station_06_Waiting", "等候区"], ["StationAnswer", "接听"], ["Signed", "签字后"]]], ["医院", "UE 5.9 · D3D12 PIE", "从院外走到旧处置室，检查窗楣、树冠、暗部层次和剧情物件随动。", [["Campus_Gate", "院门"], ["Campus_Walk", "主路"], ["Courtyard", "中庭"], ["Shutter", "西翼"], ["Clinic", "旧处置室"], ["Tray", "金属盘"]]], ["独立样件", "Blender · Cycles", "独立渲染用于看造型与接触部位，现场材质和照明请切回实机组。", [["Cycles_Hand", "手和袖口"], ["Cycles_Cup", "杯具"], ["Cycles_Breakfast", "餐桌"], ["Cycles_Desk", "值班台"], ["Cycles_Latch", "门把"], ["Cycles_Masonry", "建筑几何"]]], ["概念图", "ART16 · 设计参考", "本轮生成的方向图，仅用于对照设计目标。", [["Places", "三个场景"], ["Hands", "四种握法"]]]], shots={"Home_01_Morning": [1270, 730, null], "Home_03_Kitchen": [1270, 730, null], "Home_06_Living": [1270, 730, null], "Table": [1270, 730, null], "CupOpen": [1270, 730, 0.3616778254508972], "CupWrap": [1270, 730, 0.7538278102874756], "Cup": [1270, 730, 1.1907837390899658], "CupPeel": [1270, 730, 1.7403900623321533], "CupPalm": [1270, 730, 2.077256917953491], "SlipPress": [1270, 730, 0.5204217433929443], "SlipTuck": [1270, 730, 0.9001318216323853], "Slip": [1270, 730, 1.831622838973999], "SlipFlip": [1270, 730, 2.6606600284576416], "SlipBack": [1270, 730, 3.3613874912261963], "SlipPocket": [1270, 730, 4.940283298492432], "PhoneOpen": [1270, 730, 0.6011268496513367], "PhoneCatch": [1270, 730, 0.9656036496162415], "Phone": [1270, 730, 1.331898808479309], "PhoneEar": [1270, 730, 2.2202608585357666], "PhoneSet": [1270, 730, 3.5816447734832764], "PhonePalm": [1270, 730, 3.891921043395996], "DoorOpen": [1270, 730, 0.7146180868148804], "DoorSeat": [1270, 730, 1.1416796445846558], "Door": [1270, 730, 1.410573124885559], "DoorTurn": [1270, 730, 1.595666766166687], "DoorPull": [1270, 730, 1.9670459032058716], "DoorPalm": [1270, 730, 2.5608301162719727], "Station_01_SignOut": [1270, 730, null], "Station_03_Records": [1270, 730, null], "Station_06_Waiting": [1270, 730, null], "StationAnswer": [1270, 730, 1.0453499555587769], "Signed": [1270, 730, null], "Campus_Gate": [1270, 730, null], "Campus_Walk": [1270, 730, null], "Courtyard": [1270, 730, null], "Shutter": [1270, 730, null], "Clinic": [1270, 730, null], "Tray": [1270, 730, null]}, el=id=>document.getElementById(id);
+let current=0,index=0;
+function tabs(box,values,select){
+ box.replaceChildren(...values.map((s,i)=>{let button=document.createElement('button');button.textContent=s;button.onclick=()=>select(i);return button}))
+}
+function mark(box,i){Array.from(box.children).forEach((c,k)=>c.setAttribute('aria-pressed',String(i===k)))}
+function show(i){
+ const [group,kind,reason,items]=groups[current],n=items.length;
+ index=(i+n)%n;
+ const [key,label]=items[index], source=shots[key];
+ const path=source?'PIE/'+key+'.png':key+'.png';
+ el('frame').src=path;el('frame').alt=label;el('open').href=path;el('kind').textContent=kind;el('title').textContent=label;
+ el('reason').textContent=reason;el('range').max=n-1;el('range').value=index;
+ const action=source&&source[2]!=null?'   ·   '+source[2].toFixed(2)+' s':'';
+ el('info').textContent=(index+1)+' / '+n+(source?'   ·   '+source[0]+' × '+source[1]:'')+action;
+ mark(el('list'),index);
+}
+function select(i){
+ current=i;mark(el('sets'),i);tabs(el('list'),groups[i][3].map(k=>k[1]),show);show(0)
+}
+tabs(el('sets'),groups.map(g=>g[0]),select);
+el('prev').onclick=()=>show(index-1);el('next').onclick=()=>show(index+1);el('range').oninput=e=>show(Number(e.currentTarget.value));
+document.addEventListener('keydown',e=>{if(e.target===el('range'))return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();show(index+(e.key==='ArrowRight'?1:-1))}});
+select(0);
+</script></body></html>

@@ -312,3 +312,23 @@
 **本轮未执行**　打包、音频、T4、其他画质档和硬件。水槽修订后只定向复拍住宅。
 
 **待人工验收**　正常速度观察冰箱侧端板、柜台遮挡、医院暗部与门和托盘的运动。实机记录为 1270 × 730，渲染比例 100%。
+
+## ART16 三图造型与第一人称持物 · 2027-01-01
+
+主线起点 `e302c26dd86e23011f6468dd7f01460d6ae0f146`。日常工程 HEAD `f81bae236c517919ffe9419e743b48dd5c5990d5`。Windows x64、Blender 4.5.3 LTS、Cycles、5.9.0-61469031+++UE5+Release-5.9、D3D12。[交付说明](ART16_World.md)与[逐件 SHA-256](ART16/Release.json)记录文件、引擎、测试脚本、地图、实际参数和输出。日常日志根为 `Saved/Verification/Art16`，下文使用 `$out` 表示该目录。
+
+**本轮实际执行**
+
+- ART16-01 · T0–T2 · 2026-12-31。UE 运行 `-ExecutePythonScript=ArtSource/Blender/Art16/Scripts/Survey16.py`。Blender 后台 `-P Studio.py -- $out <独立批次> <组名>`，分批执行 PoseQA.py、Proof.py 和 Reframe.py。407 个 FBX 与 14 个源文件，180 个手型与插值样本，6 张 Cycles 检查图。详见 Survey1.log、Pose3.txt、Cycles1.txt、Cycles2.txt、Facades9.txt、FrameExport2.txt。
+- ART16-02 · 真实构建 · 2026-12-31。两份工程分别执行 `powershell.exe -NoProfile -ExecutionPolicy Bypass -File Tests/BuildEditor.ps1`。主线 MainBuild1.txt 至 MainBuild3.txt 和日常 DailyBuild1.txt、DailyBuild2.txt 均完成实际编译与链接。警局听筒与序章阴影修订后，以两份工程各自的最后一条为准。
+- ART16-03 · T2 · 2026-12-31。日常编辑器 D3D12 执行 Intake.py、Basis16.py、SetDress.py。保留 Import1.log、Set1.log 至 Set4.log 的报错和暂停记录，最终 Set5.log 重载通过。445 个新包，47 个警告网格中 3,657,363 个渲染分区顶点未超限。594 处外观替换，未改剧情标签与原阻挡。两边安装包和地图哈希一致。
+- ART16-03b · T1–T2 · 2026-12-31 至 2027-01-01。首轮主线 Play1.log 在警局旧座机可见性断言中止。针对拇指和虎口，Blender 后台执行 CupFit.py、Proof.py、Contact16.py 候选预检，编辑器执行 Refit.py。见 Refit1.log、Fit-Web5.txt、Proof-Web5.txt、Check-Web5.txt 和 Refit2.log。以第五版 47 个形变通道为准，旧握杯轨迹的 995 帧预检不计入最终实测。
+- ART16-04 · T3 · 2027-01-01。主线 `UnrealEditor.exe WastelandAdventure.uproject /Game/Maps/Prologue/Rooms02/L_PR02_MercerHome -d3d12 -RenderOffscreen -NoLiveCoding -NoSplash -ResX=1600 -ResY=900 -unattended -nop4 -multiprocess -nosound -Art16 -ExecutePythonScript=Tests/Prologue/CheckHome.py`。三图 100% 屏幕比例，记录 38 张实机图，17 项序章状态，末阶段 6。日常 `Play2.log`，主线 `Saved/Verification/Art16/PIE_20270101_000843/Result.json` 为 `8da7e24727bcd3fccc4b4070afb2254066e51e06db9571e5fe0da4eef4959c3f`。启动阶段有 13 条 LogAutomationTest 条件失败，出现在项目脚本前。ART15 的 MainPlay2.log 同样记录了 13 条。未定位根因。
+- ART16-05 · T2 · 2027-01-01。运行 `blender --background --factory-startup -t 5 --python-exit-code 3 -P Contact16.py -- $out <主线本轮Result.json> Contact1.json`。无限平面检查报出取单时前臂低于桌面，见 LowSlip1.txt。按实际桌面增加三角面复核，末尾参数改用 `Contact2.json table_only Contact1.json`，见 Contact2.txt。复用本轮同一轨迹与模型下两次接听和开门的检查。五次持物共 6,228 个采样帧，结果见[接触记录](ART16/Contact.json)。仅对指定的 Blender 源面与采样帧有效。
+- ART16-06 · T0 / T1 · 2027-01-01。两份工程运行 `python -B -X utf8 Tests/Prologue/AuditArt16.py` 检查模型、导入包、地图、接触结果与归档原图。离线审片页核对 46 张 PNG、JavaScript 语法和模拟按钮、滑杆、方向键切换。
+
+**历史测试复用**　比对 ART15 旧地图哈希与冻结门柱。历史四动作轨迹只作姿势预检，实际验收单独采集。
+
+**本轮未执行**　无完整 T4、打包、音频同步与其他设备画质验收。未针对未修改玩法重复构建。
+
+**待人工验收**　用住宅正常速度试玩，观察指甲、接触和收手，核对警局电话与签字、院区轮廓和室内暗部。参见[审片页](ART16/Review.html)。

@@ -1,0 +1,195 @@
+{
+ "sha256": {
+  "Game.blend": "590a1ce1e2c37b2dbc29d5fee0e7c05b82cba79f5f2161afe3b4f75ba8c56b19",
+  "SK_FP13_Home_Game.blend": "517039218d81987b6692d1b4c4caed4c90f3f6d1721e2668a63a13bca51d59f4",
+  "Result.json": "8da7e24727bcd3fccc4b4070afb2254066e51e06db9571e5fe0da4eef4959c3f"
+ },
+ "actions": {
+  "Cup": {
+   "complete": true,
+   "table": {
+    "radius_cm": 85.0,
+    "below_plane_frames": 0,
+    "min_radial_gap_mm": null,
+    "unbounded_hand_min_mm": 5.427726459252176,
+    "rest_tolerance_mm": 0.03
+   },
+   "nail": {
+    "min_mm": [
+     14.9813,
+     13.6165
+    ],
+    "max_mm": [
+     15.1445,
+     14.0777
+    ],
+    "max_change": 0.032763
+   },
+   "frames": 1000,
+   "held_samples": 332,
+   "thumb_to_pinky_mm": {
+    "Cup": [
+     0.8532,
+     1.1032,
+     0.4227,
+     1.1798,
+     1.0548
+    ]
+   },
+   "max_anchor_mm": 1.3603053388587993e-05,
+   "lowest_mm": [
+    5.4277,
+    -0.0001
+   ],
+   "hits": {}
+  },
+  "Slip": {
+   "complete": true,
+   "table": {
+    "radius_cm": 85.0,
+    "below_plane_frames": 30,
+    "min_radial_gap_mm": 131.74591282712555,
+    "unbounded_hand_min_mm": -4.009060060071974,
+    "rest_tolerance_mm": 0.03
+   },
+   "nail": {
+    "min_mm": [
+     15.1168,
+     14.0309
+    ],
+    "max_mm": [
+     15.1445,
+     14.0777
+    ],
+    "max_change": 0.003324
+   },
+   "frames": 2176,
+   "held_samples": 1770,
+   "thumb_to_pinky_mm": {
+    "Paper": [
+     1.6848,
+     0.5488,
+     0.4791,
+     10.7707,
+     null
+    ],
+    "Cradle": [
+     1.6848,
+     0.5488,
+     0.4791,
+     7.3485,
+     null
+    ]
+   },
+   "max_anchor_mm": 1.4051865906408664e-05,
+   "lowest_mm": [
+    0.1609,
+    0.2183
+   ],
+   "hits": {}
+  },
+  "Phone": {
+   "complete": true,
+   "nail": {
+    "min_mm": [
+     15.002,
+     14.051
+    ],
+    "max_mm": [
+     15.1445,
+     14.0777
+    ],
+    "max_change": 0.009408
+   },
+   "frames": 1557,
+   "held_samples": 1006,
+   "thumb_to_pinky_mm": {
+    "Phone": [
+     1.2175,
+     0.6336,
+     2.2852,
+     1.4454,
+     0.5476
+    ]
+   },
+   "max_anchor_mm": 0.0002317334168070374,
+   "lowest_mm": [
+    139.961,
+    97.5216
+   ],
+   "hits": {}
+  },
+  "Door": {
+   "complete": true,
+   "nail": {
+    "min_mm": [
+     15.0457,
+     14.063
+    ],
+    "max_mm": [
+     15.1445,
+     14.0777
+    ],
+    "max_change": 0.006526
+   },
+   "frames": 1003,
+   "held_samples": 291,
+   "thumb_to_pinky_mm": {
+    "Knob": [
+     0.7389,
+     1.0227,
+     1.3255,
+     1.5865,
+     3.5108
+    ]
+   },
+   "max_anchor_mm": 4.035717291973175e-05,
+   "lowest_mm": [
+    719.684,
+    1006.7999
+   ],
+   "hits": {}
+  },
+  "StationPhone": {
+   "complete": true,
+   "nail": {
+    "min_mm": [
+     15.0028,
+     14.0512
+    ],
+    "max_mm": [
+     15.1445,
+     14.0777
+    ],
+    "max_change": 0.009358
+   },
+   "frames": 492,
+   "held_samples": 277,
+   "thumb_to_pinky_mm": {
+    "Phone": [
+     1.2175,
+     0.6337,
+     2.2852,
+     1.4453,
+     0.5476
+    ]
+   },
+   "max_anchor_mm": 4.197311458199068e-05,
+   "lowest_mm": [
+    139.9757,
+    97.5216
+   ],
+   "hits": {}
+  }
+ },
+ "reused": {
+  "file": "Contact1.json",
+  "sha256": "3d709b6822604a98305bd81b7ad1aeb489d973c363c6c85aba6115451e947498",
+  "actions": [
+   "Phone",
+   "StationPhone",
+   "Door"
+  ]
+ },
+ "complete": true
+}

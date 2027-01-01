@@ -1,0 +1,1106 @@
+{
+ "SM_CH06_Central": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Central",
+  "before": 28708,
+  "method": "Fitted detail and reprofiling",
+  "rolled": 1650,
+  "sourceFaces": 17464,
+  "fresh": false,
+  "parts": 75,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4",
+   "Limestone",
+   "Oak"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -522.20268,
+    -120.27479,
+    0.0
+   ],
+   [
+    522.16697,
+    20.03617,
+    2319.00005
+   ]
+  ],
+  "tris": 43944,
+  "uv": 1,
+  "verts": 24672,
+  "geometry": "a17f1a88bedce6d990666fef337fb9ac2729e6b5974e9f13fd89449c6932aa28",
+  "used": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "offsetCM": 0.27478,
+  "sha": "5f100b0d289bfb822512fdfb1a9289e68c9925dcb800f408967c0c6d082b87d7",
+  "beforeFrame": "0a395960de752016efa664b53c66444145717e49bf66fb9decdc480de33f5a62",
+  "frameFallback": 1,
+  "explicitFrames": true
+ },
+ "SM_CH06_ClockTower": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_ClockTower",
+  "before": 22368,
+  "method": "Stone arris and rain erosion",
+  "rolled": 1420,
+  "sourceFaces": 12092,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -636.05313,
+    -194.0685,
+    0.0
+   ],
+   [
+    636.06172,
+    754.6989,
+    820.49999
+   ]
+  ],
+  "tris": 33600,
+  "uv": 1,
+  "verts": 18256,
+  "geometry": "508f5dffaaeb4c0724b1739c99741dce7cc7d254a9147bdb9dc61ace33f20456",
+  "offsetCM": 0.1989,
+  "sha": "2328b877380b06f6e47fda2ac63415e14f364ff4262e42b828611b5ced800114"
+ },
+ "SM_CH06_Coping": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Coping",
+  "before": 396,
+  "method": "Stone arris and rain erosion",
+  "rolled": 0,
+  "sourceFaces": 234,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3602.49023,
+    -1809.65519,
+    25.0
+   ],
+   [
+    3602.70004,
+    1702.18582,
+    159.5
+   ]
+  ],
+  "tris": 396,
+  "uv": 1,
+  "verts": 216,
+  "geometry": "15fca9c7abf887933be982c0e9ec4c67f8882f2789d6087c2894682d1bb2ba15",
+  "offsetCM": 0.1998,
+  "sha": "e4ea1a9ff95d7d58098303b65d104a1047cd1ff39dcd0a09ec3ec53a519efb5d",
+  "beforeFrame": "8d7bd8fa338fda0a18e57ef2dd8d839c57935ef21293d4ef5eea86f0c0f98664",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_CH06_EastGallery": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastGallery",
+  "before": 3740,
+  "method": "Stone arris and rain erosion",
+  "rolled": 464,
+  "sourceFaces": 2162,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -325.13356,
+    -8.26733,
+    0.0
+   ],
+   [
+    325.12996,
+    708.10227,
+    409.49998
+   ]
+  ],
+  "tris": 6940,
+  "uv": 1,
+  "verts": 3704,
+  "geometry": "97ec40a960d642d0e9aa21cd865e27f84744d2acd9b95c223ab28183119fde2c",
+  "offsetCM": 0.16733,
+  "sha": "08e5a37e88e3fbe676feaa3f61f64316b5ce5af48c377db0d3f086525fc5a103"
+ },
+ "SM_CH06_EastPortal": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastPortal",
+  "before": 15308,
+  "method": "Stone arris and rain erosion",
+  "rolled": 884,
+  "sourceFaces": 8250,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -48.08775,
+    -1236.28626,
+    0.0
+   ],
+   [
+    8.22062,
+    1236.2833,
+    408.5
+   ]
+  ],
+  "tris": 19900,
+  "uv": 1,
+  "verts": 10992,
+  "geometry": "67338aab7a2adcdc7304cfc5ed02aad31060baf707999c2802b5aec01f393179",
+  "offsetCM": 0.22062,
+  "sha": "3bd5b865d9ada798221575271ef101c5301d2b27f9039915f883dfd684d646de",
+  "beforeFrame": "8d99741d5994a4959b51ffea7eb429c8a6cdfa3d722810ffa22d905e6a3d7a0b",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_CH06_EastReturn": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastReturn",
+  "before": 65420,
+  "method": "Stone arris and rain erosion",
+  "rolled": 1650,
+  "sourceFaces": 35762,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -8.99569,
+    -1752.15816,
+    0.0
+   ],
+   [
+    74.16037,
+    1752.19574,
+    2200.0
+   ]
+  ],
+  "tris": 76628,
+  "uv": 1,
+  "verts": 42956,
+  "geometry": "1af9a79c2214f7aa50f2592338793f3302662bd4317d2413f00c31b0dca9ba1b",
+  "offsetCM": 0.19574,
+  "sha": "72c4b3cea6eeadce711147b8d62aab9ba6c9961de67a2840cb4c209ecf13c7c0",
+  "beforeFrame": "c2d51af1b6708232d1521923ffb5cb11ae607d52ed305bd0c67e311aba88f2a4",
+  "frameFallback": 5,
+  "explicitFrames": true
+ },
+ "SM_CH06_EastWing": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_EastWing",
+  "before": 45588,
+  "method": "Stone arris and rain erosion",
+  "rolled": 1650,
+  "sourceFaces": 24974,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2308.28037,
+    -1254.77591,
+    0.0
+   ],
+   [
+    2341.20941,
+    1242.02309,
+    408.5
+   ]
+  ],
+  "tris": 56156,
+  "uv": 1,
+  "verts": 31340,
+  "geometry": "b46113128a9bcecd501236968c19a115730bb0c7af684619dfe3f3979beafea5",
+  "offsetCM": 0.27591,
+  "sha": "ccc31b13ac3c247b3e3cac5847717fbbefbe4cd1a63e29d349c652683da7500d",
+  "beforeFrame": "9cdff6b46008aca1a25023ee3e76c9bcbacc60e659d0c274aa249d93ceab38cb",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_CH06_Entry": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Entry",
+  "before": 5536,
+  "method": "Stone arris and rain erosion",
+  "rolled": 736,
+  "sourceFaces": 3064,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -916.04576,
+    -140.77911,
+    0.0
+   ],
+   [
+    916.17842,
+    631.20546,
+    424.49999
+   ]
+  ],
+  "tris": 9248,
+  "uv": 1,
+  "verts": 5008,
+  "geometry": "e88f93e7a33699ddc3f34c57f50873d9a517cddd2e6cc3c79250cfbf645c9622",
+  "offsetCM": 0.27911,
+  "sha": "5fc3bd122e2faac73c4f1d9ef5ce229ef2ae1388268fc7c4a7ef9aa8490766e9",
+  "beforeFrame": "543eaaf72b01295bc797f2f388259418c5ffeab9246c572b15b519be4447a7b9",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_CH06_NorthReturn": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_NorthReturn",
+  "before": 140956,
+  "method": "Stone arris and rain erosion",
+  "rolled": 1650,
+  "sourceFaces": 77130,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3622.17293,
+    -8.94723,
+    0.0
+   ],
+   [
+    3622.07718,
+    74.15225,
+    2200.0
+   ]
+  ],
+  "tris": 152912,
+  "uv": 1,
+  "verts": 86146,
+  "geometry": "b372cd7827e7d21716fccb706faad21eeca356445031bcffa79866628934b58e",
+  "offsetCM": 0.17293,
+  "sha": "dcee944b06c25983693751c28343da29a03d1ca8df39eb4fb7e2b83abf7c04bc",
+  "beforeFrame": "9e4aa914bc68c870796c02daa604143ce1ddf9e1e891ba02b8d851e8bbbfb86d",
+  "frameFallback": 2,
+  "explicitFrames": true
+ },
+ "SM_CH06_Pavilion1": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Pavilion1",
+  "before": 33552,
+  "method": "Fitted detail and reprofiling",
+  "rolled": 1650,
+  "sourceFaces": 19974,
+  "fresh": false,
+  "parts": 75,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4",
+   "Limestone",
+   "Oak"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -422.22643,
+    -124.22549,
+    0.0
+   ],
+   [
+    422.20302,
+    20.23232,
+    2319.00005
+   ]
+  ],
+  "tris": 49388,
+  "uv": 1,
+  "verts": 27900,
+  "geometry": "8b584c176736a7e3d43682f505179aecb451f0b27e7e954e9fca728d89d34d34",
+  "used": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "offsetCM": 0.23232,
+  "sha": "f77beae8e0b62b46f82d47dff90f38caaa07beffa2829676b3f2d839aee5ce8f",
+  "beforeFrame": "a6afcfd36d078b832ff144960c990ad782e156b8bd34d3851b43d37d534acd97",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_CH06_Pavilion5": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Pavilion5",
+  "before": 33108,
+  "method": "Fitted detail and reprofiling",
+  "rolled": 1650,
+  "sourceFaces": 19752,
+  "fresh": false,
+  "parts": 75,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4",
+   "Limestone",
+   "Oak"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -422.22848,
+    -124.17625,
+    0.0
+   ],
+   [
+    422.19744,
+    20.0117,
+    2319.00005
+   ]
+  ],
+  "tris": 48752,
+  "uv": 1,
+  "verts": 27508,
+  "geometry": "c7227d9396497b53034a41fabec7835a4b5cd92ee5c70cac30ec336a376b3454",
+  "used": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "offsetCM": 0.22848,
+  "sha": "4359350a48e05110b7040cdf98cc6abb0f7c1578e940e7f8c53ef037757d2064",
+  "beforeFrame": "93b076570b9032afbc5b54b7352f1ee78c792d7916aa131b6c84066ffab777cd",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_CH06_Ward0": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward0",
+  "before": 31536,
+  "method": "Fitted detail and reprofiling",
+  "rolled": 1650,
+  "sourceFaces": 18906,
+  "fresh": false,
+  "parts": 75,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4",
+   "Limestone",
+   "Oak"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -622.10298,
+    -74.13805,
+    0.0
+   ],
+   [
+    622.05958,
+    9.22451,
+    2200.0
+   ]
+  ],
+  "tris": 47188,
+  "uv": 1,
+  "verts": 26576,
+  "geometry": "ddf8ef6d58a9c34b52d2b7e3db7932ccafec313518eebdd2aa1525dea7b363ed",
+  "used": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "offsetCM": 0.22451,
+  "sha": "825bbee34f9be1c78b25d5ee13fb53f1d20144e7bfd2404c538fde2097d1a724",
+  "beforeFrame": "1436183d3d7c2b21bf276ff009bae401dcfe0ee2c069c819623f25a0bb12dd44",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_CH06_Ward2": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward2",
+  "before": 30784,
+  "method": "Fitted detail and reprofiling",
+  "rolled": 1650,
+  "sourceFaces": 18466,
+  "fresh": false,
+  "parts": 75,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4",
+   "Limestone",
+   "Oak"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -572.2158,
+    -74.03868,
+    0.0
+   ],
+   [
+    572.22085,
+    9.15245,
+    2200.0
+   ]
+  ],
+  "tris": 46432,
+  "uv": 1,
+  "verts": 26158,
+  "geometry": "d1170e14a5b8079f417a169c327b9b33b41bf6685acf4be5077384ddf6a5bd35",
+  "used": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "offsetCM": 0.22085,
+  "sha": "12b60e71276a5b14c493f57161389c26979af010b3b65d3a278db9bb570a3d22",
+  "beforeFrame": "aabc15e66e769bed1589c8efa5bc1036f8cf16f31161e93f76384b6417211897",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_CH06_Ward4": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward4",
+  "before": 30904,
+  "method": "Fitted detail and reprofiling",
+  "rolled": 1650,
+  "sourceFaces": 18526,
+  "fresh": false,
+  "parts": 75,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4",
+   "Limestone",
+   "Oak"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -572.18771,
+    -74.0825,
+    0.0
+   ],
+   [
+    572.22204,
+    9.21775,
+    2200.0
+   ]
+  ],
+  "tris": 46416,
+  "uv": 1,
+  "verts": 26170,
+  "geometry": "b9323a1f2dff8b5dc5ec493a90156663ccbff22984be653249c0501607e9895c",
+  "used": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "offsetCM": 0.22204,
+  "sha": "1cb2b7ef1fe026213beaa95b3955e95962bf1ab3d8448b4bda428742ca49749e",
+  "beforeFrame": "454425cd6701d233db04c9f286865199c1fd0e0aa2e4d1b55a9482ea0be355c4",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_CH06_Ward6": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_Ward6",
+  "before": 31740,
+  "method": "Fitted detail and reprofiling",
+  "rolled": 1650,
+  "sourceFaces": 19008,
+  "fresh": false,
+  "parts": 75,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4",
+   "Limestone",
+   "Oak"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -622.06173,
+    -74.12463,
+    0.0
+   ],
+   [
+    622.12625,
+    8.85298,
+    2200.0
+   ]
+  ],
+  "tris": 47372,
+  "uv": 1,
+  "verts": 26702,
+  "geometry": "6a6c7bb82ceae892312c0a67c2411ec90fed76b688ab49872d9545cf9b5d00b4",
+  "used": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "offsetCM": 0.14702,
+  "sha": "21bc8b5dcd2dbbf9c676b4d22edae6abc4fd437439409bab91d72b5bf7a51f99",
+  "beforeFrame": "e51c5e476299fadccdd012b5540469ed76ba551beecac5b977d082e3fe1cfd90",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_CH06_WestGallery": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestGallery",
+  "before": 4372,
+  "method": "Stone arris and rain erosion",
+  "rolled": 624,
+  "sourceFaces": 2518,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -325.04718,
+    -8.23886,
+    0.0
+   ],
+   [
+    325.1714,
+    1008.19921,
+    409.49998
+   ]
+  ],
+  "tris": 8596,
+  "uv": 1,
+  "verts": 4584,
+  "geometry": "b7602db20c692ea01e5a4e27207209e57d432b5baad788963889d48cdbf9b4f2",
+  "offsetCM": 0.1714,
+  "sha": "0911a0caf2462980230f38b8c904e9b1e79bc8ac7c668559f70075310807c055"
+ },
+ "SM_CH06_WestPortal": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestPortal",
+  "before": 12216,
+  "method": "Stone arris and rain erosion",
+  "rolled": 674,
+  "sourceFaces": 6582,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -8.21901,
+    -936.35092,
+    0.0
+   ],
+   [
+    48.09234,
+    936.2627,
+    408.5
+   ]
+  ],
+  "tris": 15760,
+  "uv": 1,
+  "verts": 8704,
+  "geometry": "77ff7c41dad14e56fd7ba36b2a9354449f417d5ed44d60b8c0faa54a7aee3335",
+  "offsetCM": 0.25088,
+  "sha": "bae7b5ad3f9d8f2f88ff9a642c66a05b2115fcfea6dc837609fb86319e6b0dcd",
+  "beforeFrame": "5d3025bbec2623c255863615514e206dc2d7bea47d5cde2ddfa55ce5c236a78e",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_CH06_WestReturn": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestReturn",
+  "before": 65096,
+  "method": "Stone arris and rain erosion",
+  "rolled": 1650,
+  "sourceFaces": 35600,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -74.22001,
+    -1751.9577,
+    0.0
+   ],
+   [
+    9.04297,
+    1751.89953,
+    2200.0
+   ]
+  ],
+  "tris": 76212,
+  "uv": 1,
+  "verts": 42694,
+  "geometry": "6db1182b4950213caba073a3e4f227cf5b519bc54433a4dccda0ca75595a25dc",
+  "offsetCM": 0.22001,
+  "sha": "45c891d99a87057886b87fc5eedf383a9775afcd68885c1cc95cad8cbd6f6ae6",
+  "beforeFrame": "b4174edc6787ad8a2448c64cee5024fc5082392bde735b9fc90eebc96e223253",
+  "frameFallback": 2,
+  "explicitFrames": true
+ },
+ "SM_CH06_WestWing": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH06_WestWing",
+  "before": 41204,
+  "method": "Stone arris and rain erosion",
+  "rolled": 1650,
+  "sourceFaces": 22534,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -2141.22372,
+    -954.77629,
+    0.0
+   ],
+   [
+    2108.31165,
+    942.23661,
+    408.5
+   ]
+  ],
+  "tris": 51744,
+  "uv": 1,
+  "verts": 28862,
+  "geometry": "b733570e166fb173039974b1f59a74dff2ea26b883fe6a261f3840434a705fb5",
+  "offsetCM": 0.27629,
+  "sha": "73a4674bb6cad061f550c2ff980d3eb394bd25cc4a24be0e77ef26a6fb0f65ba",
+  "beforeFrame": "52c44f369f827a70c8e8e4d88eb46313043f2273aa95e01f0f493f385da584e4",
+  "frameFallback": 0,
+  "explicitFrames": true
+ },
+ "SM_CH14_Clinic": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Clinic",
+  "before": 60804,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 26641,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -6292.45987,
+    -790.95545,
+    0.0
+   ],
+   [
+    -3217.91382,
+    226.92416,
+    194.00001
+   ]
+  ],
+  "tris": 60804,
+  "uv": 1,
+  "verts": 31254,
+  "geometry": "16b919349870a255bdf1870e931e0852e1567d9dd32eddc9e9d4914361072da4",
+  "offsetCM": 0.17416,
+  "sha": "18ad06f22cdc86d6b133570e331fa45781a0768b04ec657c7b47608b1b84462f"
+ },
+ "SM_CH14_Grounds": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Grounds",
+  "before": 29184,
+  "method": "Reprofiled joinery",
+  "rolled": 1650,
+  "sourceFaces": 16800,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1392.13991,
+    -1089.67123,
+    -7.97415
+   ],
+   [
+    1396.28267,
+    1086.79104,
+    224.36125
+   ]
+  ],
+  "tris": 39540,
+  "uv": 1,
+  "verts": 22170,
+  "geometry": "75bbf4d201db3b6da6f3898d9acd013ee64c8a60f48886410992e1c5ec60b468",
+  "offsetCM": 0.11977,
+  "sha": "ea04ce9fb73d866e52e1745d3596bb0ef7d843110128fedee6fb626bf5bcd59b"
+ },
+ "SM_CH14_Infirmary": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Infirmary",
+  "before": 99294,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 42784,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    3366.23726,
+    -958.14476,
+    -359.99999
+   ],
+   [
+    6799.66354,
+    -330.08087,
+    194.00001
+   ]
+  ],
+  "tris": 99294,
+  "uv": 1,
+  "verts": 50927,
+  "geometry": "63856a265cc5c0d193ae99f2db85163102e65af8e2f04026f34e8c7ad7c9ce5f",
+  "offsetCM": 0.16913,
+  "sha": "38efeae78532e8c36fc5a29e0c75649329ae6b4beff40b1234ca6e19bb7b5ad9"
+ },
+ "SM_CH14_Lobby": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Lobby",
+  "before": 33268,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 14860,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3",
+   "Base4"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -3264.07356,
+    2272.11742,
+    0.0
+   ],
+   [
+    3263.97934,
+    4859.85413,
+    465.00001
+   ]
+  ],
+  "tris": 33268,
+  "uv": 1,
+  "verts": 17102,
+  "geometry": "d94df6af5d49ef0fd6d750f3b2f1ada6d8d931f04f23456e3b348a257c154a32",
+  "offsetCM": 0.11742,
+  "sha": "2e3a999a5bdc2c6a042d057e1b3be2f02f30cc1660f0d061ffdbfa02aa767c97"
+ },
+ "SM_CH14_South": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_South",
+  "before": 69192,
+  "method": "Reprofiled joinery",
+  "rolled": 1650,
+  "sourceFaces": 40344,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -1511.31172,
+    -6246.20552,
+    -5.0
+   ],
+   [
+    1513.11426,
+    -1967.09671,
+    407.00002
+   ]
+  ],
+  "tris": 82032,
+  "uv": 1,
+  "verts": 46036,
+  "geometry": "c51d1ee8b8bd3a290a3a60dd5c336755acd11de9c682e0db96d63c982aa0e0d5",
+  "offsetCM": 0.13472,
+  "sha": "0ef6259d3c4928a86c443d481cefb4c9969da75d4c784496c46ccd01739ec059"
+ },
+ "SM_CH14_Ward": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH14_Ward",
+  "before": 11360,
+  "method": "Reprofiled joinery",
+  "rolled": 1650,
+  "sourceFaces": 5648,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -6588.01956,
+    -339.67443,
+    1.0
+   ],
+   [
+    6981.11954,
+    5124.62654,
+    323.49999
+   ]
+  ],
+  "tris": 22932,
+  "uv": 1,
+  "verts": 13338,
+  "geometry": "042c5bdbaa613d1ae1854952801cc2f4ee12222b8062657f7b732a502f6fa6c3",
+  "offsetCM": 0.17443,
+  "sha": "afe39bc2b62521f160ba93185ad3c574e6e97c3fa6e957e426b50dc8c9e7b2c1"
+ },
+ "SM_CH_Type": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SM_CH_Type",
+  "before": 13920,
+  "method": "Mask contours and letter spacing",
+  "rolled": 0,
+  "sourceFaces": 13920,
+  "culled": 0,
+  "slots": [
+   "Base0"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -275.65,
+    -19.90003,
+    -11.6
+   ],
+   [
+    275.65,
+    19.90005,
+    12.2
+   ]
+  ],
+  "tris": 13920,
+  "uv": 2,
+  "verts": 7024,
+  "geometry": "100cf7baed344d290ca0c6a4e65de49ededbdc8312f5b5c25769a7ca77dee2c7",
+  "offsetCM": 3e-05,
+  "sha": "e2f50495bbf5de247c601a76cc058915292ee1f0a3926e99a357830b1c16a81c"
+ },
+ "SM_CH15_PressedNickel": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/Close/SM_CH15_PressedNickel",
+  "before": 3636,
+  "method": "Reprofiled joinery",
+  "rolled": 0,
+  "sourceFaces": 3636,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -22.47283,
+    -14.57921,
+    -1.06648
+   ],
+   [
+    22.5311,
+    14.58773,
+    2.378
+   ]
+  ],
+  "tris": 3636,
+  "uv": 1,
+  "verts": 2612,
+  "geometry": "176b485d4f636bf30195dd525befa92d45ae35c67fb5587cd5141fe6cf6dcdc0",
+  "offsetCM": 0.10023,
+  "sha": "9c4d499ece51d7c36c579345fe157f6ff200e50dd84b541d32d5d545001ce9d6"
+ },
+ "SM_CH15_PrivacyScreen": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/Close/SM_CH15_PrivacyScreen",
+  "before": 40504,
+  "method": "Woven drape, compressed seams",
+  "rolled": 0,
+  "sourceFaces": 40504,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -7.27896,
+    -179.67703,
+    -119.23752
+   ],
+   [
+    7.11487,
+    179.98116,
+    126.11465
+   ]
+  ],
+  "tris": 40504,
+  "uv": 1,
+  "verts": 20340,
+  "geometry": "4721e155f69d313b98dcbd270cff7f509072a54f1005c5c88446fefe2a052199",
+  "offsetCM": 0.48954,
+  "sha": "18044f575ca405a8448e141a724d56ee6fd11a3355feacfb7435f842595572ac"
+ },
+ "SM_CH15_ShutterBrass": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art15/Close/SM_CH15_ShutterBrass",
+  "before": 3896,
+  "method": "Reprofiled joinery",
+  "rolled": 192,
+  "sourceFaces": 3896,
+  "culled": 0,
+  "slots": [
+   "Base0",
+   "Base1",
+   "Base2",
+   "Base3"
+  ],
+  "cleaned": false,
+  "box": [
+   [
+    -91.4895,
+    -6.40325,
+    -106.6
+   ],
+   [
+    91.61999,
+    6.73202,
+    103.5
+   ]
+  ],
+  "tris": 6584,
+  "uv": 1,
+  "verts": 3568,
+  "geometry": "e81162c68790833a52c3b2f9d1128fb9eaefb555e504dcfb7ccee437b4cd3535",
+  "offsetCM": 0.16701,
+  "sha": "ba9953e77687ead1f7a04f1c76d94245058a1e9a133da76215c3ca56794a0c76",
+  "beforeFrame": "d91b9c657e271e6fcc1d45793f030099e9b7d20ef328c82abd35d161636bfc2f",
+  "frameFallback": 204,
+  "explicitFrames": true
+ }
+}

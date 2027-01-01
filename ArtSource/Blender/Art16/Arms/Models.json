@@ -1,0 +1,149 @@
+{
+ "SK_FP08_Mercer": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP08_Mercer",
+  "before": 53574,
+  "poses": [
+   "Relax",
+   "Cup",
+   "Paper",
+   "Phone",
+   "Write"
+  ],
+  "changed": 9043,
+  "nailRmsMM": null,
+  "method": "Anatomy and fitted cuff",
+  "cleaned": false,
+  "box": [
+   [
+    -52.0,
+    -7.73524,
+    -6.06553
+   ],
+   [
+    18.52693,
+    6.63588,
+    5.73384
+   ]
+  ],
+  "tris": 53574,
+  "uv": 1,
+  "verts": 26819,
+  "geometry": "fdabb2e2d188274efeecab5d557510a06b5bc60a30eae0e63390b328ea5ad797",
+  "offsetCM": 0.43832,
+  "sha": "c977272516da04882a7075cb59a4943645998afffaff16f59e39d9426aca135b"
+ },
+ "SK_FP09_Mercer": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP09_Mercer",
+  "before": 53574,
+  "poses": [
+   "Relax",
+   "Cup",
+   "Paper",
+   "Phone",
+   "Write",
+   "Fan",
+   "Cage",
+   "Slide",
+   "Hook",
+   "Tuck"
+  ],
+  "changed": 9043,
+  "nailRmsMM": null,
+  "method": "Anatomy and fitted cuff",
+  "cleaned": false,
+  "box": [
+   [
+    -52.0,
+    -7.73524,
+    -6.06553
+   ],
+   [
+    18.52693,
+    6.63588,
+    5.73384
+   ]
+  ],
+  "tris": 53574,
+  "uv": 1,
+  "verts": 26819,
+  "geometry": "e8000d14868369bcb859c819e541834fc12726a7287afc5a2f7892a0b4588a56",
+  "offsetCM": 0.43832,
+  "sha": "45cb3260de0be8dbc99293f8568d0c109d97d39bc5600909d18a99ab8fc735a7"
+ },
+ "SK_FP13_Home": {
+  "source": "/Game/BenRenZaiChang/CedarHollow/Art14/SK_FP13_Home",
+  "before": 67430,
+  "poses": [
+   "Relax",
+   "Hook",
+   "Phone",
+   "Fan",
+   "Cage",
+   "Cup",
+   "Wrap",
+   "Peel",
+   "Catch",
+   "Loosen",
+   "Knob",
+   "KnobReady",
+   "Seat",
+   "Free",
+   "CupTouch",
+   "CupLoad",
+   "PhoneTouch",
+   "PhoneLoad",
+   "KnobTouch",
+   "KnobLoad",
+   "Slide",
+   "Tuck",
+   "Paper",
+   "Cradle",
+   "Oppose1",
+   "Oppose2",
+   "Oppose3",
+   "PreHook1",
+   "PreHook2",
+   "PreHook3",
+   "PreKnob1",
+   "PreKnob2",
+   "PreKnob3",
+   "Below1",
+   "Below2",
+   "Below3",
+   "Unfold1",
+   "Unfold2",
+   "Unfold3",
+   "ReachNote1",
+   "ReachNote2",
+   "ReachNote3",
+   "CupPressure",
+   "KnobPressure",
+   "PhonePressure",
+   "PageSupport",
+   "CuffFollow"
+  ],
+  "changed": 15958,
+  "nailRmsMM": 5.329070518200751e-15,
+  "method": "Anatomy, fitted cuff, opposition and load shapes",
+  "cleaned": false,
+  "box": [
+   [
+    -52.1,
+    -7.76374,
+    -5.72501
+   ],
+   [
+    18.51957,
+    5.9817,
+    5.81907
+   ]
+  ],
+  "tris": 67430,
+  "uv": 1,
+  "verts": 34101,
+  "geometry": "e3724aaac527b520c73313b77b35e8026984b818889a3466226d3c7a87566006",
+  "offsetCM": 0.1062,
+  "sha": "fb050de49b710f9070c7fe2f99cd3bf54ea21d676fa38e75f83100579269fbfe",
+  "opposition": "7a194291ec8e6130db85dc0c88401118d04eef23315ecda884be5b2a8809f491"
+ }
+}
